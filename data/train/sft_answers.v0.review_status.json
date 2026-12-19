@@ -1,0 +1,12 @@
+{
+  "status": "spot-checked",
+  "n_items": 102,
+  "n_checked": 26,
+  "checked_share": 0.2549,
+  "sampled_without_verdict": 0,
+  "ids_fix_or_reject": [],
+  "reviewer": "Giorgos Papadopoulos",
+  "date": "2026-12-14",
+  "answers_sha256": "403b93aca5d649ba520da2261ed4225c96e048863faa2196341812bb302b4a5a",
+  "review_csv": "sft_answers.v0.review.csv"
+}

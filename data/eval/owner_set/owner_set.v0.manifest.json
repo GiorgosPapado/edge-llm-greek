@@ -1,0 +1,94 @@
+{
+  "counts": {
+    "gen_mc": {
+      "el": {
+        "invented-agent": 30
+      },
+      "en": {
+        "invented-agent": 30
+      },
+      "greeklish": {
+        "invented-agent": 30
+      }
+    },
+    "gen_short": {
+      "el": {
+        "invented-agent": 30
+      },
+      "en": {
+        "invented-agent": 30
+      },
+      "greeklish": {
+        "invented-agent": 30
+      }
+    },
+    "rag_answerable": {
+      "el": {
+        "invented-agent": 40
+      },
+      "en": {
+        "invented-agent": 40
+      },
+      "greeklish": {
+        "invented-agent": 40
+      }
+    },
+    "rag_refuse_offdomain": {
+      "el": {
+        "invented-agent": 10
+      },
+      "en": {
+        "invented-agent": 10
+      },
+      "greeklish": {
+        "invented-agent": 10
+      }
+    },
+    "rag_refuse_ontopic": {
+      "el": {
+        "invented-agent": 10
+      },
+      "en": {
+        "invented-agent": 10
+      },
+      "greeklish": {
+        "invented-agent": 10
+      }
+    }
+  },
+  "drafted_by": "Claude agents (invented, no model output)",
+  "edited_after_results": false,
+  "files": {
+    "items.jsonl": "917e93d19ac219d3896df2377581f48fcbfe1ff0b0d3e5089ff161b3a7ad959d",
+    "passages.jsonl": "5343bd7533d0de0b5a3cca851d668f0d930e61c04eed38b59a0b27bac130228c"
+  },
+  "frozen_on": "2026-12-18",
+  "leak_check": {
+    "findings": [],
+    "jaccard_limit": 0.6,
+    "max_question_jaccard": 0.571,
+    "max_question_jaccard_qid": "os-c1-013",
+    "n_reference_questions": 914,
+    "n_reference_texts": 514,
+    "n_shared_shingles": 0,
+    "ok": true,
+    "shingle_words": 8
+  },
+  "looks": 0,
+  "n_base": 120,
+  "n_items": 360,
+  "review": {
+    "date": "2026-12-18",
+    "items_sha256": "917e93d19ac219d3896df2377581f48fcbfe1ff0b0d3e5089ff161b3a7ad959d",
+    "n_checked": 180,
+    "n_items": 360,
+    "reviewer": "Giorgos Papadopoulos",
+    "status": "reviewed"
+  },
+  "review_label": "reviewed",
+  "reviewed_by": "Giorgos Papadopoulos",
+  "set": "owner_set",
+  "set_sha256": "989d3f6fa3a63858b0255d7e3cae3560056e6ca86b7ccbeb7f01d6c96234434e",
+  "use": "owner acceptance check; never training, few-shot, prompt-design or threshold-tuning data",
+  "version": "v0"
+}

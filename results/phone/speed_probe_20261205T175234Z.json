@@ -1,0 +1,56 @@
+{
+  "label": "phone measurement: single short run, unverified device specs, not a sustained result",
+  "app_version": "0.1.0+1",
+  "timestamp_utc": "2026-12-05T17:52:34.311365Z",
+  "git_sha": null,
+  "git_sha_note": "not stamped into the app build; identify the build by app_version and the APK",
+  "source_results_file": "this file",
+  "device": {
+    "model": "samsung SM-S931B",
+    "ram_gb": 11.654721536,
+    "free_storage_gb": 83.989139456,
+    "soc": "QTI SM8750",
+    "os": "Android 16 (SDK 36)",
+    "specs_note": "as read from the OS by the app, not verified against vendor specs"
+  },
+  "model": {
+    "id": "gemma-4-E2B-it-Q4_K_M",
+    "file": "gemma-4-E2B-it-Q4-K-M.gguf",
+    "size_bytes": 3106738272,
+    "sha256": "740185b21d22ceb83a11c3aa62ad5842ef32c70f6096d756bbee85a1e4ec34b8",
+    "sha256_source": "signed manifest entry; the file was checked against it when installed",
+    "quant": "Q4_K_M",
+    "model_revision": "0314792d7f1f7e229411f620751375812bb9faf2",
+    "model_revision_note": "commit sha parsed from the signed manifest URL"
+  },
+  "runtime": {
+    "name_version": "llamadart 0.25.0 (llama.cpp)",
+    "threads": 4,
+    "ctx": 4096,
+    "max_tokens": 48
+  },
+  "prompt_tokens": null,
+  "prompt_note": "token count not available in the app; fixed Greek prompt of 82 characters",
+  "warmup_runs": 0,
+  "repeat_runs": 1,
+  "result": {
+    "decode_tps": 24.926876741898102,
+    "load_seconds": 3.867282
+  },
+  "thermal_before": {
+    "thermal_status": 1,
+    "battery_temp_c": 36.2,
+    "battery_percent": 87.0
+  },
+  "thermal_after": {
+    "thermal_status": 1,
+    "battery_temp_c": 36.2,
+    "battery_percent": 87.0
+  },
+  "thermal_note": null,
+  "caveats": [
+    "charging state and screen state were not recorded",
+    "one short run; does not see thermal throttling; not a sustained result",
+    "model was loaded fresh for this probe; load_seconds is that load"
+  ]
+}

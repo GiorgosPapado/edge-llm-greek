@@ -1,0 +1,82 @@
+[
+ {
+  "in": "Ο ΛΟΓΟΣ  του Ελαιώνα",
+  "fold": true,
+  "out": "ο λογοσ του ελαιωνα"
+ },
+ {
+  "in": "Ο ΛΟΓΟΣ  του Ελαιώνα",
+  "fold": false,
+  "out": "ο λογοσ του ελαιώνα"
+ },
+ {
+  "in": "Άνθρακας ΐ ϊ ΰ",
+  "fold": true,
+  "out": "ανθρακασ ι ι υ"
+ },
+ {
+  "in": "Άνθρακας ΐ ϊ ΰ",
+  "fold": false,
+  "out": "άνθρακασ ΐ ϊ ΰ"
+ },
+ {
+  "in": "Ψεκασμός ελιάς",
+  "fold": true,
+  "out": "ψεκασμοσ ελιασ"
+ },
+ {
+  "in": "Ψεκασμός ελιάς",
+  "fold": false,
+  "out": "ψεκασμόσ ελιάσ"
+ },
+ {
+  "in": "psekasmos elias",
+  "fold": true,
+  "out": "psekasmos elias"
+ },
+ {
+  "in": "psekasmos elias",
+  "fold": false,
+  "out": "psekasmos elias"
+ },
+ {
+  "in": "Olive FLY  spray",
+  "fold": true,
+  "out": "olive fly spray"
+ },
+ {
+  "in": "Olive FLY  spray",
+  "fold": false,
+  "out": "olive fly spray"
+ },
+ {
+  "in": "  τρέχον\tκείμενο\n",
+  "fold": true,
+  "out": "τρεχον κειμενο"
+ },
+ {
+  "in": "  τρέχον\tκείμενο\n",
+  "fold": false,
+  "out": "τρέχον κείμενο"
+ },
+ {
+  "in": "ΣΑΣ ΑΣ",
+  "fold": true,
+  "out": "σασ ασ"
+ },
+ {
+  "in": "ΣΑΣ ΑΣ",
+  "fold": false,
+  "out": "σασ ασ"
+ },
+ {
+  "in": "",
+  "fold": true,
+  "out": ""
+ },
+ {
+  "in": "",
+  "fold": false,
+  "out": ""
+ }
+]

@@ -1,0 +1,11 @@
+{
+  "_note": "Tiny parallel sample AUTHORED for this repo (synthetic, not a public corpus). Plan asks for a fixed public sample: replace before quoting any fertility number.",
+  "pairs": [
+    {"el": "Το ελαιόλαδο παράγεται από τον καρπό της ελιάς.", "en": "Olive oil is produced from the fruit of the olive tree."},
+    {"el": "Η άρδευση των καλλιεργειών πρέπει να γίνεται νωρίς το πρωί.", "en": "Crop irrigation should be done early in the morning."},
+    {"el": "Ο εργαζόμενος δικαιούται άδεια με αποδοχές κάθε χρόνο.", "en": "The employee is entitled to paid leave every year."},
+    {"el": "Οι αιτήσεις για την ενίσχυση υποβάλλονται ηλεκτρονικά μέχρι το τέλος του μήνα.", "en": "Applications for the subsidy are submitted electronically until the end of the month."},
+    {"el": "Ο ψεκασμός δεν πρέπει να γίνεται όταν φυσάει δυνατός άνεμος.", "en": "Spraying must not be done when a strong wind is blowing."},
+    {"el": "Η σύμβαση εργασίας ορίζει τον μισθό και τις ώρες απασχόλησης.", "en": "The employment contract sets the salary and the working hours."}
+  ]
+}

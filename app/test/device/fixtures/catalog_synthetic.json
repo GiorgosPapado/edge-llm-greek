@@ -1,0 +1,25 @@
+{
+  "synthetic": true,
+  "_note": "SYNTHETIC numbers for offline tests only. Not measurements, not a phone result, not from the P3 predictor.",
+  "candidates": [
+    {"model": "tiny-el (Ελληνικό)", "quant": "Q4", "params_b": 1.0, "bits_per_weight": 4.5, "n_layers": 16, "n_kv_heads": 4, "head_dim": 64, "quality": 0.50, "download_gb": 0.7},
+    {"model": "mid-ellinika", "quant": "Q4", "params_b": 2.0, "bits_per_weight": 4.5, "n_layers": 18, "n_kv_heads": 4, "head_dim": 128, "quality": 0.70, "download_gb": 1.4},
+    {"model": "unscored-1p5b", "quant": "Q4", "params_b": 1.5, "bits_per_weight": 4.5, "n_layers": 16, "n_kv_heads": 4, "head_dim": 128, "download_gb": 1.0},
+    {"model": "big-3b", "quant": "Q4", "params_b": 3.0, "bits_per_weight": 4.5, "n_layers": 24, "n_kv_heads": 4, "head_dim": 128, "quality": 0.80, "download_gb": 2.0},
+    {"model": "huge-7b", "quant": "Q4", "params_b": 7.0, "bits_per_weight": 4.5, "n_layers": 32, "n_kv_heads": 8, "head_dim": 128, "quality": 0.90, "download_gb": 4.2}
+  ],
+  "tiers": [
+    {
+      "name": "A", "device": "synthetic-4gb", "ram_gb": 4, "p95_over_p50": 1.5,
+      "envelope": {"params_b": [0.5, 4], "bits_per_weight": [4, 5], "prompt_tokens": [2000, 2000], "ctx": [4096, 4096]},
+      "ttft": {"intercept": 0.4054651081081644, "coef": [0.8, 0, 0, 0], "mean": [0, 0, 0, 0], "scale": [1, 1, 1, 1]},
+      "decode": {"intercept": 2.302585092994046, "coef": [-1, 0, 0, 0], "mean": [0, 0, 0, 0], "scale": [1, 1, 1, 1]}
+    },
+    {
+      "name": "B", "device": "synthetic-8gb", "ram_gb": 8, "p95_over_p50": 1.5,
+      "envelope": {"params_b": [0.5, 4], "bits_per_weight": [4, 5], "prompt_tokens": [2000, 2000], "ctx": [4096, 4096]},
+      "ttft": {"intercept": 0, "coef": [0.8, 0, 0, 0], "mean": [0, 0, 0, 0], "scale": [1, 1, 1, 1]},
+      "decode": {"intercept": 2.995732273553991, "coef": [-1, 0, 0, 0], "mean": [0, 0, 0, 0], "scale": [1, 1, 1, 1]}
+    }
+  ]
+}

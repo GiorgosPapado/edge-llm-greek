@@ -1,0 +1,42 @@
+{
+ "degenerate_repetition": {
+  "repetition": true,
+  "normal": false,
+  "english": false,
+  "greeklish": false
+ },
+ "greek_script_ok": {
+  "repetition": true,
+  "normal": true,
+  "english": false,
+  "greeklish": false
+ },
+ "context": "ο δάκος της ελιάς προσβάλλει τους καρπούς το καλοκαίρι και απαιτεί έγκαιρο ψεκασμό των δέντρων",
+ "lexical_overlap": {
+  "copy": true,
+  "accent_fold": true,
+  "unrelated": false
+ },
+ "not_found": [
+  {
+   "score": null,
+   "threshold": 0.3,
+   "out": true
+  },
+  {
+   "score": 0.1,
+   "threshold": 0.3,
+   "out": true
+  },
+  {
+   "score": 0.3,
+   "threshold": 0.3,
+   "out": false
+  },
+  {
+   "score": 0.9,
+   "threshold": 0.3,
+   "out": false
+  }
+ ]
+}

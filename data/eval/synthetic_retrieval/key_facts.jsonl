@@ -1,0 +1,424 @@
+{"qid": "synq-001", "language": "el", "gold": ["syn-001"], "key_facts": ["τον χειμώνα", "περνά το φως"]}
+{"qid": "synq-001-inf", "language": "el_informal", "gold": ["syn-001"], "key_facts": ["τον χειμώνα", "περνά το φως"], "base_qid": "synq-001"}
+{"qid": "synq-001-gl", "language": "greeklish", "gold": ["syn-001"], "key_facts": ["τον χειμώνα", "περνά το φως"], "base_qid": "synq-001"}
+{"qid": "synq-002", "language": "el", "gold": ["syn-001"], "key_facts": ["μειώνεται η υγρασία", "εσωτερικό του δέντρου"]}
+{"qid": "synq-002-inf", "language": "el_informal", "gold": ["syn-001"], "key_facts": ["μειώνεται η υγρασία", "εσωτερικό του δέντρου"], "base_qid": "synq-002"}
+{"qid": "synq-002-gl", "language": "greeklish", "gold": ["syn-001"], "key_facts": ["μειώνεται η υγρασία", "εσωτερικό του δέντρου"], "base_qid": "synq-002"}
+{"qid": "synq-003", "language": "el", "gold": ["syn-002"], "key_facts": ["εμφανίζεται συνήθως το καλοκαίρι", "παγίδες με φερομόνη"]}
+{"qid": "synq-003-inf", "language": "el_informal", "gold": ["syn-002"], "key_facts": ["εμφανίζεται συνήθως το καλοκαίρι", "παγίδες με φερομόνη"], "base_qid": "synq-003"}
+{"qid": "synq-003-gl", "language": "greeklish", "gold": ["syn-002"], "key_facts": ["εμφανίζεται συνήθως το καλοκαίρι", "παγίδες με φερομόνη"], "base_qid": "synq-003"}
+{"qid": "synq-004", "language": "el", "gold": ["syn-002"], "key_facts": ["παγίδες με φερομόνη", "πληθυσμός του εντόμου"]}
+{"qid": "synq-004-inf", "language": "el_informal", "gold": ["syn-002"], "key_facts": ["παγίδες με φερομόνη", "πληθυσμός του εντόμου"], "base_qid": "synq-004"}
+{"qid": "synq-004-gl", "language": "greeklish", "gold": ["syn-002"], "key_facts": ["παγίδες με φερομόνη", "πληθυσμός του εντόμου"], "base_qid": "synq-004"}
+{"qid": "synq-005", "language": "el", "gold": ["syn-003"], "key_facts": ["χρώμα των καρπών αρχίζει να αλλάζει", "χαμηλή οξύτητα"]}
+{"qid": "synq-005-inf", "language": "el_informal", "gold": ["syn-003"], "key_facts": ["χρώμα των καρπών αρχίζει να αλλάζει", "χαμηλή οξύτητα"], "base_qid": "synq-005"}
+{"qid": "synq-005-gl", "language": "greeklish", "gold": ["syn-003"], "key_facts": ["χρώμα των καρπών αρχίζει να αλλάζει", "χαμηλή οξύτητα"], "base_qid": "synq-005"}
+{"qid": "synq-006", "language": "el", "gold": ["syn-003"], "key_facts": ["χρώμα των καρπών αρχίζει να αλλάζει"]}
+{"qid": "synq-006-inf", "language": "el_informal", "gold": ["syn-003"], "key_facts": ["χρώμα των καρπών αρχίζει να αλλάζει"], "base_qid": "synq-006"}
+{"qid": "synq-006-gl", "language": "greeklish", "gold": ["syn-003"], "key_facts": ["χρώμα των καρπών αρχίζει να αλλάζει"], "base_qid": "synq-006"}
+{"qid": "synq-007", "language": "el", "gold": ["syn-004"], "key_facts": ["περιορισμένο μετά τον τρύγο", "υπερβολική υγρασία"]}
+{"qid": "synq-007-inf", "language": "el_informal", "gold": ["syn-004"], "key_facts": ["περιορισμένο μετά τον τρύγο", "υπερβολική υγρασία"], "base_qid": "synq-007"}
+{"qid": "synq-007-gl", "language": "greeklish", "gold": ["syn-004"], "key_facts": ["περιορισμένο μετά τον τρύγο", "υπερβολική υγρασία"], "base_qid": "synq-007"}
+{"qid": "synq-008", "language": "el", "gold": ["syn-004"], "key_facts": ["υπερβολική υγρασία ευνοεί τον περονόσπορο"]}
+{"qid": "synq-008-inf", "language": "el_informal", "gold": ["syn-004"], "key_facts": ["υπερβολική υγρασία ευνοεί τον περονόσπορο"], "base_qid": "synq-008"}
+{"qid": "synq-008-gl", "language": "greeklish", "gold": ["syn-004"], "key_facts": ["υπερβολική υγρασία ευνοεί τον περονόσπορο"], "base_qid": "synq-008"}
+{"qid": "synq-009", "language": "el", "gold": ["syn-005"], "key_facts": ["χαλκούχα σκευάσματα", "πριν την άνθηση"]}
+{"qid": "synq-009-inf", "language": "el_informal", "gold": ["syn-005"], "key_facts": ["χαλκούχα σκευάσματα", "πριν την άνθηση"], "base_qid": "synq-009"}
+{"qid": "synq-009-gl", "language": "greeklish", "gold": ["syn-005"], "key_facts": ["χαλκούχα σκευάσματα", "πριν την άνθηση"], "base_qid": "synq-009"}
+{"qid": "synq-010", "language": "el", "gold": ["syn-005"], "key_facts": ["χαλκούχα σκευάσματα", "πρώτα στάδια της βλάστησης"]}
+{"qid": "synq-010-inf", "language": "el_informal", "gold": ["syn-005"], "key_facts": ["χαλκούχα σκευάσματα", "πρώτα στάδια της βλάστησης"], "base_qid": "synq-010"}
+{"qid": "synq-010-gl", "language": "greeklish", "gold": ["syn-005"], "key_facts": ["χαλκούχα σκευάσματα", "πρώτα στάδια της βλάστησης"], "base_qid": "synq-010"}
+{"qid": "synq-011", "language": "el", "gold": ["syn-006"], "key_facts": ["δύο δόσεις", "μία πριν τη σπορά"]}
+{"qid": "synq-011-inf", "language": "el_informal", "gold": ["syn-006"], "key_facts": ["δύο δόσεις", "μία πριν τη σπορά"], "base_qid": "synq-011"}
+{"qid": "synq-011-gl", "language": "greeklish", "gold": ["syn-006"], "key_facts": ["δύο δόσεις", "μία πριν τη σπορά"], "base_qid": "synq-011"}
+{"qid": "synq-012", "language": "el", "gold": ["syn-006"], "key_facts": ["στην αρχή της ανθοφορίας", "δύο δόσεις"]}
+{"qid": "synq-012-inf", "language": "el_informal", "gold": ["syn-006"], "key_facts": ["στην αρχή της ανθοφορίας", "δύο δόσεις"], "base_qid": "synq-012"}
+{"qid": "synq-012-gl", "language": "greeklish", "gold": ["syn-006"], "key_facts": ["στην αρχή της ανθοφορίας", "δύο δόσεις"], "base_qid": "synq-012"}
+{"qid": "synq-013", "language": "el", "gold": ["syn-007"], "key_facts": ["δώδεκα βαθμούς", "θερμοκρασία του εδάφους"]}
+{"qid": "synq-013-inf", "language": "el_informal", "gold": ["syn-007"], "key_facts": ["δώδεκα βαθμούς", "θερμοκρασία του εδάφους"], "base_qid": "synq-013"}
+{"qid": "synq-013-gl", "language": "greeklish", "gold": ["syn-007"], "key_facts": ["δώδεκα βαθμούς", "θερμοκρασία του εδάφους"], "base_qid": "synq-013"}
+{"qid": "synq-014", "language": "el", "gold": ["syn-007"], "key_facts": ["δώδεκα βαθμούς", "συνεχόμενες ημέρες"]}
+{"qid": "synq-014-inf", "language": "el_informal", "gold": ["syn-007"], "key_facts": ["δώδεκα βαθμούς", "συνεχόμενες ημέρες"], "base_qid": "synq-014"}
+{"qid": "synq-014-gl", "language": "greeklish", "gold": ["syn-007"], "key_facts": ["δώδεκα βαθμούς", "συνεχόμενες ημέρες"], "base_qid": "synq-014"}
+{"qid": "synq-015", "language": "el", "gold": ["syn-008"], "key_facts": ["κολλητικές παγίδες", "τετράνυχος"]}
+{"qid": "synq-015-inf", "language": "el_informal", "gold": ["syn-008"], "key_facts": ["κολλητικές παγίδες", "τετράνυχος"], "base_qid": "synq-015"}
+{"qid": "synq-015-gl", "language": "greeklish", "gold": ["syn-008"], "key_facts": ["κολλητικές παγίδες", "τετράνυχος"], "base_qid": "synq-015"}
+{"qid": "synq-016", "language": "el", "gold": ["syn-008"], "key_facts": ["κολλητικές παγίδες", "ζημιά στα φύλλα"]}
+{"qid": "synq-016-inf", "language": "el_informal", "gold": ["syn-008"], "key_facts": ["κολλητικές παγίδες", "ζημιά στα φύλλα"], "base_qid": "synq-016"}
+{"qid": "synq-016-gl", "language": "greeklish", "gold": ["syn-008"], "key_facts": ["κολλητικές παγίδες", "ζημιά στα φύλλα"], "base_qid": "synq-016"}
+{"qid": "synq-017", "language": "el", "gold": ["syn-009"], "key_facts": ["δροσερό και σκοτεινό χώρο", "φύτρωμα των κόνδυλων"]}
+{"qid": "synq-017-inf", "language": "el_informal", "gold": ["syn-009"], "key_facts": ["δροσερό και σκοτεινό χώρο", "φύτρωμα των κόνδυλων"], "base_qid": "synq-017"}
+{"qid": "synq-017-gl", "language": "greeklish", "gold": ["syn-009"], "key_facts": ["δροσερό και σκοτεινό χώρο", "φύτρωμα των κόνδυλων"], "base_qid": "synq-017"}
+{"qid": "synq-018", "language": "el", "gold": ["syn-009"], "key_facts": ["φύτρωμα των κόνδυλων", "σκοτεινό χώρο"]}
+{"qid": "synq-018-inf", "language": "el_informal", "gold": ["syn-009"], "key_facts": ["φύτρωμα των κόνδυλων", "σκοτεινό χώρο"], "base_qid": "synq-018"}
+{"qid": "synq-018-gl", "language": "greeklish", "gold": ["syn-009"], "key_facts": ["φύτρωμα των κόνδυλων", "σκοτεινό χώρο"], "base_qid": "synq-018"}
+{"qid": "synq-019", "language": "el", "gold": ["syn-010"], "key_facts": ["τουλάχιστον τρεις μήνες", "κοπριάς"]}
+{"qid": "synq-019-inf", "language": "el_informal", "gold": ["syn-010"], "key_facts": ["τουλάχιστον τρεις μήνες", "κοπριάς"], "base_qid": "synq-019"}
+{"qid": "synq-019-gl", "language": "greeklish", "gold": ["syn-010"], "key_facts": ["τουλάχιστον τρεις μήνες", "κοπριάς"], "base_qid": "synq-019"}
+{"qid": "synq-020", "language": "el", "gold": ["syn-010"], "key_facts": ["συχνό αναμόχλευμα του σωρού", "καλό αερισμό"]}
+{"qid": "synq-020-inf", "language": "el_informal", "gold": ["syn-010"], "key_facts": ["συχνό αναμόχλευμα του σωρού", "καλό αερισμό"], "base_qid": "synq-020"}
+{"qid": "synq-020-gl", "language": "greeklish", "gold": ["syn-010"], "key_facts": ["συχνό αναμόχλευμα του σωρού", "καλό αερισμό"], "base_qid": "synq-020"}
+{"qid": "synq-021", "language": "el", "gold": ["syn-011"], "key_facts": ["περιεκτικότητα σε οργανική ουσία", "ανάλυση εδάφους δείχνει"]}
+{"qid": "synq-021-inf", "language": "el_informal", "gold": ["syn-011"], "key_facts": ["περιεκτικότητα σε οργανική ουσία", "ανάλυση εδάφους δείχνει"], "base_qid": "synq-021"}
+{"qid": "synq-021-gl", "language": "greeklish", "gold": ["syn-011"], "key_facts": ["περιεκτικότητα σε οργανική ουσία", "ανάλυση εδάφους δείχνει"], "base_qid": "synq-021"}
+{"qid": "synq-022", "language": "el", "gold": ["syn-011"], "key_facts": ["ασβέστιο", "όταν το έδαφος είναι όξινο"]}
+{"qid": "synq-022-inf", "language": "el_informal", "gold": ["syn-011"], "key_facts": ["ασβέστιο", "όταν το έδαφος είναι όξινο"], "base_qid": "synq-022"}
+{"qid": "synq-022-gl", "language": "greeklish", "gold": ["syn-011"], "key_facts": ["ασβέστιο", "όταν το έδαφος είναι όξινο"], "base_qid": "synq-022"}
+{"qid": "synq-023", "language": "el", "gold": ["syn-012"], "key_facts": ["υψηλή πρωτεΐνη", "τριφύλλι"]}
+{"qid": "synq-023-inf", "language": "el_informal", "gold": ["syn-012"], "key_facts": ["υψηλή πρωτεΐνη", "τριφύλλι"], "base_qid": "synq-023"}
+{"qid": "synq-023-gl", "language": "greeklish", "gold": ["syn-012"], "key_facts": ["υψηλή πρωτεΐνη", "τριφύλλι"], "base_qid": "synq-023"}
+{"qid": "synq-024", "language": "el", "gold": ["syn-012"], "key_facts": ["τριφύλλι", "το χειμώνα"]}
+{"qid": "synq-024-inf", "language": "el_informal", "gold": ["syn-012"], "key_facts": ["τριφύλλι", "το χειμώνα"], "base_qid": "synq-024"}
+{"qid": "synq-024-gl", "language": "greeklish", "gold": ["syn-012"], "key_facts": ["τριφύλλι", "το χειμώνα"], "base_qid": "synq-024"}
+{"qid": "synq-025", "language": "el", "gold": ["syn-013"], "key_facts": ["από κτηνίατρο", "πανώλης των μικρών μηρυκαστικών"]}
+{"qid": "synq-025-inf", "language": "el_informal", "gold": ["syn-013"], "key_facts": ["από κτηνίατρο", "πανώλης των μικρών μηρυκαστικών"], "base_qid": "synq-025"}
+{"qid": "synq-025-gl", "language": "greeklish", "gold": ["syn-013"], "key_facts": ["από κτηνίατρο", "πανώλης των μικρών μηρυκαστικών"], "base_qid": "synq-025"}
+{"qid": "synq-026", "language": "el", "gold": ["syn-013"], "key_facts": ["ατομικό βιβλιάριο"]}
+{"qid": "synq-026-inf", "language": "el_informal", "gold": ["syn-013"], "key_facts": ["ατομικό βιβλιάριο"], "base_qid": "synq-026"}
+{"qid": "synq-026-gl", "language": "greeklish", "gold": ["syn-013"], "key_facts": ["ατομικό βιβλιάριο"], "base_qid": "synq-026"}
+{"qid": "synq-027", "language": "el", "gold": ["syn-014"], "key_facts": ["ενώτιο", "εντός τεσσάρων μηνών"]}
+{"qid": "synq-027-inf", "language": "el_informal", "gold": ["syn-014"], "key_facts": ["ενώτιο", "εντός τεσσάρων μηνών"], "base_qid": "synq-027"}
+{"qid": "synq-027-gl", "language": "greeklish", "gold": ["syn-014"], "key_facts": ["ενώτιο", "εντός τεσσάρων μηνών"], "base_qid": "synq-027"}
+{"qid": "synq-028", "language": "el", "gold": ["syn-014"], "key_facts": ["εντός τεσσάρων μηνών", "ενώτιο"]}
+{"qid": "synq-028-inf", "language": "el_informal", "gold": ["syn-014"], "key_facts": ["εντός τεσσάρων μηνών", "ενώτιο"], "base_qid": "synq-028"}
+{"qid": "synq-028-gl", "language": "greeklish", "gold": ["syn-014"], "key_facts": ["εντός τεσσάρων μηνών", "ενώτιο"], "base_qid": "synq-028"}
+{"qid": "synq-029", "language": "el", "gold": ["syn-015"], "key_facts": ["βαρρόα", "προστασία των μελισσών"]}
+{"qid": "synq-029-inf", "language": "el_informal", "gold": ["syn-015"], "key_facts": ["βαρρόα", "προστασία των μελισσών"], "base_qid": "synq-029"}
+{"qid": "synq-029-gl", "language": "greeklish", "gold": ["syn-015"], "key_facts": ["βαρρόα", "προστασία των μελισσών"], "base_qid": "synq-029"}
+{"qid": "synq-030", "language": "el", "gold": ["syn-015"], "key_facts": ["τακτικό έλεγχο της κυψέλης", "βαρρόα"]}
+{"qid": "synq-030-inf", "language": "el_informal", "gold": ["syn-015"], "key_facts": ["τακτικό έλεγχο της κυψέλης", "βαρρόα"], "base_qid": "synq-030"}
+{"qid": "synq-030-gl", "language": "greeklish", "gold": ["syn-015"], "key_facts": ["τακτικό έλεγχο της κυψέλης", "βαρρόα"], "base_qid": "synq-030"}
+{"qid": "synq-031", "language": "el", "gold": ["syn-016"], "key_facts": ["πιστοποίηση από αναγνωρισμένο οργανισμό"]}
+{"qid": "synq-031-inf", "language": "el_informal", "gold": ["syn-016"], "key_facts": ["πιστοποίηση από αναγνωρισμένο οργανισμό"], "base_qid": "synq-031"}
+{"qid": "synq-031-gl", "language": "greeklish", "gold": ["syn-016"], "key_facts": ["πιστοποίηση από αναγνωρισμένο οργανισμό"], "base_qid": "synq-031"}
+{"qid": "synq-032", "language": "el", "gold": ["syn-016"], "key_facts": ["τριετή περίοδο μετατροπής"]}
+{"qid": "synq-032-inf", "language": "el_informal", "gold": ["syn-016"], "key_facts": ["τριετή περίοδο μετατροπής"], "base_qid": "synq-032"}
+{"qid": "synq-032-gl", "language": "greeklish", "gold": ["syn-016"], "key_facts": ["τριετή περίοδο μετατροπής"], "base_qid": "synq-032"}
+{"qid": "synq-033", "language": "el", "gold": ["syn-017"], "key_facts": ["ηλεκτρονικά μέσω της πλατφόρμας", "επιχειρηματικό σχέδιο"]}
+{"qid": "synq-033-inf", "language": "el_informal", "gold": ["syn-017"], "key_facts": ["ηλεκτρονικά μέσω της πλατφόρμας", "επιχειρηματικό σχέδιο"], "base_qid": "synq-033"}
+{"qid": "synq-033-gl", "language": "greeklish", "gold": ["syn-017"], "key_facts": ["ηλεκτρονικά μέσω της πλατφόρμας", "επιχειρηματικό σχέδιο"], "base_qid": "synq-033"}
+{"qid": "synq-034", "language": "el", "gold": ["syn-017"], "key_facts": ["επιχειρηματικό σχέδιο για το αγρόκτημα"]}
+{"qid": "synq-034-inf", "language": "el_informal", "gold": ["syn-017"], "key_facts": ["επιχειρηματικό σχέδιο για το αγρόκτημα"], "base_qid": "synq-034"}
+{"qid": "synq-034-gl", "language": "greeklish", "gold": ["syn-017"], "key_facts": ["επιχειρηματικό σχέδιο για το αγρόκτημα"], "base_qid": "synq-034"}
+{"qid": "synq-035", "language": "el", "gold": ["syn-018"], "key_facts": ["μετά τον έλεγχο των δηλωμένων στρεμμάτων", "ενιαία ενίσχυση εισοδήματος"]}
+{"qid": "synq-035-inf", "language": "el_informal", "gold": ["syn-018"], "key_facts": ["μετά τον έλεγχο των δηλωμένων στρεμμάτων", "ενιαία ενίσχυση εισοδήματος"], "base_qid": "synq-035"}
+{"qid": "synq-035-gl", "language": "greeklish", "gold": ["syn-018"], "key_facts": ["μετά τον έλεγχο των δηλωμένων στρεμμάτων", "ενιαία ενίσχυση εισοδήματος"], "base_qid": "synq-035"}
+{"qid": "synq-036", "language": "el", "gold": ["syn-018"], "key_facts": ["έλεγχο των δηλωμένων στρεμμάτων", "αγροτεμαχίων"]}
+{"qid": "synq-036-inf", "language": "el_informal", "gold": ["syn-018"], "key_facts": ["έλεγχο των δηλωμένων στρεμμάτων", "αγροτεμαχίων"], "base_qid": "synq-036"}
+{"qid": "synq-036-gl", "language": "greeklish", "gold": ["syn-018"], "key_facts": ["έλεγχο των δηλωμένων στρεμμάτων", "αγροτεμαχίων"], "base_qid": "synq-036"}
+{"qid": "synq-037", "language": "el", "gold": ["syn-019"], "key_facts": ["κάθε άνοιξη", "δήλωση καλλιέργειας"]}
+{"qid": "synq-037-inf", "language": "el_informal", "gold": ["syn-019"], "key_facts": ["κάθε άνοιξη", "δήλωση καλλιέργειας"], "base_qid": "synq-037"}
+{"qid": "synq-037-gl", "language": "greeklish", "gold": ["syn-019"], "key_facts": ["κάθε άνοιξη", "δήλωση καλλιέργειας"], "base_qid": "synq-037"}
+{"qid": "synq-038", "language": "el", "gold": ["syn-019"], "key_facts": ["μείωση της ενίσχυσης", "κάθε ημέρα καθυστέρησης"]}
+{"qid": "synq-038-inf", "language": "el_informal", "gold": ["syn-019"], "key_facts": ["μείωση της ενίσχυσης", "κάθε ημέρα καθυστέρησης"], "base_qid": "synq-038"}
+{"qid": "synq-038-gl", "language": "greeklish", "gold": ["syn-019"], "key_facts": ["μείωση της ενίσχυσης", "κάθε ημέρα καθυστέρησης"], "base_qid": "synq-038"}
+{"qid": "synq-039", "language": "el", "gold": ["syn-020"], "key_facts": ["ιδιωτικό συμφωνητικό", "ετήσιο μίσθωμα"]}
+{"qid": "synq-039-inf", "language": "el_informal", "gold": ["syn-020"], "key_facts": ["ιδιωτικό συμφωνητικό", "ετήσιο μίσθωμα"], "base_qid": "synq-039"}
+{"qid": "synq-039-gl", "language": "greeklish", "gold": ["syn-020"], "key_facts": ["ιδιωτικό συμφωνητικό", "ετήσιο μίσθωμα"], "base_qid": "synq-039"}
+{"qid": "synq-040", "language": "el", "gold": ["syn-020"], "key_facts": ["δηλώνεται στην εφορία", "ετήσιο μίσθωμα"]}
+{"qid": "synq-040-inf", "language": "el_informal", "gold": ["syn-020"], "key_facts": ["δηλώνεται στην εφορία", "ετήσιο μίσθωμα"], "base_qid": "synq-040"}
+{"qid": "synq-040-gl", "language": "greeklish", "gold": ["syn-020"], "key_facts": ["δηλώνεται στην εφορία", "ετήσιο μίσθωμα"], "base_qid": "synq-040"}
+{"qid": "synq-041", "language": "el", "gold": ["syn-021"], "key_facts": ["ΕΦΚΑ", "αυτοαπασχολούμενους αγρότες"]}
+{"qid": "synq-041-inf", "language": "el_informal", "gold": ["syn-021"], "key_facts": ["ΕΦΚΑ", "αυτοαπασχολούμενους αγρότες"], "base_qid": "synq-041"}
+{"qid": "synq-041-gl", "language": "greeklish", "gold": ["syn-021"], "key_facts": ["ΕΦΚΑ", "αυτοαπασχολούμενους αγρότες"], "base_qid": "synq-041"}
+{"qid": "synq-042", "language": "el", "gold": ["syn-021"], "key_facts": ["καταβάλλεται μηνιαία", "κατά κατηγορία"]}
+{"qid": "synq-042-inf", "language": "el_informal", "gold": ["syn-021"], "key_facts": ["καταβάλλεται μηνιαία", "κατά κατηγορία"], "base_qid": "synq-042"}
+{"qid": "synq-042-gl", "language": "greeklish", "gold": ["syn-021"], "key_facts": ["καταβάλλεται μηνιαία", "κατά κατηγορία"], "base_qid": "synq-042"}
+{"qid": "synq-043", "language": "el", "gold": ["syn-022"], "key_facts": ["ετήσιο τεχνικό έλεγχο"]}
+{"qid": "synq-043-inf", "language": "el_informal", "gold": ["syn-022"], "key_facts": ["ετήσιο τεχνικό έλεγχο"], "base_qid": "synq-043"}
+{"qid": "synq-043-gl", "language": "greeklish", "gold": ["syn-022"], "key_facts": ["ετήσιο τεχνικό έλεγχο"], "base_qid": "synq-043"}
+{"qid": "synq-044", "language": "el", "gold": ["syn-022"], "key_facts": ["ετήσιο τεχνικό έλεγχο και ασφάλιση", "επαρχιακό δρόμο"]}
+{"qid": "synq-044-inf", "language": "el_informal", "gold": ["syn-022"], "key_facts": ["ετήσιο τεχνικό έλεγχο και ασφάλιση", "επαρχιακό δρόμο"], "base_qid": "synq-044"}
+{"qid": "synq-044-gl", "language": "greeklish", "gold": ["syn-022"], "key_facts": ["ετήσιο τεχνικό έλεγχο και ασφάλιση", "επαρχιακό δρόμο"], "base_qid": "synq-044"}
+{"qid": "synq-045", "language": "el", "gold": ["syn-023"], "key_facts": ["πριν από την έναρξη της εργασίας", "ηλεκτρονικό σύστημα"]}
+{"qid": "synq-045-inf", "language": "el_informal", "gold": ["syn-023"], "key_facts": ["πριν από την έναρξη της εργασίας", "ηλεκτρονικό σύστημα"], "base_qid": "synq-045"}
+{"qid": "synq-045-gl", "language": "greeklish", "gold": ["syn-023"], "key_facts": ["πριν από την έναρξη της εργασίας", "ηλεκτρονικό σύστημα"], "base_qid": "synq-045"}
+{"qid": "synq-046", "language": "el", "gold": ["syn-023"], "key_facts": ["δηλώνει κάθε εργάτη γης", "πριν από την έναρξη"]}
+{"qid": "synq-046-inf", "language": "el_informal", "gold": ["syn-023"], "key_facts": ["δηλώνει κάθε εργάτη γης", "πριν από την έναρξη"], "base_qid": "synq-046"}
+{"qid": "synq-046-gl", "language": "greeklish", "gold": ["syn-023"], "key_facts": ["δηλώνει κάθε εργάτη γης", "πριν από την έναρξη"], "base_qid": "synq-046"}
+{"qid": "synq-047", "language": "el", "gold": ["syn-024"], "key_facts": ["εργάσιμες ημέρες", "άδεια αναψυχής"]}
+{"qid": "synq-047-inf", "language": "el_informal", "gold": ["syn-024"], "key_facts": ["εργάσιμες ημέρες", "άδεια αναψυχής"], "base_qid": "synq-047"}
+{"qid": "synq-047-gl", "language": "greeklish", "gold": ["syn-024"], "key_facts": ["εργάσιμες ημέρες", "άδεια αναψυχής"], "base_qid": "synq-047"}
+{"qid": "synq-048", "language": "el", "gold": ["syn-024"], "key_facts": ["αυξάνεται με τα χρόνια υπηρεσίας"]}
+{"qid": "synq-048-inf", "language": "el_informal", "gold": ["syn-024"], "key_facts": ["αυξάνεται με τα χρόνια υπηρεσίας"], "base_qid": "synq-048"}
+{"qid": "synq-048-gl", "language": "greeklish", "gold": ["syn-024"], "key_facts": ["αυξάνεται με τα χρόνια υπηρεσίας"], "base_qid": "synq-048"}
+{"qid": "synq-049", "language": "el", "gold": ["syn-025"], "key_facts": ["ημερομίσθιο", "αναλογία επιδομάτων"]}
+{"qid": "synq-049-inf", "language": "el_informal", "gold": ["syn-025"], "key_facts": ["ημερομίσθιο", "αναλογία επιδομάτων"], "base_qid": "synq-049"}
+{"qid": "synq-049-gl", "language": "greeklish", "gold": ["syn-025"], "key_facts": ["ημερομίσθιο", "αναλογία επιδομάτων"], "base_qid": "synq-049"}
+{"qid": "synq-050", "language": "el", "gold": ["syn-025"], "key_facts": ["ημερομίσθιο", "δώρο"]}
+{"qid": "synq-050-inf", "language": "el_informal", "gold": ["syn-025"], "key_facts": ["ημερομίσθιο", "δώρο"], "base_qid": "synq-050"}
+{"qid": "synq-050-gl", "language": "greeklish", "gold": ["syn-025"], "key_facts": ["ημερομίσθιο", "δώρο"], "base_qid": "synq-050"}
+{"qid": "synq-051", "language": "el", "gold": ["syn-026"], "key_facts": ["να είναι γραπτή"]}
+{"qid": "synq-051-inf", "language": "el_informal", "gold": ["syn-026"], "key_facts": ["να είναι γραπτή"], "base_qid": "synq-051"}
+{"qid": "synq-051-gl", "language": "greeklish", "gold": ["syn-026"], "key_facts": ["να είναι γραπτή"], "base_qid": "synq-051"}
+{"qid": "synq-052", "language": "el", "gold": ["syn-026"], "key_facts": ["ορισμένου χρόνου", "ημερομηνία λήξης"]}
+{"qid": "synq-052-inf", "language": "el_informal", "gold": ["syn-026"], "key_facts": ["ορισμένου χρόνου", "ημερομηνία λήξης"], "base_qid": "synq-052"}
+{"qid": "synq-052-gl", "language": "greeklish", "gold": ["syn-026"], "key_facts": ["ορισμένου χρόνου", "ημερομηνία λήξης"], "base_qid": "synq-052"}
+{"qid": "synq-053", "language": "el", "gold": ["syn-027"], "key_facts": ["κατά τον καύσωνα μειώνεται", "διαλείμματα"]}
+{"qid": "synq-053-inf", "language": "el_informal", "gold": ["syn-027"], "key_facts": ["κατά τον καύσωνα μειώνεται", "διαλείμματα"], "base_qid": "synq-053"}
+{"qid": "synq-053-gl", "language": "greeklish", "gold": ["syn-027"], "key_facts": ["κατά τον καύσωνα μειώνεται", "διαλείμματα"], "base_qid": "synq-053"}
+{"qid": "synq-054", "language": "el", "gold": ["syn-027"], "key_facts": ["διαλείμματα με νερό και σκιά"]}
+{"qid": "synq-054-inf", "language": "el_informal", "gold": ["syn-027"], "key_facts": ["διαλείμματα με νερό και σκιά"], "base_qid": "synq-054"}
+{"qid": "synq-054-gl", "language": "greeklish", "gold": ["syn-027"], "key_facts": ["διαλείμματα με νερό και σκιά"], "base_qid": "synq-054"}
+{"qid": "synq-055", "language": "el", "gold": ["syn-028"], "key_facts": ["γάντια", "μάσκα", "προστατευτική ενδυμασία"]}
+{"qid": "synq-055-inf", "language": "el_informal", "gold": ["syn-028"], "key_facts": ["γάντια", "μάσκα", "προστατευτική ενδυμασία"], "base_qid": "synq-055"}
+{"qid": "synq-055-gl", "language": "greeklish", "gold": ["syn-028"], "key_facts": ["γάντια", "μάσκα", "προστατευτική ενδυμασία"], "base_qid": "synq-055"}
+{"qid": "synq-056", "language": "el", "gold": ["syn-028"], "key_facts": ["γάντια", "μάσκα"]}
+{"qid": "synq-056-inf", "language": "el_informal", "gold": ["syn-028"], "key_facts": ["γάντια", "μάσκα"], "base_qid": "synq-056"}
+{"qid": "synq-056-gl", "language": "greeklish", "gold": ["syn-028"], "key_facts": ["γάντια", "μάσκα"], "base_qid": "synq-056"}
+{"qid": "synq-057", "language": "el", "gold": ["syn-029"], "key_facts": ["στον εργοδότη και στον ασφαλιστικό φορέα", "εργατικό ατύχημα"]}
+{"qid": "synq-057-inf", "language": "el_informal", "gold": ["syn-029"], "key_facts": ["στον εργοδότη και στον ασφαλιστικό φορέα", "εργατικό ατύχημα"], "base_qid": "synq-057"}
+{"qid": "synq-057-gl", "language": "greeklish", "gold": ["syn-029"], "key_facts": ["στον εργοδότη και στον ασφαλιστικό φορέα", "εργατικό ατύχημα"], "base_qid": "synq-057"}
+{"qid": "synq-058", "language": "el", "gold": ["syn-029"], "key_facts": ["εργατικό ατύχημα", "ασφαλιστικό φορέα"]}
+{"qid": "synq-058-inf", "language": "el_informal", "gold": ["syn-029"], "key_facts": ["εργατικό ατύχημα", "ασφαλιστικό φορέα"], "base_qid": "synq-058"}
+{"qid": "synq-058-gl", "language": "greeklish", "gold": ["syn-029"], "key_facts": ["εργατικό ατύχημα", "ασφαλιστικό φορέα"], "base_qid": "synq-058"}
+{"qid": "synq-059", "language": "el", "gold": ["syn-030"], "key_facts": ["χρόνια προϋπηρεσίας", "αποζημίωση απόλυσης"]}
+{"qid": "synq-059-inf", "language": "el_informal", "gold": ["syn-030"], "key_facts": ["χρόνια προϋπηρεσίας", "αποζημίωση απόλυσης"], "base_qid": "synq-059"}
+{"qid": "synq-059-gl", "language": "greeklish", "gold": ["syn-030"], "key_facts": ["χρόνια προϋπηρεσίας", "αποζημίωση απόλυσης"], "base_qid": "synq-059"}
+{"qid": "synq-060", "language": "el", "gold": ["syn-030"], "key_facts": ["με την καταγγελία της σύμβασης"]}
+{"qid": "synq-060-inf", "language": "el_informal", "gold": ["syn-030"], "key_facts": ["με την καταγγελία της σύμβασης"], "base_qid": "synq-060"}
+{"qid": "synq-060-gl", "language": "greeklish", "gold": ["syn-030"], "key_facts": ["με την καταγγελία της σύμβασης"], "base_qid": "synq-060"}
+{"qid": "synq-061", "language": "el", "gold": ["syn-031"], "key_facts": ["ΕΛΓΑ", "χαλάζι"]}
+{"qid": "synq-061-inf", "language": "el_informal", "gold": ["syn-031"], "key_facts": ["ΕΛΓΑ", "χαλάζι"], "base_qid": "synq-061"}
+{"qid": "synq-061-gl", "language": "greeklish", "gold": ["syn-031"], "key_facts": ["ΕΛΓΑ", "χαλάζι"], "base_qid": "synq-061"}
+{"qid": "synq-062", "language": "el", "gold": ["syn-031"], "key_facts": ["εντός είκοσι ημερών", "παγετό"]}
+{"qid": "synq-062-inf", "language": "el_informal", "gold": ["syn-031"], "key_facts": ["εντός είκοσι ημερών", "παγετό"], "base_qid": "synq-062"}
+{"qid": "synq-062-gl", "language": "greeklish", "gold": ["syn-031"], "key_facts": ["εντός είκοσι ημερών", "παγετό"], "base_qid": "synq-062"}
+{"qid": "synq-063", "language": "el", "gold": ["syn-032"], "key_facts": ["πραγματογνώμονα"]}
+{"qid": "synq-063-inf", "language": "el_informal", "gold": ["syn-032"], "key_facts": ["πραγματογνώμονα"], "base_qid": "synq-063"}
+{"qid": "synq-063-gl", "language": "greeklish", "gold": ["syn-032"], "key_facts": ["πραγματογνώμονα"], "base_qid": "synq-063"}
+{"qid": "synq-064", "language": "el", "gold": ["syn-032"], "key_facts": ["πρακτικό εκτίμησης", "πραγματογνώμονα"]}
+{"qid": "synq-064-inf", "language": "el_informal", "gold": ["syn-032"], "key_facts": ["πρακτικό εκτίμησης", "πραγματογνώμονα"], "base_qid": "synq-064"}
+{"qid": "synq-064-gl", "language": "greeklish", "gold": ["syn-032"], "key_facts": ["πρακτικό εκτίμησης", "πραγματογνώμονα"], "base_qid": "synq-064"}
+{"qid": "synq-065", "language": "el", "gold": ["syn-033"], "key_facts": ["πρόγραμμα βελτίωσης", "ψεκαστικού μηχανήματος"]}
+{"qid": "synq-065-inf", "language": "el_informal", "gold": ["syn-033"], "key_facts": ["πρόγραμμα βελτίωσης", "ψεκαστικού μηχανήματος"], "base_qid": "synq-065"}
+{"qid": "synq-065-gl", "language": "greeklish", "gold": ["syn-033"], "key_facts": ["πρόγραμμα βελτίωσης", "ψεκαστικού μηχανήματος"], "base_qid": "synq-065"}
+{"qid": "synq-066", "language": "el", "gold": ["syn-033"], "key_facts": ["τιμολόγια και προσφορές"]}
+{"qid": "synq-066-inf", "language": "el_informal", "gold": ["syn-033"], "key_facts": ["τιμολόγια και προσφορές"], "base_qid": "synq-066"}
+{"qid": "synq-066-gl", "language": "greeklish", "gold": ["syn-033"], "key_facts": ["τιμολόγια και προσφορές"], "base_qid": "synq-066"}
+{"qid": "synq-067", "language": "el", "gold": ["syn-034"], "key_facts": ["εξοικονομεί νερό", "λαχανοκαλλιέργειες"]}
+{"qid": "synq-067-inf", "language": "el_informal", "gold": ["syn-034"], "key_facts": ["εξοικονομεί νερό", "λαχανοκαλλιέργειες"], "base_qid": "synq-067"}
+{"qid": "synq-067-gl", "language": "greeklish", "gold": ["syn-034"], "key_facts": ["εξοικονομεί νερό", "λαχανοκαλλιέργειες"], "base_qid": "synq-067"}
+{"qid": "synq-068", "language": "el", "gold": ["syn-034"], "key_facts": ["ανάπτυξη των ζιζανίων", "μεταξύ των γραμμών"]}
+{"qid": "synq-068-inf", "language": "el_informal", "gold": ["syn-034"], "key_facts": ["ανάπτυξη των ζιζανίων", "μεταξύ των γραμμών"], "base_qid": "synq-068"}
+{"qid": "synq-068-gl", "language": "greeklish", "gold": ["syn-034"], "key_facts": ["ανάπτυξη των ζιζανίων", "μεταξύ των γραμμών"], "base_qid": "synq-068"}
+{"qid": "synq-069", "language": "el", "gold": ["syn-035"], "key_facts": ["υπηρεσία υδάτων", "γεώτρηση"]}
+{"qid": "synq-069-inf", "language": "el_informal", "gold": ["syn-035"], "key_facts": ["υπηρεσία υδάτων", "γεώτρηση"], "base_qid": "synq-069"}
+{"qid": "synq-069-gl", "language": "greeklish", "gold": ["syn-035"], "key_facts": ["υπηρεσία υδάτων", "γεώτρηση"], "base_qid": "synq-069"}
+{"qid": "synq-070", "language": "el", "gold": ["syn-035"], "key_facts": ["ισχύει για συγκεκριμένα έτη"]}
+{"qid": "synq-070-inf", "language": "el_informal", "gold": ["syn-035"], "key_facts": ["ισχύει για συγκεκριμένα έτη"], "base_qid": "synq-070"}
+{"qid": "synq-070-gl", "language": "greeklish", "gold": ["syn-035"], "key_facts": ["ισχύει για συγκεκριμένα έτη"], "base_qid": "synq-070"}
+{"qid": "synq-071", "language": "el", "gold": ["syn-036"], "key_facts": ["κάψιμο υπολειμμάτων καλλιέργειας", "απαγορεύουν"]}
+{"qid": "synq-071-inf", "language": "el_informal", "gold": ["syn-036"], "key_facts": ["κάψιμο υπολειμμάτων καλλιέργειας", "απαγορεύουν"], "base_qid": "synq-071"}
+{"qid": "synq-071-gl", "language": "greeklish", "gold": ["syn-036"], "key_facts": ["κάψιμο υπολειμμάτων καλλιέργειας", "απαγορεύουν"], "base_qid": "synq-071"}
+{"qid": "synq-072", "language": "el", "gold": ["syn-036"], "key_facts": ["πρόστιμο είναι υψηλό"]}
+{"qid": "synq-072-inf", "language": "el_informal", "gold": ["syn-036"], "key_facts": ["πρόστιμο είναι υψηλό"], "base_qid": "synq-072"}
+{"qid": "synq-072-gl", "language": "greeklish", "gold": ["syn-036"], "key_facts": ["πρόστιμο είναι υψηλό"], "base_qid": "synq-072"}
+{"qid": "synq-073", "language": "el", "gold": ["syn-037"], "key_facts": ["το φθινόπωρο", "ζιζανιοκτόνο"]}
+{"qid": "synq-073-inf", "language": "el_informal", "gold": ["syn-037"], "key_facts": ["το φθινόπωρο", "ζιζανιοκτόνο"], "base_qid": "synq-073"}
+{"qid": "synq-073-gl", "language": "greeklish", "gold": ["syn-037"], "key_facts": ["το φθινόπωρο", "ζιζανιοκτόνο"], "base_qid": "synq-073"}
+{"qid": "synq-074", "language": "el", "gold": ["syn-037"], "key_facts": ["δύο με τρία φύλλα"]}
+{"qid": "synq-074-inf", "language": "el_informal", "gold": ["syn-037"], "key_facts": ["δύο με τρία φύλλα"], "base_qid": "synq-074"}
+{"qid": "synq-074-gl", "language": "greeklish", "gold": ["syn-037"], "key_facts": ["δύο με τρία φύλλα"], "base_qid": "synq-074"}
+{"qid": "synq-075", "language": "el", "gold": ["syn-038"], "key_facts": ["δυνατός άνεμος", "μυκητοκτόνο"]}
+{"qid": "synq-075-inf", "language": "el_informal", "gold": ["syn-038"], "key_facts": ["δυνατός άνεμος", "μυκητοκτόνο"], "base_qid": "synq-075"}
+{"qid": "synq-075-gl", "language": "greeklish", "gold": ["syn-038"], "key_facts": ["δυνατός άνεμος", "μυκητοκτόνο"], "base_qid": "synq-075"}
+{"qid": "synq-076", "language": "el", "gold": ["syn-038"], "key_facts": ["παρασυρθεί το σκεύασμα", "γειτονικά χωράφια"]}
+{"qid": "synq-076-inf", "language": "el_informal", "gold": ["syn-038"], "key_facts": ["παρασυρθεί το σκεύασμα", "γειτονικά χωράφια"], "base_qid": "synq-076"}
+{"qid": "synq-076-gl", "language": "greeklish", "gold": ["syn-038"], "key_facts": ["παρασυρθεί το σκεύασμα", "γειτονικά χωράφια"], "base_qid": "synq-076"}
+{"qid": "synq-077", "language": "el", "gold": ["syn-039"], "key_facts": ["βαθμός μπομέ", "επιθυμητή τιμή"]}
+{"qid": "synq-077-inf", "language": "el_informal", "gold": ["syn-039"], "key_facts": ["βαθμός μπομέ", "επιθυμητή τιμή"], "base_qid": "synq-077"}
+{"qid": "synq-077-gl", "language": "greeklish", "gold": ["syn-039"], "key_facts": ["βαθμός μπομέ", "επιθυμητή τιμή"], "base_qid": "synq-077"}
+{"qid": "synq-078", "language": "el", "gold": ["syn-039"], "key_facts": ["βαθμός μπομέ", "κρασί της ποικιλίας"]}
+{"qid": "synq-078-inf", "language": "el_informal", "gold": ["syn-039"], "key_facts": ["βαθμός μπομέ", "κρασί της ποικιλίας"], "base_qid": "synq-078"}
+{"qid": "synq-078-gl", "language": "greeklish", "gold": ["syn-039"], "key_facts": ["βαθμός μπομέ", "κρασί της ποικιλίας"], "base_qid": "synq-078"}
+{"qid": "synq-079", "language": "el", "gold": ["syn-040"], "key_facts": ["ολοκληρώνεται τον χειμώνα", "πορτοκαλιών στην Κρήτη"]}
+{"qid": "synq-079-inf", "language": "el_informal", "gold": ["syn-040"], "key_facts": ["ολοκληρώνεται τον χειμώνα", "πορτοκαλιών στην Κρήτη"], "base_qid": "synq-079"}
+{"qid": "synq-079-gl", "language": "greeklish", "gold": ["syn-040"], "key_facts": ["ολοκληρώνεται τον χειμώνα", "πορτοκαλιών στην Κρήτη"], "base_qid": "synq-079"}
+{"qid": "synq-080", "language": "el", "gold": ["syn-040"], "key_facts": ["παγετό τις νυχτερινές ώρες"]}
+{"qid": "synq-080-inf", "language": "el_informal", "gold": ["syn-040"], "key_facts": ["παγετό τις νυχτερινές ώρες"], "base_qid": "synq-080"}
+{"qid": "synq-080-gl", "language": "greeklish", "gold": ["syn-040"], "key_facts": ["παγετό τις νυχτερινές ώρες"], "base_qid": "synq-080"}
+{"qid": "synq-081", "language": "el", "gold": ["syn-041"], "key_facts": ["κορωνέικη", "ελαιολάδου υψηλής ποιότητας"]}
+{"qid": "synq-081-inf", "language": "el_informal", "gold": ["syn-041"], "key_facts": ["κορωνέικη", "ελαιολάδου υψηλής ποιότητας"], "base_qid": "synq-081"}
+{"qid": "synq-081-gl", "language": "greeklish", "gold": ["syn-041"], "key_facts": ["κορωνέικη", "ελαιολάδου υψηλής ποιότητας"], "base_qid": "synq-081"}
+{"qid": "synq-082", "language": "el", "gold": ["syn-041"], "key_facts": ["κορωνέικη", "ορεινά"]}
+{"qid": "synq-082-inf", "language": "el_informal", "gold": ["syn-041"], "key_facts": ["κορωνέικη", "ορεινά"], "base_qid": "synq-082"}
+{"qid": "synq-082-gl", "language": "greeklish", "gold": ["syn-041"], "key_facts": ["κορωνέικη", "ορεινά"], "base_qid": "synq-082"}
+{"qid": "synq-083", "language": "el", "gold": ["syn-042"], "key_facts": ["εμβολιασμός της μηλιάς γίνεται την άνοιξη", "μοσχεύματα"]}
+{"qid": "synq-083-inf", "language": "el_informal", "gold": ["syn-042"], "key_facts": ["εμβολιασμός της μηλιάς γίνεται την άνοιξη", "μοσχεύματα"], "base_qid": "synq-083"}
+{"qid": "synq-083-gl", "language": "greeklish", "gold": ["syn-042"], "key_facts": ["εμβολιασμός της μηλιάς γίνεται την άνοιξη", "μοσχεύματα"], "base_qid": "synq-083"}
+{"qid": "synq-084", "language": "el", "gold": ["syn-042"], "key_facts": ["μοσχεύματα που κόβονται από υγιή δέντρα"]}
+{"qid": "synq-084-inf", "language": "el_informal", "gold": ["syn-042"], "key_facts": ["μοσχεύματα που κόβονται από υγιή δέντρα"], "base_qid": "synq-084"}
+{"qid": "synq-084-gl", "language": "greeklish", "gold": ["syn-042"], "key_facts": ["μοσχεύματα που κόβονται από υγιή δέντρα"], "base_qid": "synq-084"}
+{"qid": "synq-085", "language": "el", "gold": ["syn-043"], "key_facts": ["ψύχεται αμέσως μετά το άρμεγμα"]}
+{"qid": "synq-085-inf", "language": "el_informal", "gold": ["syn-043"], "key_facts": ["ψύχεται αμέσως μετά το άρμεγμα"], "base_qid": "synq-085"}
+{"qid": "synq-085-gl", "language": "greeklish", "gold": ["syn-043"], "key_facts": ["ψύχεται αμέσως μετά το άρμεγμα"], "base_qid": "synq-085"}
+{"qid": "synq-086", "language": "el", "gold": ["syn-043"], "key_facts": ["κάτω των έξι βαθμών"]}
+{"qid": "synq-086-inf", "language": "el_informal", "gold": ["syn-043"], "key_facts": ["κάτω των έξι βαθμών"], "base_qid": "synq-086"}
+{"qid": "synq-086-gl", "language": "greeklish", "gold": ["syn-043"], "key_facts": ["κάτω των έξι βαθμών"], "base_qid": "synq-086"}
+{"qid": "synq-087", "language": "el", "gold": ["syn-044"], "key_facts": ["άδεια τυροκομείου"]}
+{"qid": "synq-087-inf", "language": "el_informal", "gold": ["syn-044"], "key_facts": ["άδεια τυροκομείου"], "base_qid": "synq-087"}
+{"qid": "synq-087-gl", "language": "greeklish", "gold": ["syn-044"], "key_facts": ["άδεια τυροκομείου"], "base_qid": "synq-087"}
+{"qid": "synq-088", "language": "el", "gold": ["syn-044"], "key_facts": ["σήμανση της προέλευσης", "έλεγχος υγιεινής"]}
+{"qid": "synq-088-inf", "language": "el_informal", "gold": ["syn-044"], "key_facts": ["σήμανση της προέλευσης", "έλεγχος υγιεινής"], "base_qid": "synq-088"}
+{"qid": "synq-088-gl", "language": "greeklish", "gold": ["syn-044"], "key_facts": ["σήμανση της προέλευσης", "έλεγχος υγιεινής"], "base_qid": "synq-088"}
+{"qid": "synq-089", "language": "el", "gold": ["syn-045"], "key_facts": ["δεκατέσσερις ώρες φωτός"]}
+{"qid": "synq-089-inf", "language": "el_informal", "gold": ["syn-045"], "key_facts": ["δεκατέσσερις ώρες φωτός"], "base_qid": "synq-089"}
+{"qid": "synq-089-gl", "language": "greeklish", "gold": ["syn-045"], "key_facts": ["δεκατέσσερις ώρες φωτός"], "base_qid": "synq-089"}
+{"qid": "synq-090", "language": "el", "gold": ["syn-045"], "key_facts": ["τροφή με ασβέστιο", "γερό κέλυφος"]}
+{"qid": "synq-090-inf", "language": "el_informal", "gold": ["syn-045"], "key_facts": ["τροφή με ασβέστιο", "γερό κέλυφος"], "base_qid": "synq-090"}
+{"qid": "synq-090-gl", "language": "greeklish", "gold": ["syn-045"], "key_facts": ["τροφή με ασβέστιο", "γερό κέλυφος"], "base_qid": "synq-090"}
+{"qid": "synq-091", "language": "el", "gold": ["syn-046"], "key_facts": ["ειδικό όχημα", "επαρκή αερισμό"]}
+{"qid": "synq-091-inf", "language": "el_informal", "gold": ["syn-046"], "key_facts": ["ειδικό όχημα", "επαρκή αερισμό"], "base_qid": "synq-091"}
+{"qid": "synq-091-gl", "language": "greeklish", "gold": ["syn-046"], "key_facts": ["ειδικό όχημα", "επαρκή αερισμό"], "base_qid": "synq-091"}
+{"qid": "synq-092", "language": "el", "gold": ["syn-046"], "key_facts": ["πιστοποιητικό μεταφορέα"]}
+{"qid": "synq-092-inf", "language": "el_informal", "gold": ["syn-046"], "key_facts": ["πιστοποιητικό μεταφορέα"], "base_qid": "synq-092"}
+{"qid": "synq-092-gl", "language": "greeklish", "gold": ["syn-046"], "key_facts": ["πιστοποιητικό μεταφορέα"], "base_qid": "synq-092"}
+{"qid": "synq-093", "language": "el", "gold": ["syn-047"], "key_facts": ["ειδικό καθεστώς ΦΠΑ"]}
+{"qid": "synq-093-inf", "language": "el_informal", "gold": ["syn-047"], "key_facts": ["ειδικό καθεστώς ΦΠΑ"], "base_qid": "synq-093"}
+{"qid": "synq-093-gl", "language": "greeklish", "gold": ["syn-047"], "key_facts": ["ειδικό καθεστώς ΦΠΑ"], "base_qid": "synq-093"}
+{"qid": "synq-094", "language": "el", "gold": ["syn-047"], "key_facts": ["απαλλαγή από την υποχρέωση έκδοσης τιμολογίων"]}
+{"qid": "synq-094-inf", "language": "el_informal", "gold": ["syn-047"], "key_facts": ["απαλλαγή από την υποχρέωση έκδοσης τιμολογίων"], "base_qid": "synq-094"}
+{"qid": "synq-094-gl", "language": "greeklish", "gold": ["syn-047"], "key_facts": ["απαλλαγή από την υποχρέωση έκδοσης τιμολογίων"], "base_qid": "synq-094"}
+{"qid": "synq-095", "language": "el", "gold": ["syn-048"], "key_facts": ["ΕΡΓΑΝΗ", "την ημέρα που ξεκινά την εργασία"]}
+{"qid": "synq-095-inf", "language": "el_informal", "gold": ["syn-048"], "key_facts": ["ΕΡΓΑΝΗ", "την ημέρα που ξεκινά την εργασία"], "base_qid": "synq-095"}
+{"qid": "synq-095-gl", "language": "greeklish", "gold": ["syn-048"], "key_facts": ["ΕΡΓΑΝΗ", "την ημέρα που ξεκινά την εργασία"], "base_qid": "synq-095"}
+{"qid": "synq-096", "language": "el", "gold": ["syn-048"], "key_facts": ["αναγγελία πρόσληψης", "το αργότερο την ημέρα"]}
+{"qid": "synq-096-inf", "language": "el_informal", "gold": ["syn-048"], "key_facts": ["αναγγελία πρόσληψης", "το αργότερο την ημέρα"], "base_qid": "synq-096"}
+{"qid": "synq-096-gl", "language": "greeklish", "gold": ["syn-048"], "key_facts": ["αναγγελία πρόσληψης", "το αργότερο την ημέρα"], "base_qid": "synq-096"}
+{"qid": "synq-097", "language": "el", "gold": ["syn-049"], "key_facts": ["εννέα μήνες"]}
+{"qid": "synq-097-inf", "language": "el_informal", "gold": ["syn-049"], "key_facts": ["εννέα μήνες"], "base_qid": "synq-097"}
+{"qid": "synq-097-gl", "language": "greeklish", "gold": ["syn-049"], "key_facts": ["εννέα μήνες"], "base_qid": "synq-097"}
+{"qid": "synq-098", "language": "el", "gold": ["syn-049"], "key_facts": ["καταβάλλεται από τον ΕΦΚΑ"]}
+{"qid": "synq-098-inf", "language": "el_informal", "gold": ["syn-049"], "key_facts": ["καταβάλλεται από τον ΕΦΚΑ"], "base_qid": "synq-098"}
+{"qid": "synq-098-gl", "language": "greeklish", "gold": ["syn-049"], "key_facts": ["καταβάλλεται από τον ΕΦΚΑ"], "base_qid": "synq-098"}
+{"qid": "synq-099", "language": "el", "gold": ["syn-050"], "key_facts": ["ιατρική βεβαίωση"]}
+{"qid": "synq-099-inf", "language": "el_informal", "gold": ["syn-050"], "key_facts": ["ιατρική βεβαίωση"], "base_qid": "synq-099"}
+{"qid": "synq-099-gl", "language": "greeklish", "gold": ["syn-050"], "key_facts": ["ιατρική βεβαίωση"], "base_qid": "synq-099"}
+{"qid": "synq-100", "language": "el", "gold": ["syn-050"], "key_facts": ["ενημερώνει τον προϊστάμενο την ίδια ημέρα"]}
+{"qid": "synq-100-inf", "language": "el_informal", "gold": ["syn-050"], "key_facts": ["ενημερώνει τον προϊστάμενο την ίδια ημέρα"], "base_qid": "synq-100"}
+{"qid": "synq-100-gl", "language": "greeklish", "gold": ["syn-050"], "key_facts": ["ενημερώνει τον προϊστάμενο την ίδια ημέρα"], "base_qid": "synq-100"}
+{"qid": "synq-101", "language": "el", "gold": ["syn-051"], "key_facts": ["σαράντα ώρες"]}
+{"qid": "synq-101-inf", "language": "el_informal", "gold": ["syn-051"], "key_facts": ["σαράντα ώρες"], "base_qid": "synq-101"}
+{"qid": "synq-101-gl", "language": "greeklish", "gold": ["syn-051"], "key_facts": ["σαράντα ώρες"], "base_qid": "synq-101"}
+{"qid": "synq-102", "language": "el", "gold": ["syn-051"], "key_facts": ["προσαύξηση στο ωρομίσθιο", "υπερωρίες"]}
+{"qid": "synq-102-inf", "language": "el_informal", "gold": ["syn-051"], "key_facts": ["προσαύξηση στο ωρομίσθιο", "υπερωρίες"], "base_qid": "synq-102"}
+{"qid": "synq-102-gl", "language": "greeklish", "gold": ["syn-051"], "key_facts": ["προσαύξηση στο ωρομίσθιο", "υπερωρίες"], "base_qid": "synq-102"}
+{"qid": "synq-103", "language": "el", "gold": ["syn-052"], "key_facts": ["ρομποτικών αρμεκτικών", "σωστή υγιεινή"]}
+{"qid": "synq-103-inf", "language": "el_informal", "gold": ["syn-052"], "key_facts": ["ρομποτικών αρμεκτικών", "σωστή υγιεινή"], "base_qid": "synq-103"}
+{"qid": "synq-103-gl", "language": "greeklish", "gold": ["syn-052"], "key_facts": ["ρομποτικών αρμεκτικών", "σωστή υγιεινή"], "base_qid": "synq-103"}
+{"qid": "synq-104", "language": "el", "gold": ["syn-052"], "key_facts": ["λιγότερες μαστίτιδες"]}
+{"qid": "synq-104-inf", "language": "el_informal", "gold": ["syn-052"], "key_facts": ["λιγότερες μαστίτιδες"], "base_qid": "synq-104"}
+{"qid": "synq-104-gl", "language": "greeklish", "gold": ["syn-052"], "key_facts": ["λιγότερες μαστίτιδες"], "base_qid": "synq-104"}
+{"qid": "synq-105", "language": "el", "gold": ["syn-053"], "key_facts": ["αξιολόγηση απόδοσης των εργαζομένων γίνεται ετησίως"]}
+{"qid": "synq-105-inf", "language": "el_informal", "gold": ["syn-053"], "key_facts": ["αξιολόγηση απόδοσης των εργαζομένων γίνεται ετησίως"], "base_qid": "synq-105"}
+{"qid": "synq-105-gl", "language": "greeklish", "gold": ["syn-053"], "key_facts": ["αξιολόγηση απόδοσης των εργαζομένων γίνεται ετησίως"], "base_qid": "synq-105"}
+{"qid": "synq-106", "language": "el", "gold": ["syn-053"], "key_facts": ["γραπτή συνοπτική έκθεση", "συνάντηση μεταξύ προϊσταμένου και εργαζομένου"]}
+{"qid": "synq-106-inf", "language": "el_informal", "gold": ["syn-053"], "key_facts": ["γραπτή συνοπτική έκθεση", "συνάντηση μεταξύ προϊσταμένου και εργαζομένου"], "base_qid": "synq-106"}
+{"qid": "synq-106-gl", "language": "greeklish", "gold": ["syn-053"], "key_facts": ["γραπτή συνοπτική έκθεση", "συνάντηση μεταξύ προϊσταμένου και εργαζομένου"], "base_qid": "synq-106"}
+{"qid": "synq-107", "language": "el", "gold": ["syn-054"], "key_facts": ["άδεια οδήγησης κατηγορίας", "μικρό λεωφορείο"]}
+{"qid": "synq-107-inf", "language": "el_informal", "gold": ["syn-054"], "key_facts": ["άδεια οδήγησης κατηγορίας", "μικρό λεωφορείο"], "base_qid": "synq-107"}
+{"qid": "synq-107-gl", "language": "greeklish", "gold": ["syn-054"], "key_facts": ["άδεια οδήγησης κατηγορίας", "μικρό λεωφορείο"], "base_qid": "synq-107"}
+{"qid": "synq-108", "language": "el", "gold": ["syn-054"], "key_facts": ["ασφαλιστήριο συμβόλαιο επιβατών"]}
+{"qid": "synq-108-inf", "language": "el_informal", "gold": ["syn-054"], "key_facts": ["ασφαλιστήριο συμβόλαιο επιβατών"], "base_qid": "synq-108"}
+{"qid": "synq-108-gl", "language": "greeklish", "gold": ["syn-054"], "key_facts": ["ασφαλιστήριο συμβόλαιο επιβατών"], "base_qid": "synq-108"}
+{"qid": "synq-109", "language": "el", "gold": ["syn-055"], "key_facts": ["δύο έως τρία άτομα", "δονητή"]}
+{"qid": "synq-109-inf", "language": "el_informal", "gold": ["syn-055"], "key_facts": ["δύο έως τρία άτομα", "δονητή"], "base_qid": "synq-109"}
+{"qid": "synq-109-gl", "language": "greeklish", "gold": ["syn-055"], "key_facts": ["δύο έως τρία άτομα", "δονητή"], "base_qid": "synq-109"}
+{"qid": "synq-110", "language": "el", "gold": ["syn-055"], "key_facts": ["δίχτυα στο έδαφος"]}
+{"qid": "synq-110-inf", "language": "el_informal", "gold": ["syn-055"], "key_facts": ["δίχτυα στο έδαφος"], "base_qid": "synq-110"}
+{"qid": "synq-110-gl", "language": "greeklish", "gold": ["syn-055"], "key_facts": ["δίχτυα στο έδαφος"], "base_qid": "synq-110"}
+{"qid": "synq-111", "language": "el", "gold": ["syn-056"], "key_facts": ["κάμερα στον χώρο εργασίας", "καταγραφή ωραρίου"]}
+{"qid": "synq-111-inf", "language": "el_informal", "gold": ["syn-056"], "key_facts": ["κάμερα στον χώρο εργασίας", "καταγραφή ωραρίου"], "base_qid": "synq-111"}
+{"qid": "synq-111-gl", "language": "greeklish", "gold": ["syn-056"], "key_facts": ["κάμερα στον χώρο εργασίας", "καταγραφή ωραρίου"], "base_qid": "synq-111"}
+{"qid": "synq-112", "language": "el", "gold": ["syn-056"], "key_facts": ["προσωπικών δεδομένων των εργαζομένων", "ενημέρωση για την καταγραφή ωραρίου"]}
+{"qid": "synq-112-inf", "language": "el_informal", "gold": ["syn-056"], "key_facts": ["προσωπικών δεδομένων των εργαζομένων", "ενημέρωση για την καταγραφή ωραρίου"], "base_qid": "synq-112"}
+{"qid": "synq-112-gl", "language": "greeklish", "gold": ["syn-056"], "key_facts": ["προσωπικών δεδομένων των εργαζομένων", "ενημέρωση για την καταγραφή ωραρίου"], "base_qid": "synq-112"}
+{"qid": "synq-113", "language": "el", "gold": ["syn-057"], "key_facts": ["σωματείο ή επιτροπή", "συλλογικές διαπραγματεύσεις"]}
+{"qid": "synq-113-inf", "language": "el_informal", "gold": ["syn-057"], "key_facts": ["σωματείο ή επιτροπή", "συλλογικές διαπραγματεύσεις"], "base_qid": "synq-113"}
+{"qid": "synq-113-gl", "language": "greeklish", "gold": ["syn-057"], "key_facts": ["σωματείο ή επιτροπή", "συλλογικές διαπραγματεύσεις"], "base_qid": "synq-113"}
+{"qid": "synq-114", "language": "el", "gold": ["syn-057"], "key_facts": ["καθορίζουν τους κατώτατους μισθούς"]}
+{"qid": "synq-114-inf", "language": "el_informal", "gold": ["syn-057"], "key_facts": ["καθορίζουν τους κατώτατους μισθούς"], "base_qid": "synq-114"}
+{"qid": "synq-114-gl", "language": "greeklish", "gold": ["syn-057"], "key_facts": ["καθορίζουν τους κατώτατους μισθούς"], "base_qid": "synq-114"}
+{"qid": "synq-115", "language": "el", "gold": ["syn-058"], "key_facts": ["έξι μήνες", "φοιτητών γεωπονίας"]}
+{"qid": "synq-115-inf", "language": "el_informal", "gold": ["syn-058"], "key_facts": ["έξι μήνες", "φοιτητών γεωπονίας"], "base_qid": "synq-115"}
+{"qid": "synq-115-gl", "language": "greeklish", "gold": ["syn-058"], "key_facts": ["έξι μήνες", "φοιτητών γεωπονίας"], "base_qid": "synq-115"}
+{"qid": "synq-116", "language": "el", "gold": ["syn-058"], "key_facts": ["πρόγραμμα του πανεπιστημίου"]}
+{"qid": "synq-116-inf", "language": "el_informal", "gold": ["syn-058"], "key_facts": ["πρόγραμμα του πανεπιστημίου"], "base_qid": "synq-116"}
+{"qid": "synq-116-gl", "language": "greeklish", "gold": ["syn-058"], "key_facts": ["πρόγραμμα του πανεπιστημίου"], "base_qid": "synq-116"}
+{"qid": "synq-117", "language": "el", "gold": ["syn-059"], "key_facts": ["πρόγνωση βροχής και ανέμου", "προγραμματισμό της άρδευσης"]}
+{"qid": "synq-117-inf", "language": "el_informal", "gold": ["syn-059"], "key_facts": ["πρόγνωση βροχής και ανέμου", "προγραμματισμό της άρδευσης"], "base_qid": "synq-117"}
+{"qid": "synq-117-gl", "language": "greeklish", "gold": ["syn-059"], "key_facts": ["πρόγνωση βροχής και ανέμου", "προγραμματισμό της άρδευσης"], "base_qid": "synq-117"}
+{"qid": "synq-118", "language": "el", "gold": ["syn-059"], "key_facts": ["ψεκασμών της εβδομάδας", "πρόγνωση βροχής και ανέμου"]}
+{"qid": "synq-118-inf", "language": "el_informal", "gold": ["syn-059"], "key_facts": ["ψεκασμών της εβδομάδας", "πρόγνωση βροχής και ανέμου"], "base_qid": "synq-118"}
+{"qid": "synq-118-gl", "language": "greeklish", "gold": ["syn-059"], "key_facts": ["ψεκασμών της εβδομάδας", "πρόγνωση βροχής και ανέμου"], "base_qid": "synq-118"}
+{"qid": "synq-119", "language": "el", "gold": ["syn-060"], "key_facts": ["ηλιοαπολύμανση στο θερμοκήπιο", "διαφανές πλαστικό"]}
+{"qid": "synq-119-inf", "language": "el_informal", "gold": ["syn-060"], "key_facts": ["ηλιοαπολύμανση στο θερμοκήπιο", "διαφανές πλαστικό"], "base_qid": "synq-119"}
+{"qid": "synq-119-gl", "language": "greeklish", "gold": ["syn-060"], "key_facts": ["ηλιοαπολύμανση στο θερμοκήπιο", "διαφανές πλαστικό"], "base_qid": "synq-119"}
+{"qid": "synq-120", "language": "el", "gold": ["syn-060"], "key_facts": ["έξι εβδομάδες", "διαφανές πλαστικό"]}
+{"qid": "synq-120-inf", "language": "el_informal", "gold": ["syn-060"], "key_facts": ["έξι εβδομάδες", "διαφανές πλαστικό"], "base_qid": "synq-120"}
+{"qid": "synq-120-gl", "language": "greeklish", "gold": ["syn-060"], "key_facts": ["έξι εβδομάδες", "διαφανές πλαστικό"], "base_qid": "synq-120"}
+{"qid": "synq-121", "language": "el", "gold": ["syn-061"], "key_facts": ["ονομασία προέλευσης", "γεωγραφική ένδειξη"]}
+{"qid": "synq-121-inf", "language": "el_informal", "gold": ["syn-061"], "key_facts": ["ονομασία προέλευσης", "γεωγραφική ένδειξη"], "base_qid": "synq-121"}
+{"qid": "synq-121-gl", "language": "greeklish", "gold": ["syn-061"], "key_facts": ["ονομασία προέλευσης", "γεωγραφική ένδειξη"], "base_qid": "synq-121"}
+{"qid": "synq-122", "language": "el", "gold": ["syn-061"], "key_facts": ["ελέγχεται από φορέα πιστοποίησης"]}
+{"qid": "synq-122-inf", "language": "el_informal", "gold": ["syn-061"], "key_facts": ["ελέγχεται από φορέα πιστοποίησης"], "base_qid": "synq-122"}
+{"qid": "synq-122-gl", "language": "greeklish", "gold": ["syn-061"], "key_facts": ["ελέγχεται από φορέα πιστοποίησης"], "base_qid": "synq-122"}
+{"qid": "synq-123", "language": "el", "gold": ["syn-062"], "key_facts": ["κληματίδων στο σύρμα", "την άνοιξη"]}
+{"qid": "synq-123-inf", "language": "el_informal", "gold": ["syn-062"], "key_facts": ["κληματίδων στο σύρμα", "την άνοιξη"], "base_qid": "synq-123"}
+{"qid": "synq-123-gl", "language": "greeklish", "gold": ["syn-062"], "key_facts": ["κληματίδων στο σύρμα", "την άνοιξη"], "base_qid": "synq-123"}
+{"qid": "synq-124", "language": "el", "gold": ["syn-062"], "key_facts": ["να μην σπάνε από τον άνεμο", "κληματίδων"]}
+{"qid": "synq-124-inf", "language": "el_informal", "gold": ["syn-062"], "key_facts": ["να μην σπάνε από τον άνεμο", "κληματίδων"], "base_qid": "synq-124"}
+{"qid": "synq-124-gl", "language": "greeklish", "gold": ["syn-062"], "key_facts": ["να μην σπάνε από τον άνεμο", "κληματίδων"], "base_qid": "synq-124"}
+{"qid": "synq-125", "language": "el", "gold": ["syn-063"], "key_facts": ["δωρεάν παροχή συμβουλών γεωπόνου"]}
+{"qid": "synq-125-inf", "language": "el_informal", "gold": ["syn-063"], "key_facts": ["δωρεάν παροχή συμβουλών γεωπόνου"], "base_qid": "synq-125"}
+{"qid": "synq-125-gl", "language": "greeklish", "gold": ["syn-063"], "key_facts": ["δωρεάν παροχή συμβουλών γεωπόνου"], "base_qid": "synq-125"}
+{"qid": "synq-126", "language": "el", "gold": ["syn-063"], "key_facts": ["υπηρεσία γεωργικών εφαρμογών της περιφέρειας"]}
+{"qid": "synq-126-inf", "language": "el_informal", "gold": ["syn-063"], "key_facts": ["υπηρεσία γεωργικών εφαρμογών της περιφέρειας"], "base_qid": "synq-126"}
+{"qid": "synq-126-gl", "language": "greeklish", "gold": ["syn-063"], "key_facts": ["υπηρεσία γεωργικών εφαρμογών της περιφέρειας"], "base_qid": "synq-126"}
+{"qid": "synq-127", "language": "el", "gold": ["syn-064"], "key_facts": ["άδεια διαμονής", "εποχική εργασία"]}
+{"qid": "synq-127-inf", "language": "el_informal", "gold": ["syn-064"], "key_facts": ["άδεια διαμονής", "εποχική εργασία"], "base_qid": "synq-127"}
+{"qid": "synq-127-gl", "language": "greeklish", "gold": ["syn-064"], "key_facts": ["άδεια διαμονής", "εποχική εργασία"], "base_qid": "synq-127"}
+{"qid": "synq-128", "language": "el", "gold": ["syn-064"], "key_facts": ["άδεια διαμονής", "τρίτη χώρα"]}
+{"qid": "synq-128-inf", "language": "el_informal", "gold": ["syn-064"], "key_facts": ["άδεια διαμονής", "τρίτη χώρα"], "base_qid": "synq-128"}
+{"qid": "synq-128-gl", "language": "greeklish", "gold": ["syn-064"], "key_facts": ["άδεια διαμονής", "τρίτη χώρα"], "base_qid": "synq-128"}
+{"qid": "synq-en-001", "language": "en", "gold": ["syn-001"], "key_facts": ["τον χειμώνα", "περνά το φως"]}
+{"qid": "synq-en-002", "language": "en", "gold": ["syn-002"], "key_facts": ["παγίδες με φερομόνη", "πληθυσμός του εντόμου"]}
+{"qid": "synq-en-003", "language": "en", "gold": ["syn-003"], "key_facts": ["χρώμα των καρπών αρχίζει να αλλάζει", "χαμηλή οξύτητα"]}
+{"qid": "synq-en-004", "language": "en", "gold": ["syn-004"], "key_facts": ["περιορισμένο μετά τον τρύγο", "υπερβολική υγρασία"]}
+{"qid": "synq-en-005", "language": "en", "gold": ["syn-005"], "key_facts": ["χαλκούχα σκευάσματα", "πριν την άνθηση"]}
+{"qid": "synq-en-006", "language": "en", "gold": ["syn-006"], "key_facts": ["δύο δόσεις", "στην αρχή της ανθοφορίας"]}
+{"qid": "synq-en-007", "language": "en", "gold": ["syn-007"], "key_facts": ["δώδεκα βαθμούς"]}
+{"qid": "synq-en-008", "language": "en", "gold": ["syn-008"], "key_facts": ["κολλητικές παγίδες", "τετράνυχος"]}
+{"qid": "synq-en-009", "language": "en", "gold": ["syn-009"], "key_facts": ["δροσερό και σκοτεινό χώρο"]}
+{"qid": "synq-en-010", "language": "en", "gold": ["syn-010"], "key_facts": ["τουλάχιστον τρεις μήνες", "συχνό αναμόχλευμα του σωρού"]}
+{"qid": "synq-en-011", "language": "en", "gold": ["syn-011"], "key_facts": ["περιεκτικότητα σε οργανική ουσία", "ασβέστιο"]}
+{"qid": "synq-en-012", "language": "en", "gold": ["syn-012"], "key_facts": ["υψηλή πρωτεΐνη", "τριφύλλι"]}
+{"qid": "synq-en-013", "language": "en", "gold": ["syn-013"], "key_facts": ["από κτηνίατρο", "πανώλης των μικρών μηρυκαστικών"]}
+{"qid": "synq-en-014", "language": "en", "gold": ["syn-014"], "key_facts": ["ενώτιο", "εντός τεσσάρων μηνών"]}
+{"qid": "synq-en-015", "language": "en", "gold": ["syn-015"], "key_facts": ["βαρρόα", "προστασία των μελισσών"]}
+{"qid": "synq-en-016", "language": "en", "gold": ["syn-016"], "key_facts": ["τριετή περίοδο μετατροπής", "αναγνωρισμένο οργανισμό"]}
+{"qid": "synq-en-017", "language": "en", "gold": ["syn-017"], "key_facts": ["επιχειρηματικό σχέδιο", "ηλεκτρονικά μέσω της πλατφόρμας"]}
+{"qid": "synq-en-018", "language": "en", "gold": ["syn-018"], "key_facts": ["έλεγχο των δηλωμένων στρεμμάτων", "ενιαία ενίσχυση εισοδήματος"]}
+{"qid": "synq-en-019", "language": "en", "gold": ["syn-019"], "key_facts": ["μείωση της ενίσχυσης", "κάθε ημέρα καθυστέρησης"]}
+{"qid": "synq-en-020", "language": "en", "gold": ["syn-020"], "key_facts": ["ιδιωτικό συμφωνητικό", "ετήσιο μίσθωμα"]}
+{"qid": "synq-en-021", "language": "en", "gold": ["syn-021"], "key_facts": ["καταβάλλεται μηνιαία", "κατά κατηγορία"]}
+{"qid": "synq-en-022", "language": "en", "gold": ["syn-022"], "key_facts": ["ετήσιο τεχνικό έλεγχο και ασφάλιση", "επαρχιακό δρόμο"]}
+{"qid": "synq-en-023", "language": "en", "gold": ["syn-023"], "key_facts": ["δηλώνει κάθε εργάτη γης", "πριν από την έναρξη της εργασίας"]}
+{"qid": "synq-en-024", "language": "en", "gold": ["syn-024"], "key_facts": ["εργάσιμες ημέρες", "χρόνια υπηρεσίας"]}
+{"qid": "synq-en-025", "language": "en", "gold": ["syn-025"], "key_facts": ["ημερομίσθιο", "αναλογία επιδομάτων"]}
+{"qid": "synq-en-026", "language": "en", "gold": ["syn-026"], "key_facts": ["να είναι γραπτή", "ημερομηνία λήξης"]}
+{"qid": "synq-en-027", "language": "en", "gold": ["syn-027"], "key_facts": ["διαλείμματα με νερό και σκιά", "καύσωνα"]}
+{"qid": "synq-en-028", "language": "en", "gold": ["syn-028"], "key_facts": ["γάντια", "μάσκα", "προστατευτική ενδυμασία"]}
+{"qid": "synq-en-029", "language": "en", "gold": ["syn-029"], "key_facts": ["εργατικό ατύχημα", "ασφαλιστικό φορέα"]}
+{"qid": "synq-en-030", "language": "en", "gold": ["syn-030"], "key_facts": ["χρόνια προϋπηρεσίας", "αποζημίωση απόλυσης"]}
+{"qid": "synq-en-031", "language": "en", "gold": ["syn-031"], "key_facts": ["ΕΛΓΑ", "εντός είκοσι ημερών"]}
+{"qid": "synq-en-032", "language": "en", "gold": ["syn-032"], "key_facts": ["πρακτικό εκτίμησης", "πραγματογνώμονα"]}
+{"qid": "synq-en-033", "language": "en", "gold": ["syn-033"], "key_facts": ["πρόγραμμα βελτίωσης", "τιμολόγια και προσφορές"]}
+{"qid": "synq-en-034", "language": "en", "gold": ["syn-034"], "key_facts": ["εξοικονομεί νερό", "ανάπτυξη των ζιζανίων"]}
+{"qid": "synq-en-035", "language": "en", "gold": ["syn-035"], "key_facts": ["υπηρεσία υδάτων", "γεώτρηση"]}
+{"qid": "synq-en-036", "language": "en", "gold": ["syn-036"], "key_facts": ["κάψιμο υπολειμμάτων καλλιέργειας", "απαγορεύουν"]}
+{"qid": "synq-en-037", "language": "en", "gold": ["syn-037"], "key_facts": ["το φθινόπωρο", "ζιζανιοκτόνο"]}
+{"qid": "synq-en-038", "language": "en", "gold": ["syn-038"], "key_facts": ["δυνατός άνεμος", "μυκητοκτόνο"]}
+{"qid": "synq-en-039", "language": "en", "gold": ["syn-039"], "key_facts": ["βαθμός μπομέ", "επιθυμητή τιμή"]}
+{"qid": "synq-en-040", "language": "en", "gold": ["syn-040"], "key_facts": ["ολοκληρώνεται τον χειμώνα", "παγετό τις νυχτερινές ώρες"]}

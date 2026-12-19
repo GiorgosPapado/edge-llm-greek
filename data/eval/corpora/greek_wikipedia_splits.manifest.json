@@ -1,0 +1,1040 @@
+{
+  "source_id": "src-elwiki-20231101",
+  "seed": 0,
+  "token_count_kind": "proxy: characters / 2.5 (not a tokenizer measurement)",
+  "filters": {
+    "min_line_greek_ratio": 0.8,
+    "min_doc_chars": 1000,
+    "max_doc_chars": 50000,
+    "normalisation": "NFC, accents kept"
+  },
+  "date": "2026-12-06",
+  "git_sha": "5238162-dirty",
+  "source": {
+    "hf_repo": "wikimedia/wikipedia",
+    "revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+    "file": "20231101.el/train-00002-of-00003.parquet",
+    "sha256": "691862a68967f686155d3b8682b0c86b27e0292f5664b33bd6e873fb83e2b81c"
+  },
+  "sample_seed": 0,
+  "sample_modulus": 10,
+  "sample": "1/10 of documents by sha256(seed:doc_id); candidates after filter: 4468",
+  "greek_ratio_filter": {
+    "lines": 133538,
+    "lines_kept": 113767,
+    "chars": 21487766,
+    "chars_kept": 19897038,
+    "share_lines_dropped": 0.1481,
+    "share_chars_dropped": 0.074
+  },
+  "split_text_sha256": {
+    "calibration.txt": "59ff21b945ff89f902e98c6f927e5b3cd3f42cc8d2b06025142ee1804333fe47",
+    "heldout_wikipedia_shard2.txt": "b5a28c3304f958ea10da6a63553136f389fe570c03aeaa60e208560cb08dcefb"
+  },
+  "heldout_agri": "not built: EUR-Lex fetch blocked by WAF challenge (see sources.yaml); no agri held-out set",
+  "label": "desktop proxy, not a phone measurement; token counts are a proxy; text not committed. The held-out set is ONE Wikipedia shard in the same distribution as the calibration set: an imatrix built from the calibration text has an in-distribution advantage, absolute perplexity is likely contaminated, only within-model deltas are meaningful. No agri held-out set exists.",
+  "splits": {
+    "calibration": {
+      "counts": {
+        "documents": 125,
+        "characters": 502652,
+        "token_proxy": 201061
+      },
+      "documents": [
+        {
+          "doc_id": "elwiki-792079",
+          "chars": 1510,
+          "text_sha256": "19d0520bd0608ea3b6786f73b060d4e967bc366baf9a56b8a9990130469ea66b"
+        },
+        {
+          "doc_id": "elwiki-741971",
+          "chars": 3285,
+          "text_sha256": "d020630aed303bbf647806c94508c384622714589bac21e0fc340365c5cf74fa"
+        },
+        {
+          "doc_id": "elwiki-738486",
+          "chars": 3790,
+          "text_sha256": "dd6782af1c7fae3a51848c84ca0feff3a2518f44b066e4b9d9321286fa6b81a4"
+        },
+        {
+          "doc_id": "elwiki-635900",
+          "chars": 1260,
+          "text_sha256": "805f9d64ecd73f311152d13aab1b37387c4b6911a02c3403bf32a327018cf7f8"
+        },
+        {
+          "doc_id": "elwiki-768357",
+          "chars": 1227,
+          "text_sha256": "84b3f0c97db272c0f8e2493c0f7e2b9a41b9525c1b8262a96d811aafa857d9f0"
+        },
+        {
+          "doc_id": "elwiki-735074",
+          "chars": 9082,
+          "text_sha256": "3b33b9acf7eaa40cc85f6c4bff6d7b6cdc7968242eba8d4447dcdc38cab56158"
+        },
+        {
+          "doc_id": "elwiki-792504",
+          "chars": 2571,
+          "text_sha256": "215af9e026e81dba7cf3d5282974d2be6e0818867011ff9460b1506ec17b19fc"
+        },
+        {
+          "doc_id": "elwiki-783373",
+          "chars": 1137,
+          "text_sha256": "80b9135074b8bc95b9e7749e004515834d3e0cc543a5a31e86d74863eb45a47e"
+        },
+        {
+          "doc_id": "elwiki-757202",
+          "chars": 1689,
+          "text_sha256": "af79799e8dff647c143e5e272be26f58927c3b17e1713b243deee0850b57b644"
+        },
+        {
+          "doc_id": "elwiki-726528",
+          "chars": 1662,
+          "text_sha256": "c9973772bc72c0cd590ecdad92cca0f33fc4e9c12d62b2c8ce57d4da85dada32"
+        },
+        {
+          "doc_id": "elwiki-721746",
+          "chars": 2811,
+          "text_sha256": "bef5948a8c877b7d21a8be37f10da226eb80900287acb36cfa3b9ba88212977b"
+        },
+        {
+          "doc_id": "elwiki-626820",
+          "chars": 2098,
+          "text_sha256": "6d827b50bbb497eb1c889c9735ba6db02834a1c06319dada6973c375c928aaa0"
+        },
+        {
+          "doc_id": "elwiki-641800",
+          "chars": 6280,
+          "text_sha256": "332ab01b7e909e46be400d6d2a2aea3de2c690c0c99e55f4f135a9e395bf9faf"
+        },
+        {
+          "doc_id": "elwiki-820251",
+          "chars": 3546,
+          "text_sha256": "4f7e984ffd8548a1b109e94bdfa6c7eab9ad182e5bf86a32d94449b89a7bade2"
+        },
+        {
+          "doc_id": "elwiki-749754",
+          "chars": 5066,
+          "text_sha256": "71cb2cfd57f0c879bce063d5c887f5ffcfaf9d28874df00f762400ae8804524f"
+        },
+        {
+          "doc_id": "elwiki-713715",
+          "chars": 16564,
+          "text_sha256": "dd9aacc4c10738c64a2c74e65f1438845c3f12c722960f25bf13c3f3902bcab7"
+        },
+        {
+          "doc_id": "elwiki-757780",
+          "chars": 3122,
+          "text_sha256": "b93dacfde763ebe56b87cb534a753a2542bce5dd9a8eb1ad3813022a89c14d98"
+        },
+        {
+          "doc_id": "elwiki-709167",
+          "chars": 2672,
+          "text_sha256": "85ea9135e43fd42d93f2215780df48723d964a713cb149d3eb00e5e643462337"
+        },
+        {
+          "doc_id": "elwiki-616758",
+          "chars": 4358,
+          "text_sha256": "2d03f08cdad33ee2003c90c68805cff1a9e0da0456c83880cb0585d32e46c9cb"
+        },
+        {
+          "doc_id": "elwiki-708529",
+          "chars": 22275,
+          "text_sha256": "1ba752cd7b2f2b607ea3b4ece9eeb71dc7825176ad5e0e6d4263c361f6b3e0d1"
+        },
+        {
+          "doc_id": "elwiki-783796",
+          "chars": 3038,
+          "text_sha256": "122a25ce8c0a9547e6c46f8787f1b71fad92c6d35c3c17a6d133b1c71070e074"
+        },
+        {
+          "doc_id": "elwiki-658181",
+          "chars": 1106,
+          "text_sha256": "64c46e68d23b3ccb87c8d776f94cdccd8bc96241f2b4cb705abf8399451ba345"
+        },
+        {
+          "doc_id": "elwiki-611471",
+          "chars": 8724,
+          "text_sha256": "b57022b4588c6f62ef89c8cd717119eb64bc953db7fa5fb4dd71609c3f7b02fb"
+        },
+        {
+          "doc_id": "elwiki-641579",
+          "chars": 3786,
+          "text_sha256": "12fd7facb62930a3cd641363bf533bcae50e30e722dafc835061afe93e891851"
+        },
+        {
+          "doc_id": "elwiki-674499",
+          "chars": 11623,
+          "text_sha256": "ba385106f7690c64f45d9e3e726261cbf3c433b8902aef8fc89f1adb6aa54938"
+        },
+        {
+          "doc_id": "elwiki-719280",
+          "chars": 4845,
+          "text_sha256": "65e0be5af06c5e814fb0a0a6d55b94fd2a72adcf07610f31b5580fbf2e77d2c2"
+        },
+        {
+          "doc_id": "elwiki-733585",
+          "chars": 1652,
+          "text_sha256": "c347159bae4a09474b666cff8dba58faaaed7df1f07e9adc09111170d86aee23"
+        },
+        {
+          "doc_id": "elwiki-727502",
+          "chars": 9413,
+          "text_sha256": "2e273b55d4d39be3160387f719bd5112acadb5a64cfa497115088bded208518c"
+        },
+        {
+          "doc_id": "elwiki-824110",
+          "chars": 1870,
+          "text_sha256": "ef8b6897ec76eb14ef982bbe93bd6582a374877dc57f70a555bd309c6f1c0be8"
+        },
+        {
+          "doc_id": "elwiki-747586",
+          "chars": 18764,
+          "text_sha256": "0254d1a34bc07a8b34429941165ee04a5a1e68bfa7ef6b0da0070c7d5f7862b8"
+        },
+        {
+          "doc_id": "elwiki-708075",
+          "chars": 1519,
+          "text_sha256": "fc340f59558911d68169e26fb2c7c02546048c578c839c6d420a7abf807acd24"
+        },
+        {
+          "doc_id": "elwiki-621555",
+          "chars": 1612,
+          "text_sha256": "f84f731cf9b55894928359af155ef2c972772a0a5e7dd70767782c491736d9aa"
+        },
+        {
+          "doc_id": "elwiki-779506",
+          "chars": 1456,
+          "text_sha256": "777be859da9046a54e991d30723422dcc6caa9840a4410eed4a912de9d640492"
+        },
+        {
+          "doc_id": "elwiki-814774",
+          "chars": 5299,
+          "text_sha256": "0ffb9a51e2fe26513f7dcd17465709017af4af6925ca0bdaa2a6ddbd9595e665"
+        },
+        {
+          "doc_id": "elwiki-745737",
+          "chars": 1193,
+          "text_sha256": "24c26d643e6a63e22e8bd76d8cbd2e665d9fe0cbae829edf050f6469b0826367"
+        },
+        {
+          "doc_id": "elwiki-839331",
+          "chars": 15258,
+          "text_sha256": "cc21b75c3d0b667b328b1a544361e804a845ab811c4834746a00ff0174d60f1e"
+        },
+        {
+          "doc_id": "elwiki-608117",
+          "chars": 1232,
+          "text_sha256": "95ed123cc3b2662746437c0fd62816bc506d09c509896cbd510e3e864b39aec0"
+        },
+        {
+          "doc_id": "elwiki-631021",
+          "chars": 3227,
+          "text_sha256": "20763856008737c5a7ff196e90a72dbc9687cb2b211e3ebfb63e6008835cb26a"
+        },
+        {
+          "doc_id": "elwiki-635041",
+          "chars": 1928,
+          "text_sha256": "cf9034f9e1d3ece0492505a98ff7709fe683003bd70f1175688b7c1c0de3c017"
+        },
+        {
+          "doc_id": "elwiki-797206",
+          "chars": 12744,
+          "text_sha256": "62024da97b1beb553146bf71f161071526c709a31a970cb0e40f788c6a681eef"
+        },
+        {
+          "doc_id": "elwiki-613736",
+          "chars": 6051,
+          "text_sha256": "0cf020d59dc9286fc4977338771a25452c121eab0ba94eb3af4193473d9e519b"
+        },
+        {
+          "doc_id": "elwiki-689708",
+          "chars": 3116,
+          "text_sha256": "5bf59c68d012de5198f23dd79d82407ec75d03db53e4917eb1d0c05065d2ad20"
+        },
+        {
+          "doc_id": "elwiki-613084",
+          "chars": 4147,
+          "text_sha256": "5d5dfaf128bf659aaf010545e14b03ab62018e5515573a1244719b4d55ab3801"
+        },
+        {
+          "doc_id": "elwiki-842841",
+          "chars": 1403,
+          "text_sha256": "5a98f4a45a07671328608e4b537cfcfeaaa5c9461b5105c2c28beb7ec29a45ee"
+        },
+        {
+          "doc_id": "elwiki-632144",
+          "chars": 2759,
+          "text_sha256": "c2892f5deed861f54615c2caa9938114416b6c52469b8306fb49c60c2b554595"
+        },
+        {
+          "doc_id": "elwiki-767277",
+          "chars": 1151,
+          "text_sha256": "bb8760a3f61b473febd69b5d6d22bc66bf974eb95e60d0d54f33659e113bacf9"
+        },
+        {
+          "doc_id": "elwiki-721737",
+          "chars": 2413,
+          "text_sha256": "59d9472ca2da6276592ad75290b67a1b2782580dacab0ad2acb2c55e03e55492"
+        },
+        {
+          "doc_id": "elwiki-629153",
+          "chars": 1902,
+          "text_sha256": "99068f79dc9e382ee077aa3ba7fffdf8b2e74330db2555da50c6ed548408b68d"
+        },
+        {
+          "doc_id": "elwiki-632989",
+          "chars": 2697,
+          "text_sha256": "2e5ef55ce597f26f9d9dbc8a229c20490fb0c4a4350d6850b0306fc8af9d9074"
+        },
+        {
+          "doc_id": "elwiki-716389",
+          "chars": 1708,
+          "text_sha256": "e677b3327b82b822d1c5cc2d421e7f70a0cadd219d7f755770051da9a166e513"
+        },
+        {
+          "doc_id": "elwiki-671509",
+          "chars": 1632,
+          "text_sha256": "488e8d442527833f1f0d5b3b916f5f83faa506b579dffe57bcb26584eac95b1e"
+        },
+        {
+          "doc_id": "elwiki-730315",
+          "chars": 5473,
+          "text_sha256": "38b0cf8f6a0487a3d0b91711f01d37c24ab96524a5228e84008ec87cdc1f1dbd"
+        },
+        {
+          "doc_id": "elwiki-680435",
+          "chars": 1591,
+          "text_sha256": "b569c81893806d10699433ff9e5a54e2b04005f716595f4725b0108796f2b414"
+        },
+        {
+          "doc_id": "elwiki-747347",
+          "chars": 2863,
+          "text_sha256": "fe99b883b3a1c2b70b2a48a5ac25e569e52790b105729fb36419deef67b2e329"
+        },
+        {
+          "doc_id": "elwiki-666020",
+          "chars": 1079,
+          "text_sha256": "21e85ba90ac618f7cac3865dfaaf837f6eb4c192fdcd464558ec874a0c3820d7"
+        },
+        {
+          "doc_id": "elwiki-634982",
+          "chars": 7385,
+          "text_sha256": "3d08e6268b8bb82b0780e7aaad7c376ee41aa8c959447415bdb31dfbf21cdf90"
+        },
+        {
+          "doc_id": "elwiki-830100",
+          "chars": 2652,
+          "text_sha256": "24adfe01ddd97d56635754837bbb2ef09efa2f2b39784c0c00e010b3bf199373"
+        },
+        {
+          "doc_id": "elwiki-610656",
+          "chars": 2880,
+          "text_sha256": "e723215a09dc8501c2761f9e79d43152de4a25e0fd6ce5406880dd1fbfffd8d9"
+        },
+        {
+          "doc_id": "elwiki-806170",
+          "chars": 2524,
+          "text_sha256": "d44e349da695b49c4da418c84a0cb63620ef1941c013edd551fdbe0aeb3a12ea"
+        },
+        {
+          "doc_id": "elwiki-683652",
+          "chars": 2000,
+          "text_sha256": "dcbf5dd832931063310125fa99cfb2b4619428cf5d545f3c15481c965cdd1000"
+        },
+        {
+          "doc_id": "elwiki-737753",
+          "chars": 3681,
+          "text_sha256": "5778bbd742b16988c5d70016478ae5b5adc7c6fb17504b9be44a080630df158b"
+        },
+        {
+          "doc_id": "elwiki-774945",
+          "chars": 1431,
+          "text_sha256": "b8d84b890625d40209cf4475157b25b4dc92be5005ee344a843a4e3dd761ae6c"
+        },
+        {
+          "doc_id": "elwiki-719016",
+          "chars": 1062,
+          "text_sha256": "5c437b78a823db5cab20d44cb6fc611cc4c088f816c585a8e4ba6c99134281c6"
+        },
+        {
+          "doc_id": "elwiki-629772",
+          "chars": 2140,
+          "text_sha256": "f8b39c8b065ce913f08a35c5d15fac902cf5635320b8722d1dd7bf8642b1543b"
+        },
+        {
+          "doc_id": "elwiki-757741",
+          "chars": 4939,
+          "text_sha256": "3e23186343406778f2c6044d37b5b37b9814c794b3c0a5055f019f7098395cf0"
+        },
+        {
+          "doc_id": "elwiki-793531",
+          "chars": 1849,
+          "text_sha256": "58afa5febe771eeafb84c03203503e9e6bcc74501833e5e482bd19ebd000d481"
+        },
+        {
+          "doc_id": "elwiki-747682",
+          "chars": 2892,
+          "text_sha256": "9b0f1801ea30af618927f87c872e0cd1cb24ccd3d8100f38435cbcfe8422903f"
+        },
+        {
+          "doc_id": "elwiki-805075",
+          "chars": 9960,
+          "text_sha256": "61b062c0dca6ee8fc4fbfb2b97d96d0a606e3e86eb9992fcf1c656ade9527fef"
+        },
+        {
+          "doc_id": "elwiki-675057",
+          "chars": 1055,
+          "text_sha256": "faae9d2e47e0caa8caa7c55baee368387d4700aa45753a7c240e3c007270d97e"
+        },
+        {
+          "doc_id": "elwiki-708512",
+          "chars": 3932,
+          "text_sha256": "2e715e163ae882f5103e0a221ea19ff75ccd906b6a31ea93d4b096a53363137c"
+        },
+        {
+          "doc_id": "elwiki-714558",
+          "chars": 1122,
+          "text_sha256": "0216d634fcffeadcdcab74d875b5a33dd3dba03055648b720febac6e5cb7c494"
+        },
+        {
+          "doc_id": "elwiki-801523",
+          "chars": 1369,
+          "text_sha256": "2ad7896809fbf008547bab0e00806a58e79908c63cd94b1343a10a78c2816afc"
+        },
+        {
+          "doc_id": "elwiki-707445",
+          "chars": 2037,
+          "text_sha256": "5f86e12a534f485d7166789dcd5290ed401cd48819e839fcd3d474688fa37d36"
+        },
+        {
+          "doc_id": "elwiki-607980",
+          "chars": 1239,
+          "text_sha256": "ef50d0574d0e00b9a2661df623c9053eb4ca31ea36a1f12d7e51520f432af9cf"
+        },
+        {
+          "doc_id": "elwiki-779656",
+          "chars": 1184,
+          "text_sha256": "933908aa8fd142253c753b2ba999eeb1643073e1c6b25ce5f400ecbd5f8f6f81"
+        },
+        {
+          "doc_id": "elwiki-779044",
+          "chars": 3530,
+          "text_sha256": "aea69cda6eda3ca53f3889c70190b49031eed65a762caa0403b228f9b0e6cc37"
+        },
+        {
+          "doc_id": "elwiki-782187",
+          "chars": 6136,
+          "text_sha256": "71e28c81c98d8ac8674433212d7ffb67c94ecfdf5b134ffa958b9f97f1e95f57"
+        },
+        {
+          "doc_id": "elwiki-787431",
+          "chars": 1247,
+          "text_sha256": "85919939bbd2d591cfb6756b60d78c5547ef1d07689659143a09104c7eca536b"
+        },
+        {
+          "doc_id": "elwiki-609665",
+          "chars": 1288,
+          "text_sha256": "91db4112a0946f4325a28d66418634334e26cf5676c61bd34ff0d7f85353e4e1"
+        },
+        {
+          "doc_id": "elwiki-827281",
+          "chars": 1643,
+          "text_sha256": "95403c8aede8d1edad66b472efd62223e3d97be6ab71d564b6d391b2b26a1162"
+        },
+        {
+          "doc_id": "elwiki-742180",
+          "chars": 3770,
+          "text_sha256": "122c5e56043f83da1bb998e43a73163e57cbe2d587efc1519ec4947342d7bf00"
+        },
+        {
+          "doc_id": "elwiki-730522",
+          "chars": 1374,
+          "text_sha256": "7da044948e1e31796c242632ee80ba71a2a8f3e07e43602be2f4a96eac8d17ac"
+        },
+        {
+          "doc_id": "elwiki-612428",
+          "chars": 5405,
+          "text_sha256": "002ec5909a14d48e35c2f3cdd0733eb7ed3ffd2afb4a403021c68924e685f50c"
+        },
+        {
+          "doc_id": "elwiki-749293",
+          "chars": 1014,
+          "text_sha256": "2a997831d0644dc107ade7cbaf8fbedbe6aa005115b057286b8821e983e308de"
+        },
+        {
+          "doc_id": "elwiki-847001",
+          "chars": 3267,
+          "text_sha256": "7bbd9fb809b634660e58ffb8feddf8e18e15aab8481e98ecbfae1cf9f609252e"
+        },
+        {
+          "doc_id": "elwiki-782970",
+          "chars": 2537,
+          "text_sha256": "af60aff1c785a77aba08f9afef109059af2de85d60a558c01003fdc5273cb704"
+        },
+        {
+          "doc_id": "elwiki-729037",
+          "chars": 2405,
+          "text_sha256": "d53972673801a37d1aa60109a99dabc9c8cfc81a709a1aa7883af0fddf67a9c4"
+        },
+        {
+          "doc_id": "elwiki-616353",
+          "chars": 1631,
+          "text_sha256": "326246ab7f9e001633154187ee0987cb672d15829e956530dacfd8da14b1e033"
+        },
+        {
+          "doc_id": "elwiki-838671",
+          "chars": 1549,
+          "text_sha256": "3ab3e0ca4486a81fdbe3c4f43f394b902b52ee4d5d4d7437272379e6759bf23a"
+        },
+        {
+          "doc_id": "elwiki-813620",
+          "chars": 1260,
+          "text_sha256": "a6888113a0c0608c93159b481d9eedb34876e5d659b476b20980fc6d5322e699"
+        },
+        {
+          "doc_id": "elwiki-775270",
+          "chars": 1897,
+          "text_sha256": "b18386d3c52a057998c6cddcc5d4f3e2a9f687e962287a09b24ee84761f5ff51"
+        },
+        {
+          "doc_id": "elwiki-633293",
+          "chars": 1101,
+          "text_sha256": "1f142cfe51d0869fc779836ea08157a44acce81981acf0eff87890088ff14c16"
+        },
+        {
+          "doc_id": "elwiki-806459",
+          "chars": 1392,
+          "text_sha256": "a1f705c86536594d353ada604c2a1b532da45801fa166e49306dc0a9765b8559"
+        },
+        {
+          "doc_id": "elwiki-803471",
+          "chars": 25345,
+          "text_sha256": "0ddf246930ea9176b892c1eb5f341538e8ad3d41e3f8dbd2a77458de0aa11acc"
+        },
+        {
+          "doc_id": "elwiki-665196",
+          "chars": 1078,
+          "text_sha256": "ba0f5a9249c2c828b46802a58c4badbcacabf7d4cce063f902cb75834aaff4f3"
+        },
+        {
+          "doc_id": "elwiki-631662",
+          "chars": 1951,
+          "text_sha256": "36713baee9521e14d9d8a43550ad5d91567a918cdcb8b8fd4cc22b4c5c23752c"
+        },
+        {
+          "doc_id": "elwiki-814402",
+          "chars": 6700,
+          "text_sha256": "594e4597b958d5817d218eca19d4e9151977483675ac90ea76ba961b1dfefa4f"
+        },
+        {
+          "doc_id": "elwiki-806372",
+          "chars": 3560,
+          "text_sha256": "f931986f2454bf0a3947d92bbe9648a2a6b923d74c5e33ce14c92f92412a26ee"
+        },
+        {
+          "doc_id": "elwiki-826792",
+          "chars": 3659,
+          "text_sha256": "2218c5b6e5694583707188b24258b3e297d60252ff0413cd49d576a7e041af49"
+        },
+        {
+          "doc_id": "elwiki-826767",
+          "chars": 5138,
+          "text_sha256": "305b1f8440dc27d81fe90ad34844e50463d85a63b4f6c94e8c80a8b1c4f2c0d2"
+        },
+        {
+          "doc_id": "elwiki-718403",
+          "chars": 1240,
+          "text_sha256": "73fc34f80f7643d2787393ec9f84d016360fd0cfef31a939fa5ad2d2e92affb9"
+        },
+        {
+          "doc_id": "elwiki-801263",
+          "chars": 19897,
+          "text_sha256": "7d00c14eaa0f93999a25642fddfccdb369e8c3a33624146f1f55f40fc901e876"
+        },
+        {
+          "doc_id": "elwiki-848925",
+          "chars": 5591,
+          "text_sha256": "01b3172f5b70361c7ceb69ac87a6821497c81823d1e4013b08b0b7c3019c8195"
+        },
+        {
+          "doc_id": "elwiki-631919",
+          "chars": 1438,
+          "text_sha256": "4f40ee1056954d180e13c60ce6e9cb4494029f78618932846d88c148633ff75c"
+        },
+        {
+          "doc_id": "elwiki-654709",
+          "chars": 3403,
+          "text_sha256": "15b37e1f9068e31dd95efbed05be87191b819fb209b904577382868a57ad6fe6"
+        },
+        {
+          "doc_id": "elwiki-718029",
+          "chars": 4079,
+          "text_sha256": "d5a3e74197ac1b19912340581b4dbb851da595b32053850c380decc1e6a36198"
+        },
+        {
+          "doc_id": "elwiki-620137",
+          "chars": 2608,
+          "text_sha256": "9b32d81ff84b4e1e0767c4ee052402709c8c79547240a79e1bb65e0b04b206d4"
+        },
+        {
+          "doc_id": "elwiki-848332",
+          "chars": 1944,
+          "text_sha256": "5ccaee6d50a5a99be8c5385fa2ffef893851e35f20ae83cbf8c465f358f8af02"
+        },
+        {
+          "doc_id": "elwiki-832490",
+          "chars": 4328,
+          "text_sha256": "ad9823f2c1748e3e04b7081e71c149f59cdb3056d5c05e506ad3946b8299ae0f"
+        },
+        {
+          "doc_id": "elwiki-725879",
+          "chars": 5050,
+          "text_sha256": "db15703619b7c3e7ab28b8e50f827e72911a162e8da668fd785364f60eebfa1a"
+        },
+        {
+          "doc_id": "elwiki-651546",
+          "chars": 2260,
+          "text_sha256": "2547eac30ecfe105fea500e200b40da57c32320b86492b3115f3558f0ca01dd3"
+        },
+        {
+          "doc_id": "elwiki-622154",
+          "chars": 7785,
+          "text_sha256": "9b14ea67d6f5175e825d0f57ee2e2198e91ee64bdfc68f5d956dcb98c0b9de27"
+        },
+        {
+          "doc_id": "elwiki-812316",
+          "chars": 7031,
+          "text_sha256": "5e6de7181ba5e94cb93620502516ddb782199774e36ad9fc903221a74b4f91f4"
+        },
+        {
+          "doc_id": "elwiki-742330",
+          "chars": 1512,
+          "text_sha256": "e5a50586167d249f659bdf56eb3479060a43a0126e91d4908c5683250e9563b9"
+        },
+        {
+          "doc_id": "elwiki-713223",
+          "chars": 6910,
+          "text_sha256": "021b183022cf68688f8ebf76d5f90c9c5a3582867b89ecea61420e84954212d9"
+        },
+        {
+          "doc_id": "elwiki-784979",
+          "chars": 1225,
+          "text_sha256": "7c257fbf2aa0573500e20e4f6ce64a00b28c17599ba4308613fbe66ac2f1dcfd"
+        },
+        {
+          "doc_id": "elwiki-772049",
+          "chars": 2641,
+          "text_sha256": "9e8e3157db7df45c6824b51d5fc79a9b8ba8436efa1cd6b82339786d074e9e64"
+        },
+        {
+          "doc_id": "elwiki-688779",
+          "chars": 2210,
+          "text_sha256": "aecac6b143dece60decb8fc4d9dfc90468d97cbca62324189ebaed32f2298de1"
+        },
+        {
+          "doc_id": "elwiki-625002",
+          "chars": 1587,
+          "text_sha256": "01573d1ac8c2a46106a9019762df9c8cd64fc3130e08b4967eafce089befa7b2"
+        },
+        {
+          "doc_id": "elwiki-660135",
+          "chars": 1363,
+          "text_sha256": "984812125c724f3846a50037a8a7bd4a361cfd35da1a8af5f5fa0034dcb2b191"
+        },
+        {
+          "doc_id": "elwiki-736649",
+          "chars": 3764,
+          "text_sha256": "70446c14c9654c46b81fddd2afbb0cbc32811eac03240030207dee0ba234e509"
+        },
+        {
+          "doc_id": "elwiki-683466",
+          "chars": 12579,
+          "text_sha256": "22a9ac96027df62c7a7993d2d081577bffc28c560936f4fbed4951269fffe743"
+        },
+        {
+          "doc_id": "elwiki-793683",
+          "chars": 2748,
+          "text_sha256": "c006f94483c234666b5a8db0bcbe9e131b3941f5d3ca17cf819f55b228b69c1c"
+        },
+        {
+          "doc_id": "elwiki-605276",
+          "chars": 1754,
+          "text_sha256": "c1f2a0c32616b2ee73ab0198fdc4b9100503b1a32fed4cc6c9c607330836bd73"
+        },
+        {
+          "doc_id": "elwiki-774526",
+          "chars": 4216,
+          "text_sha256": "dbbe9266ba5bcff131cecfcafe93891a9d2034a5827091effb55f3ff58f375c3"
+        }
+      ]
+    },
+    "heldout_wikipedia_shard2": {
+      "counts": {
+        "documents": 70,
+        "characters": 253744,
+        "token_proxy": 101498
+      },
+      "documents": [
+        {
+          "doc_id": "elwiki-608928",
+          "chars": 1727,
+          "text_sha256": "31440de3944f18294f312a6835076f35707ef920a4c1719c2ab86e83b21792ad"
+        },
+        {
+          "doc_id": "elwiki-614471",
+          "chars": 1220,
+          "text_sha256": "a64511d974869ad04a6bbbbebf4a265086567ea40d77bcfd87a2b0df8387a65c"
+        },
+        {
+          "doc_id": "elwiki-818278",
+          "chars": 2663,
+          "text_sha256": "17345ed8d7565d069e90ff41387b3c5d0071dc467ed66d213c4594cdbf191a2f"
+        },
+        {
+          "doc_id": "elwiki-693621",
+          "chars": 3071,
+          "text_sha256": "87bf18126dee0bcdd00b85c6b58b35656cf82da59356015cb567374460878e07"
+        },
+        {
+          "doc_id": "elwiki-690176",
+          "chars": 2071,
+          "text_sha256": "ef919b203d5eba864a4f9b0f711903450598bb83526940eb8dea8ce8647e2b16"
+        },
+        {
+          "doc_id": "elwiki-737104",
+          "chars": 2305,
+          "text_sha256": "fc0b4e60b3b33427f92efbc1f00e6064d301a33ee2f1aab64ba13b5c1c44baf7"
+        },
+        {
+          "doc_id": "elwiki-664536",
+          "chars": 1975,
+          "text_sha256": "60b33c2412a10c9296db72373e8feda5da55e9348d9ad1a4637000bfb3910055"
+        },
+        {
+          "doc_id": "elwiki-703557",
+          "chars": 7544,
+          "text_sha256": "51f74bfafc1f357a0d725f22ec3bbf6b04f110504a2cb9a05f4eaaa2abc2499d"
+        },
+        {
+          "doc_id": "elwiki-749453",
+          "chars": 1444,
+          "text_sha256": "038ed9dc11059a460c2acea0f04bdb7cd32f49df93d37df4601a4f9b085305d9"
+        },
+        {
+          "doc_id": "elwiki-741517",
+          "chars": 4097,
+          "text_sha256": "40864e801ac3c0fd59d8ae26a8ffa587f417babe208d6aeacf3322e801631e58"
+        },
+        {
+          "doc_id": "elwiki-647050",
+          "chars": 2607,
+          "text_sha256": "62a4cf0c5d320aac0d2da284a27ac03f5d48b4d9a86b0d8cf3873c2eb6f0ceed"
+        },
+        {
+          "doc_id": "elwiki-624004",
+          "chars": 2476,
+          "text_sha256": "ce9dbc5c7a331915ce4e850560be18646a6b053e9ba429e942a15f803ef4c558"
+        },
+        {
+          "doc_id": "elwiki-830623",
+          "chars": 1156,
+          "text_sha256": "d90246683cef913be8edadc8a1532c2b2675c27a8de07f7617dd62e5a3dea48a"
+        },
+        {
+          "doc_id": "elwiki-839007",
+          "chars": 11196,
+          "text_sha256": "62eba1f60cd2f1cb22ca33c2336f448a283bc96cb445daf55914d1e0516526c8"
+        },
+        {
+          "doc_id": "elwiki-702533",
+          "chars": 2543,
+          "text_sha256": "d5e6db2af409c4ca8b8a0b03af3b632faf22d12b1da2b3724453dc7aa43cb14b"
+        },
+        {
+          "doc_id": "elwiki-617786",
+          "chars": 4160,
+          "text_sha256": "cacf2655487797163bf3a9861d262481e19258d2351f75e32a04baac17781ab7"
+        },
+        {
+          "doc_id": "elwiki-750821",
+          "chars": 2603,
+          "text_sha256": "db8e27d0f9bf63e1244a48cf6a80fef326ac439339abaa80a34ad6fa5d8821da"
+        },
+        {
+          "doc_id": "elwiki-715293",
+          "chars": 1892,
+          "text_sha256": "a323b3d3d2b13236ddb15d61e487d0f5b0160d9f22451a2ad3cfd70c47071308"
+        },
+        {
+          "doc_id": "elwiki-813409",
+          "chars": 3357,
+          "text_sha256": "21c29078ab394725fa206359e9c6e58e275a133742de4a7d710d200955295175"
+        },
+        {
+          "doc_id": "elwiki-784465",
+          "chars": 3113,
+          "text_sha256": "026ef2c37fb26a36105f271bc80eba9c75a98b27e2c51f1a1dfb8131f8d5d51a"
+        },
+        {
+          "doc_id": "elwiki-623667",
+          "chars": 1477,
+          "text_sha256": "774fdab8a63b16650a088e213d17bf9191295ab4e0805e2720aa6ca9bb423992"
+        },
+        {
+          "doc_id": "elwiki-698693",
+          "chars": 1531,
+          "text_sha256": "ed9c955326c3e16f6004ba109717a71c7a97b5e56181739e1016077e8f067fe1"
+        },
+        {
+          "doc_id": "elwiki-630451",
+          "chars": 1495,
+          "text_sha256": "54db075964dbd0aa964addb1825701b4d2c21e4a4d63519d7944aa19405bb3c7"
+        },
+        {
+          "doc_id": "elwiki-760625",
+          "chars": 5184,
+          "text_sha256": "66ac6d44886f49ef18f1fac40d62b6e35632f0f2ab5bff83781f478c1ed0917d"
+        },
+        {
+          "doc_id": "elwiki-682968",
+          "chars": 12391,
+          "text_sha256": "f934d501ce778870751687ea2eaaf53989a3a06ea09bb24f42c6218626d4b9b6"
+        },
+        {
+          "doc_id": "elwiki-688325",
+          "chars": 3994,
+          "text_sha256": "2d8a0d88b144dcaf47b1cb183210bb562d3e12ee21125573d962960dc456844e"
+        },
+        {
+          "doc_id": "elwiki-735422",
+          "chars": 1425,
+          "text_sha256": "4609dcfff27d30dd53b40331b0d3a37c3c10f2e5feaba190d44ef5f2d63e1c66"
+        },
+        {
+          "doc_id": "elwiki-706236",
+          "chars": 8627,
+          "text_sha256": "ea38122c1c06449dc1ab7dc658b57e61b3762a952b1b477d921d00abe30ddb55"
+        },
+        {
+          "doc_id": "elwiki-833715",
+          "chars": 18012,
+          "text_sha256": "2c9a13764669bae012ee41ed4b994d0da3775ca1bb1f5531b801e391f0303f63"
+        },
+        {
+          "doc_id": "elwiki-631898",
+          "chars": 1010,
+          "text_sha256": "1615db118589e8e5dd38c0e7cd8ced67e9cd879efb96b5a6bb0c55f705ce8b87"
+        },
+        {
+          "doc_id": "elwiki-627277",
+          "chars": 5050,
+          "text_sha256": "5c8c859cdc4eedb33f0cc1fbe44f30e4fd88e404882ca49ed54db0b3a8fc0bb8"
+        },
+        {
+          "doc_id": "elwiki-738183",
+          "chars": 1676,
+          "text_sha256": "423362f815cb6b176f1cae529036317703a237e27faa803abc05f171b516a145"
+        },
+        {
+          "doc_id": "elwiki-664829",
+          "chars": 1905,
+          "text_sha256": "54160fc6350302d64515eb05721e6a74cecd75898e9e59a7553eef7c43d544e9"
+        },
+        {
+          "doc_id": "elwiki-757815",
+          "chars": 1333,
+          "text_sha256": "98110aba9da356b22cb5084716aee0bafd4f89bc6eb219aee091757e4894f522"
+        },
+        {
+          "doc_id": "elwiki-805665",
+          "chars": 4180,
+          "text_sha256": "a7de1d5f1bab3158e6499d7a34b603082caa02b74bb9d14064f13568ca0cc5ee"
+        },
+        {
+          "doc_id": "elwiki-811870",
+          "chars": 4774,
+          "text_sha256": "4eca2cb4a585c12eff9bfb70d0fa7ecf3850da47341ea3f5746dc09ef733499c"
+        },
+        {
+          "doc_id": "elwiki-742140",
+          "chars": 16676,
+          "text_sha256": "9dc2fd002edefd49d90fbb0f0a6156f4988091baf19fcba24039d83de6ef44d6"
+        },
+        {
+          "doc_id": "elwiki-733376",
+          "chars": 1601,
+          "text_sha256": "3fde7bd3a27142ebd2b5c7418c5e095b1a4a3f8edd338f22a4d09ddcf5fa3660"
+        },
+        {
+          "doc_id": "elwiki-613704",
+          "chars": 2900,
+          "text_sha256": "bb524a6fb2165d26d359f64721aa29b17cfdcc1d303ecc12c893630540e37075"
+        },
+        {
+          "doc_id": "elwiki-700520",
+          "chars": 1097,
+          "text_sha256": "8dad357dc03c0cf1207b951d992d039c2afe947461912ad519f3548cb11fcf5c"
+        },
+        {
+          "doc_id": "elwiki-782262",
+          "chars": 1375,
+          "text_sha256": "58f6996c7f5462738df974e0d21b3d3b8dc1b2c440648b95899b65ab6d94e17f"
+        },
+        {
+          "doc_id": "elwiki-789086",
+          "chars": 6072,
+          "text_sha256": "eaed62d7df8f366e1ccd267fd806255e37650c6ecbfff912958a10a6501730db"
+        },
+        {
+          "doc_id": "elwiki-847206",
+          "chars": 5176,
+          "text_sha256": "1377069104a0e4c490aba271f7c14a623c952297e798671fa26b49f5c282d734"
+        },
+        {
+          "doc_id": "elwiki-751265",
+          "chars": 2364,
+          "text_sha256": "a554fd99d4cec84121a6917b4dcb29a5ea2d7806bd60bd5ae8cf3db5cd126501"
+        },
+        {
+          "doc_id": "elwiki-613490",
+          "chars": 1308,
+          "text_sha256": "a5a8f440cee9636fa48208851578e3f25109cf71b4596b40be968d9b681ccead"
+        },
+        {
+          "doc_id": "elwiki-766793",
+          "chars": 14899,
+          "text_sha256": "6b55ed7f3e4866de201af10aaa56f62b41e3425438fc50f4a9e63572960be46c"
+        },
+        {
+          "doc_id": "elwiki-669394",
+          "chars": 1041,
+          "text_sha256": "df175540fcbb1df5517ac77830e9917fe040d02240c0069cb87f3e621b020f4b"
+        },
+        {
+          "doc_id": "elwiki-753623",
+          "chars": 2336,
+          "text_sha256": "58d3d831598568ff4c9d36cc59fe89736e857735f390147a1515f8a69bf73b29"
+        },
+        {
+          "doc_id": "elwiki-627860",
+          "chars": 2745,
+          "text_sha256": "711b0baa27d2e4dc9d9c0f490e40864ce71bfc6031b05b5dbd98efbd9efe1365"
+        },
+        {
+          "doc_id": "elwiki-810101",
+          "chars": 2512,
+          "text_sha256": "ba3dd1c98cfeca4ed8b0e9cb194d57b55cd2c3ccf3a5b517437f4eaaf75ed4bd"
+        },
+        {
+          "doc_id": "elwiki-642342",
+          "chars": 1539,
+          "text_sha256": "3304c7442441c18b7baaa7a5f8e2818a6685de1d8857cecfbf7e3a46b1a7b60b"
+        },
+        {
+          "doc_id": "elwiki-693070",
+          "chars": 1894,
+          "text_sha256": "86f896e076667c9590047e1752272eb011a2345f75f0cdf5311f69ae7e8d274e"
+        },
+        {
+          "doc_id": "elwiki-698411",
+          "chars": 1004,
+          "text_sha256": "58e64dea70e107ba33ba7f779038426da8a6b8e6e70e2b5e375984d25628779c"
+        },
+        {
+          "doc_id": "elwiki-768722",
+          "chars": 1765,
+          "text_sha256": "68198b57076361252c1fd94556e24524079473d9199d2318543456c07074d6ae"
+        },
+        {
+          "doc_id": "elwiki-816429",
+          "chars": 1145,
+          "text_sha256": "d3641cc5da9cd4a275fa41dfdbc82ad0516b8474c05d5f1c7590c5ff3870113d"
+        },
+        {
+          "doc_id": "elwiki-618961",
+          "chars": 1495,
+          "text_sha256": "e709a2293635360cc41916458058f9a1212fa3213bf31a0e1a6a03366bb084b7"
+        },
+        {
+          "doc_id": "elwiki-645133",
+          "chars": 3845,
+          "text_sha256": "0438d71795f2f42c4e83de04ce5149a3ea597778694bda48e0d90bb33d51ec08"
+        },
+        {
+          "doc_id": "elwiki-803243",
+          "chars": 1061,
+          "text_sha256": "b4f5540c61060723567011aa8f77fcc57aad3e588080c8a665fa239befba05a1"
+        },
+        {
+          "doc_id": "elwiki-650473",
+          "chars": 4127,
+          "text_sha256": "0a0410f3eeb0d502c6547c665f30f9a3e92a8fbeee35c73306c71094720dd480"
+        },
+        {
+          "doc_id": "elwiki-716277",
+          "chars": 3549,
+          "text_sha256": "8395ead8dc17d2aadb1b9ef81470fd4efa9cfb37fc5d124e3840cf3182f65929"
+        },
+        {
+          "doc_id": "elwiki-752313",
+          "chars": 3943,
+          "text_sha256": "272613786ac515047d335ad6e8974046210f4841c87f763d8be42fbdc61f639f"
+        },
+        {
+          "doc_id": "elwiki-634956",
+          "chars": 1440,
+          "text_sha256": "e97d994561be1184090dea4dc16a9e4c013227f296b8a185ad282b8c83bb8b67"
+        },
+        {
+          "doc_id": "elwiki-634816",
+          "chars": 2426,
+          "text_sha256": "781964f13d99221b870ff7dffc35d78ffb891b13a9eb2e123bcf0b1204450851"
+        },
+        {
+          "doc_id": "elwiki-724563",
+          "chars": 3009,
+          "text_sha256": "e07c6f0b4c08df48382962284a828732c509a8a84a1140a37fe01f986d735b4e"
+        },
+        {
+          "doc_id": "elwiki-782315",
+          "chars": 4042,
+          "text_sha256": "9783234249fc08857ec1f818976853030501f3c89d40ca7c6602f3cc684c4994"
+        },
+        {
+          "doc_id": "elwiki-623524",
+          "chars": 3495,
+          "text_sha256": "2b88b3d68c45674018f9a555cc70a34563dcc24f2ce2dcd76a809cecd3469ea6"
+        },
+        {
+          "doc_id": "elwiki-610301",
+          "chars": 1214,
+          "text_sha256": "a465a2f4cc8ce03df5ee21303344dddaad06dbdefbb9754c419a11f97d055f53"
+        },
+        {
+          "doc_id": "elwiki-839408",
+          "chars": 1418,
+          "text_sha256": "7cda91c2785d977416bb3289a45dcb8b07145e7a039a756d15eb9c1fe9a78895"
+        },
+        {
+          "doc_id": "elwiki-752047",
+          "chars": 6821,
+          "text_sha256": "df7185615365c06f3d7b90d785270c86b78eaeb0a145be74d5dbea822d111732"
+        },
+        {
+          "doc_id": "elwiki-811735",
+          "chars": 5126,
+          "text_sha256": "3547c1fa4639f8513e74a92f8fa72c63ccc925701f74dacaedc02c6375e4f975"
+        }
+      ]
+    }
+  },
+  "targets_token_proxy": {
+    "calibration": 200000,
+    "heldout_wikipedia_shard2": 100000
+  },
+  "shortfall_token_proxy": {
+    "calibration": 0,
+    "heldout_wikipedia_shard2": 0
+  },
+  "text_committed": false
+}

@@ -1,0 +1,14 @@
+{
+ "split_id": "inv-v1-seed0-dev0.6",
+ "config_hash": "795a73e822cebeb3f8184a0b560c285a19895b0a30bc4b8b37b7a4a6cc8879a5",
+ "ledger_line_sha256": "953ec90a724334c85ea66abfe4018f50ae8e13d247b82fc8672a8c1699f96267",
+ "timestamp": "2026-12-06T10:42:17.913491+00:00",
+ "code_commit": "2329434-dirty",
+ "data_snapshot_hash": "9f9f1b36f1ea7f9762a7ccd678c4a3f6c54e0b58ee6f226d191e7481fb5de973",
+ "kind": "registration only: no model or prompt run, no test-split evaluation",
+ "ledger_file": "runs/test_ledger.jsonl (local, gitignored); this file carries the line hash",
+ "old_entry_untouched": {
+  "split_id": "gate-cal-seed0-dev0.6",
+  "line_sha256": "a06b799ea5eaaeea7580b873373cc17d74a6c29d83e58b7fa3da60a0ac0629f7"
+ }
+}

@@ -1,0 +1,15 @@
+{"qid": "inv1q-en-001", "question": "How many male plants does a Hayward kiwifruit orchard need for pollination?", "gold": ["inv1-p01"], "language": "en", "topic_group": "kiwi", "base_qid": "inv1q-001"}
+{"qid": "inv1q-en-002", "question": "At what Brix level are kiwifruits picked?", "gold": ["inv1-p03"], "language": "en", "topic_group": "kiwi", "base_qid": "inv1q-002"}
+{"qid": "inv1q-en-003", "question": "How many female pistachio trees does one male tree cover?", "gold": ["inv1-p05"], "language": "en", "topic_group": "pistachio", "base_qid": "inv1q-003"}
+{"qid": "inv1q-en-004", "question": "How are pistachios dried and at what temperature?", "gold": ["inv1-p08"], "language": "en", "topic_group": "pistachio", "base_qid": "inv1q-004"}
+{"qid": "inv1q-en-005", "question": "How often should fallen walnuts be collected?", "gold": ["inv1-p10"], "language": "en", "topic_group": "nuts", "base_qid": "inv1q-005"}
+{"qid": "inv1q-en-006", "question": "How do I kill the worm in chestnuts after harvest?", "gold": ["inv1-p12"], "language": "en", "topic_group": "nuts", "base_qid": "inv1q-006"}
+{"qid": "inv1q-en-007", "question": "When do I plant garlic and how deep?", "gold": ["inv1-p13"], "language": "en", "topic_group": "alliums", "base_qid": "inv1q-007"}
+{"qid": "inv1q-en-008", "question": "How long is the crop rotation for white onions?", "gold": ["inv1-p15"], "language": "en", "topic_group": "alliums", "base_qid": "inv1q-008"}
+{"qid": "inv1q-en-009", "question": "What humidity do snails need and what do they eat?", "gold": ["inv1-p18"], "language": "en", "topic_group": "snails", "base_qid": "inv1q-009"}
+{"qid": "inv1q-en-010", "question": "When are snails ready to be sold?", "gold": ["inv1-p20"], "language": "en", "topic_group": "snails", "base_qid": "inv1q-010"}
+{"qid": "inv1q-en-011", "question": "What acidity range does the nutrient solution need in hydroponics?", "gold": ["inv1-p22"], "language": "en", "topic_group": "hydroponics", "base_qid": "inv1q-011"}
+{"qid": "inv1q-en-012", "question": "After how many days is hydroponic lettuce cut?", "gold": ["inv1-p24"], "language": "en", "topic_group": "hydroponics", "base_qid": "inv1q-012"}
+{"qid": "inv1q-en-013", "question": "How many animals per area are allowed when cattle graze freely?", "gold": ["inv1-p25"], "language": "en", "topic_group": "cattle", "base_qid": "inv1q-013"}
+{"qid": "inv1q-en-014", "question": "When do I harvest oregano and what is left on the plant?", "gold": ["inv1-p29"], "language": "en", "topic_group": "herbs", "base_qid": "inv1q-014"}
+{"qid": "inv1q-en-015", "question": "What are the rules for a solar pump system on a farm?", "gold": ["inv1-p38"], "language": "en", "topic_group": "finance-energy", "base_qid": "inv1q-015"}

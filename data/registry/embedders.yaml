@@ -1,0 +1,57 @@
+# Embedder registry for the P4 study. Revisions are commit shas resolved through the Hugging Face API
+# (https://huggingface.co/api/models/<repo>) on `resolved_on`; every download pins them (revision=).
+# Licence status is copied from data/registry/licences.yaml and stays `unverified`: nothing here is a licence claim.
+# Models are loaded with built-in transformers architectures only; trust_remote_code is never used.
+rows:
+  - id: multilingual-e5-small
+    register_id: multilingual-e5-small
+    repo: intfloat/multilingual-e5-small
+    revision: 614241f622f53c4eeff9890bdc4f31cfecc418b3
+    resolved_on: "2026-12-03"
+    status: evaluated
+    architecture: xlm-roberta (built-in transformers)
+    pooling: mean
+    query_prefix: "query: "
+    passage_prefix: "passage: "
+    max_length: 512
+    dim: 384
+    licence_status: unverified
+    notes: "Prefixes and mean pooling per the model card (reported, not re-read from the card text by this tool)."
+  - id: bge-m3
+    register_id: bge-m3
+    repo: BAAI/bge-m3
+    revision: 5617a9f61b028005a4858fdac845db406aefb181
+    resolved_on: "2026-12-03"
+    status: evaluated
+    architecture: xlm-roberta (built-in transformers)
+    pooling: cls
+    query_prefix: ""
+    passage_prefix: ""
+    max_length: 512
+    dim: 1024
+    licence_status: unverified
+    notes: "CLS pooling per 1_Pooling/config.json in the pinned revision; dense vector only (no sparse/colbert heads). Weights are pytorch_model.bin only (no safetensors) and are read with weights_only loading."
+  - id: embeddinggemma-300m
+    register_id: embeddinggemma-300m
+    repo: google/embeddinggemma-300m
+    revision: 57c266a740f537b4dc058e1b0cda161fd15afa75
+    resolved_on: "2026-12-03"
+    status: "not evaluated: gated repo (HF gated=manual); no tokens or logins allowed in this study"
+    licence_status: unverified
+    notes: "Revision recorded from the API listing only; nothing downloaded."
+  - id: gte-multilingual-base
+    register_id: gte-multilingual-base
+    repo: Alibaba-NLP/gte-multilingual-base
+    revision: 6dde5e2ebcac02a5459a3cf310346901fa1dc8ff
+    resolved_on: "2026-12-03"
+    status: "not evaluated: requires remote code, needs a reviewed/pinned-source decision by the owner"
+    licence_status: unverified
+    notes: "Architecture ships as custom code in the repo (trust_remote_code); not downloaded, not loaded."
+  - id: qwen3-embedding-0.6b
+    register_id: qwen3-embedding-0.6b
+    repo: Qwen/Qwen3-Embedding-0.6B
+    revision: unresolved
+    resolved_on: "2026-12-03"
+    status: "not evaluated: outside the owner-approved model list for this study run"
+    licence_status: unverified
+    notes: "Still a P4 candidate in the plan; not touched here."

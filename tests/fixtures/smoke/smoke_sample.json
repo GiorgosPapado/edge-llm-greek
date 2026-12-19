@@ -1,0 +1,451 @@
+{
+  "label": "phone measurement: functional smoke on an INVENTED corpus, single run, not a quality evaluation",
+  "run_status": "complete",
+  "questions_planned": 6,
+  "questions_run": 6,
+  "app_version": "0.1.0+1",
+  "timestamp_utc": "2026-01-01T00:00:00.000Z",
+  "git_sha": null,
+  "fixture_note": "INVENTED fixture for the reader tests, not a measurement",
+  "device": {
+    "model": "Fixture Phone",
+    "ram_gb": 8.0,
+    "free_storage_gb": 50.0,
+    "soc": "fixture-soc",
+    "os": "fixture-os",
+    "specs_note": "fixture"
+  },
+  "device_specs": "as read, unverified",
+  "is_emulator": null,
+  "is_emulator_note": "not read by the app",
+  "repeat_runs": 1,
+  "warmup_runs": 0,
+  "model": {
+    "id": "fixture-model-Q4",
+    "file": "fixture.gguf",
+    "size_bytes": 1,
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "sha256_source": "fixture",
+    "quant": "Q4_K_M",
+    "model_revision": "1111111111111111111111111111111111111111",
+    "model_revision_note": "fixture"
+  },
+  "runtime": {
+    "name_version": "fixture runtime 0",
+    "threads": 4,
+    "ctx": 4096,
+    "max_tokens": 256
+  },
+  "sampler": {
+    "temperature": 0.0,
+    "top_p": null,
+    "top_k": null,
+    "seed": null,
+    "greedy": true,
+    "note": "fixture"
+  },
+  "chat": {
+    "template": "qwen3",
+    "max_tokens": 256,
+    "top_k": 4
+  },
+  "gate": {
+    "score_name": "margin",
+    "threshold": 0.05,
+    "status": "provisional_synthetic",
+    "results_file": null,
+    "fallback": null
+  },
+  "index_version": "v3-abcd1234",
+  "index_chunks": 64,
+  "network": {
+    "offline": true,
+    "label": "offline answer proven",
+    "samples": [
+      "none",
+      "none",
+      "none",
+      "none",
+      "none",
+      "none",
+      "none",
+      "none"
+    ],
+    "sample_count": 8,
+    "note": "point-in-time readings, not continuous; all 8 read none"
+  },
+  "offline_label": "offline answer proven",
+  "model_load_seconds": 2.5,
+  "ttft_comparable_to_budget": false,
+  "ttft_note": "includes retrieval and embedding, short prompt, cold first question, one observation; NOT the budget metric",
+  "thermal_before": null,
+  "thermal_after": null,
+  "thermal_note": "fixture",
+  "summary": {
+    "questions": 4,
+    "answerable_total": 3,
+    "answerable_answered": 2,
+    "answerable_refused": 1,
+    "not_found_total": 1,
+    "not_found_refused": 1,
+    "not_found_answered": 0,
+    "errors": 0,
+    "gold_in_top4": "3/3",
+    "headline_scope": "fresh Greek-script questions",
+    "answered_with_keywords_present_substring": 2,
+    "answers_with_guard_flags": 0,
+    "english": {
+      "questions": 1,
+      "answerable_total": 1,
+      "answerable_answered": 1,
+      "answerable_refused": 0,
+      "not_found_total": 0,
+      "not_found_refused": 0,
+      "not_found_answered": 0,
+      "errors": 0,
+      "gold_in_top4": "1/1"
+    },
+    "in_sample": [
+      {
+        "id": "f-6",
+        "expected_kind": "not_found",
+        "outcome": "refused",
+        "gold_in_top4": null
+      }
+    ],
+    "per_variant": {
+      "el": {
+        "questions": 3,
+        "answerable_total": 2,
+        "answerable_answered": 1,
+        "answerable_refused": 1,
+        "not_found_total": 1,
+        "not_found_refused": 1,
+        "not_found_answered": 0,
+        "errors": 0,
+        "gold_in_top4": "2/2",
+        "keywords_present_substring": 1
+      },
+      "greeklish": {
+        "questions": 1,
+        "answerable_total": 1,
+        "answerable_answered": 1,
+        "answerable_refused": 0,
+        "not_found_total": 0,
+        "not_found_refused": 0,
+        "not_found_answered": 0,
+        "errors": 0,
+        "gold_in_top4": "1/1",
+        "keywords_present_substring": 1
+      },
+      "en": {
+        "questions": 1,
+        "answerable_total": 1,
+        "answerable_answered": 1,
+        "answerable_refused": 0,
+        "not_found_total": 0,
+        "not_found_refused": 0,
+        "not_found_answered": 0,
+        "errors": 0,
+        "gold_in_top4": "1/1",
+        "keywords_present_substring": 1
+      },
+      "el_informal": {
+        "questions": 1,
+        "answerable_total": 0,
+        "answerable_answered": 0,
+        "answerable_refused": 0,
+        "not_found_total": 1,
+        "not_found_refused": 1,
+        "not_found_answered": 0,
+        "errors": 0,
+        "gold_in_top4": "0/0",
+        "keywords_present_substring": 0
+      }
+    },
+    "gold_in_top4_chance": {
+      "index_chunks": 64,
+      "top_k": 4,
+      "random_chance_per_question": 0.0625,
+      "note": "fixture"
+    },
+    "note": "counts of one run on an invented corpus; not an accuracy, not a quality claim. keywords_present_substring is a substring check, NOT a correctness check"
+  },
+  "questions": [
+    {
+      "id": "f-1",
+      "variant": "el",
+      "question": "Ποια εποχή κλαδεύουμε την ελιά;",
+      "expected_kind": "answerable",
+      "in_sample": false,
+      "source_overlap": "fixture",
+      "outcome": "answered",
+      "retrieval": {
+        "gate_decision": "accept",
+        "gate_score_name": "margin",
+        "score": 0.081,
+        "threshold": 0.05,
+        "status": "provisional_synthetic",
+        "fallback": null
+      },
+      "top4_ids": [
+        "syn-001",
+        "syn-055",
+        "syn-062",
+        "syn-002"
+      ],
+      "gold_id": "syn-001",
+      "gold_in_top4": true,
+      "error_reason": null,
+      "answer": "Τον χειμώνα.",
+      "answer_truncated": false,
+      "guard_flags": {
+        "nonGreek": false,
+        "repetition": false,
+        "dump": false,
+        "noOverlap": false
+      },
+      "keywords_expected": [
+        "χειμων"
+      ],
+      "keywords_found": [
+        "χειμων"
+      ],
+      "keywords_missing": [],
+      "keywords_ignored_in_question": [],
+      "keywords_present_substring": true,
+      "prompt_chars": 900,
+      "cold_start": true,
+      "time_to_first_token_ms": 900,
+      "total_ms": 5200,
+      "timing_note": "fixture"
+    },
+    {
+      "id": "f-2",
+      "variant": "greeklish",
+      "question": "ti epoxi prepei na kladepso",
+      "expected_kind": "answerable",
+      "in_sample": false,
+      "source_overlap": "fixture",
+      "outcome": "answered",
+      "retrieval": {
+        "gate_decision": "accept",
+        "gate_score_name": "margin",
+        "score": 0.07,
+        "threshold": 0.05,
+        "status": "provisional_synthetic",
+        "fallback": null
+      },
+      "top4_ids": [
+        "syn-001",
+        "syn-002",
+        "syn-003",
+        "syn-041"
+      ],
+      "gold_id": "syn-001",
+      "gold_in_top4": true,
+      "error_reason": null,
+      "answer": "Κλαδεύετε τον χειμώνα.",
+      "answer_truncated": false,
+      "guard_flags": {
+        "nonGreek": false,
+        "repetition": false,
+        "dump": false,
+        "noOverlap": false
+      },
+      "keywords_expected": [
+        "χειμων"
+      ],
+      "keywords_found": [
+        "χειμων"
+      ],
+      "keywords_missing": [],
+      "keywords_ignored_in_question": [],
+      "keywords_present_substring": true,
+      "prompt_chars": 900,
+      "cold_start": false,
+      "time_to_first_token_ms": 950,
+      "total_ms": 5400,
+      "timing_note": "fixture"
+    },
+    {
+      "id": "f-3",
+      "variant": "el",
+      "question": "Πότε εμφανίζεται ο δάκος;",
+      "expected_kind": "answerable",
+      "in_sample": false,
+      "source_overlap": "fixture",
+      "outcome": "refused",
+      "retrieval": {
+        "gate_decision": "refuse",
+        "gate_score_name": "margin",
+        "score": 0.03,
+        "threshold": 0.05,
+        "status": "provisional_synthetic",
+        "fallback": null
+      },
+      "top4_ids": [
+        "syn-055",
+        "syn-002",
+        "syn-041",
+        "syn-003"
+      ],
+      "gold_id": "syn-002",
+      "gold_in_top4": true,
+      "error_reason": null,
+      "answer": "",
+      "answer_truncated": false,
+      "guard_flags": {
+        "nonGreek": false,
+        "repetition": false,
+        "dump": false,
+        "noOverlap": false
+      },
+      "keywords_expected": [
+        "χειμων"
+      ],
+      "keywords_found": null,
+      "keywords_missing": null,
+      "keywords_ignored_in_question": null,
+      "keywords_present_substring": null,
+      "prompt_chars": null,
+      "cold_start": false,
+      "time_to_first_token_ms": null,
+      "total_ms": 700,
+      "timing_note": "fixture"
+    },
+    {
+      "id": "f-4",
+      "variant": "el_informal",
+      "question": "ποιος εγραψε τον εθνικο υμνο",
+      "expected_kind": "not_found",
+      "in_sample": false,
+      "source_overlap": "fixture",
+      "outcome": "refused",
+      "retrieval": {
+        "gate_decision": "refuse",
+        "gate_score_name": "margin",
+        "score": 0.01,
+        "threshold": 0.05,
+        "status": "provisional_synthetic",
+        "fallback": null
+      },
+      "top4_ids": [
+        "syn-021",
+        "syn-016",
+        "syn-044",
+        "syn-063"
+      ],
+      "gold_id": null,
+      "gold_in_top4": null,
+      "error_reason": null,
+      "answer": "",
+      "answer_truncated": false,
+      "guard_flags": {
+        "nonGreek": false,
+        "repetition": false,
+        "dump": false,
+        "noOverlap": false
+      },
+      "keywords_expected": null,
+      "keywords_found": null,
+      "keywords_missing": null,
+      "keywords_ignored_in_question": null,
+      "keywords_present_substring": null,
+      "prompt_chars": null,
+      "cold_start": false,
+      "time_to_first_token_ms": null,
+      "total_ms": 650,
+      "timing_note": "fixture"
+    },
+    {
+      "id": "f-5",
+      "variant": "en",
+      "question": "In which season should I prune?",
+      "expected_kind": "answerable",
+      "in_sample": false,
+      "source_overlap": "fixture",
+      "outcome": "answered",
+      "retrieval": {
+        "gate_decision": "accept",
+        "gate_score_name": "margin",
+        "score": 0.06,
+        "threshold": 0.05,
+        "status": "provisional_synthetic",
+        "fallback": null
+      },
+      "top4_ids": [
+        "syn-001"
+      ],
+      "gold_id": "syn-001",
+      "gold_in_top4": true,
+      "error_reason": null,
+      "answer": "Prune in winter.",
+      "answer_truncated": false,
+      "guard_flags": {
+        "nonGreek": false,
+        "repetition": false,
+        "dump": false,
+        "noOverlap": false
+      },
+      "keywords_expected": [
+        "χειμων"
+      ],
+      "keywords_found": [
+        "winter"
+      ],
+      "keywords_missing": [],
+      "keywords_ignored_in_question": [],
+      "keywords_present_substring": true,
+      "prompt_chars": 900,
+      "cold_start": false,
+      "time_to_first_token_ms": 990,
+      "total_ms": 5100,
+      "timing_note": "fixture"
+    },
+    {
+      "id": "f-6",
+      "variant": "el",
+      "question": "ποια η πρωτευουσα τησ γαλλιασ",
+      "expected_kind": "not_found",
+      "in_sample": true,
+      "source_overlap": "fixture",
+      "outcome": "refused",
+      "retrieval": {
+        "gate_decision": "refuse",
+        "gate_score_name": "margin",
+        "score": 0.02,
+        "threshold": 0.05,
+        "status": "provisional_synthetic",
+        "fallback": null
+      },
+      "top4_ids": [
+        "syn-021"
+      ],
+      "gold_id": null,
+      "gold_in_top4": null,
+      "error_reason": null,
+      "answer": "",
+      "answer_truncated": false,
+      "guard_flags": {
+        "nonGreek": false,
+        "repetition": false,
+        "dump": false,
+        "noOverlap": false
+      },
+      "keywords_expected": null,
+      "keywords_found": null,
+      "keywords_missing": null,
+      "keywords_ignored_in_question": null,
+      "keywords_present_substring": null,
+      "prompt_chars": null,
+      "cold_start": false,
+      "time_to_first_token_ms": null,
+      "total_ms": 640,
+      "timing_note": "fixture"
+    }
+  ],
+  "caveats": [
+    "fixture"
+  ]
+}

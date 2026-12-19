@@ -1,0 +1,16 @@
+{
+  "bundle_version": 1,
+  "embedder_id": "fixture-embedder",
+  "embedder_revision": "r1",
+  "normaliser_version": "normalize-v1",
+  "corpus_fingerprint": "721aa1ebe7caf232320279b237bdb75574df3bab7631817e2cb2ff425f0423b0",
+  "dense_dtype": "int8",
+  "n_chunks": 4,
+  "dim": 4,
+  "vectors_file": "vectors.bin",
+  "vectors_dtype": "int8",
+  "vectors_rows": 4,
+  "vectors_dim": 4,
+  "byte_order": "little",
+  "scales_file": "scales.bin"
+}

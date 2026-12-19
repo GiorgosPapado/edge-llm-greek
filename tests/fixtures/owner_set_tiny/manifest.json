@@ -1,0 +1,67 @@
+{
+  "counts": {
+    "gen_mc": {
+      "greeklish": {
+        "invented-agent": 1
+      }
+    },
+    "gen_short": {
+      "en": {
+        "invented-agent": 1
+      }
+    },
+    "rag_answerable": {
+      "el": {
+        "invented-agent": 1
+      },
+      "en": {
+        "invented-agent": 1
+      }
+    },
+    "rag_refuse_offdomain": {
+      "greeklish": {
+        "invented-agent": 1
+      }
+    },
+    "rag_refuse_ontopic": {
+      "el": {
+        "invented-agent": 1
+      }
+    }
+  },
+  "drafted_by": "fixture-agent",
+  "edited_after_results": false,
+  "files": {
+    "items.jsonl": "282e6c3237f53d0f49af47c130e5d3446030e7ccce195189bef673d3c4a0fdad",
+    "passages.jsonl": "3b38ec4f20a9c282b6821c99ed96ce14c3067979b4021758d6c0cc651638a349"
+  },
+  "frozen_on": "2026-12-18",
+  "leak_check": {
+    "findings": [],
+    "jaccard_limit": 0.6,
+    "max_question_jaccard": 0.4,
+    "max_question_jaccard_qid": "os-c-001",
+    "n_reference_questions": 914,
+    "n_reference_texts": 514,
+    "n_shared_shingles": 0,
+    "ok": true,
+    "shingle_words": 8
+  },
+  "looks": 0,
+  "n_base": 5,
+  "n_items": 6,
+  "review": {
+    "date": "2026-12-18",
+    "items_sha256": "282e6c3237f53d0f49af47c130e5d3446030e7ccce195189bef673d3c4a0fdad",
+    "n_checked": 6,
+    "n_items": 6,
+    "reviewer": "fixture-reviewer",
+    "status": "reviewed"
+  },
+  "review_label": "reviewed",
+  "reviewed_by": "fixture-reviewer",
+  "set": "owner_set",
+  "set_sha256": "b690a92e339eedad17016c3e74d956483e1e8b789affba629c49c91a5d889019",
+  "use": "owner acceptance check; never training, few-shot, prompt-design or threshold-tuning data",
+  "version": "v0"
+}

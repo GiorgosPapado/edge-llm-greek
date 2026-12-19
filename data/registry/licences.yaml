@@ -1,0 +1,344 @@
+# Licence register. Rows are UNVERIFIED until a human confirms (status: verified, verified_on, real source_url, verifier = the human's name). Planning-session values are leads.
+# An AI agent's reading of the primary text is recorded in a row's notes as evidence; it does not make the row verified.
+# ship_candidate stays false until then; `make licences` fails for any ship_candidate that is not verified in the last 90 days.
+rows:
+  - id: gemma-4-e2b
+    status: unverified
+    name: Gemma 4 E2B
+    kind: llm
+    params: "E2B (on-device)"
+    licence_id: "Apache-2.0 (primary text read 2026-12-04 by Claude Code, an AI agent; not human-verified, see notes)"
+    commercial_ok: "yes"
+    source_url: "https://ai.google.dev/gemma/docs/gemma_4_license"
+    notes: "Read 2026-12-04 from the primary text by Claude Code (AI agent) at the owner's request; not legal advice. https://ai.google.dev/gemma/docs/gemma_4_license redirects to https://gemma.ai/resources/apache-2/: the page body is the plain Apache 2.0 text from 'TERMS AND CONDITIONS' to 'END OF TERMS AND CONDITIONS' with no added clauses (the word 'Prohibited' appears only in the site menu). The Apache 2.0 text grants commercial use, hence commercial_ok yes. The older Gemma Terms of Use (https://ai.google.dev/gemma/terms, last modified April 1, 2026) say 'For Gemma 4 terms, see the Gemma 4 license', so its Prohibited Use Policy and remote-restriction clauses are NOT stated to apply to Gemma 4. HF API metadata of google/gemma-4-E2B-it: license apache-2.0, not gated. Greek is NOT named on the card (generic '140+ languages' only). The test build serves the unsloth GGUF repack (row gemma-4-gguf-unsloth-test-build). Awaiting the owner: to mark verified, set status, verified_on and verifier with your own name (register rule: a human confirms)."
+  - id: gemma-4-e4b
+    status: unverified
+    name: Gemma 4 E4B
+    kind: llm
+    params: "E4B (on-device)"
+    licence_id: "Apache-2.0 (primary text read 2026-12-04 by Claude Code, an AI agent; not human-verified, see notes)"
+    commercial_ok: "yes"
+    source_url: "https://ai.google.dev/gemma/docs/gemma_4_license"
+    notes: "Read 2026-12-04 by Claude Code (AI agent) at the owner's request; not legal advice. Same primary page as gemma-4-e2b (https://ai.google.dev/gemma/docs/gemma_4_license -> https://gemma.ai/resources/apache-2/): plain Apache 2.0 text, no added clauses, which grants commercial use (commercial_ok yes). The Gemma Terms of Use point to the Gemma 4 license for Gemma 4. HF card apache-2.0, not gated, Greek not named on the card. Awaiting the owner: to mark verified, set status, verified_on and verifier with your own name (register rule: a human confirms)."
+  - id: gemma-3-and-earlier
+    name: Gemma 3 and earlier
+    kind: llm
+    licence_id: "Gemma Terms of Use (pass-through restrictions, Notice, remote restriction) (reported)"
+    commercial_ok: conditional
+    obligations: [pass-through restrictions, notice]
+    decision: deprioritised
+    source_url: "PLACEHOLDER"
+    notes: "Risky per plan; exclude unless Gemma 4 fails."
+  - id: qwen3-0.6b-1.7b-4b
+    status: unverified
+    name: Qwen3 0.6B / 1.7B / 4B
+    kind: llm
+    params: "0.6B/1.7B/4B"
+    licence_id: "Apache-2.0 (LICENSE files of 0.6B, 1.7B, 4B and 8B read 2026-12-04 by Claude Code, an AI agent; not human-verified)"
+    commercial_ok: "yes"
+    source_url: "https://huggingface.co/Qwen/Qwen3-4B/blob/main/LICENSE"
+    notes: "Read 2026-12-04 from the primary text by Claude Code (AI agent) at the owner's request; not legal advice. The LICENSE files at https://huggingface.co/Qwen/Qwen3-<size>/blob/main/LICENSE of Qwen3-0.6B, 1.7B, 4B and 8B were downloaded and are byte-identical: plain Apache License 2.0, Copyright 2024 Alibaba Cloud, no added terms; the Apache 2.0 text grants commercial use (commercial_ok yes). Greek is listed in the Qwen3 blog table (119 languages) but not on the HF cards. This covers the upstream Qwen licence only; the unsloth repacks keep their own unverified rows. Awaiting the owner: to mark verified, set status, verified_on and verifier with your own name (register rule: a human confirms)."
+  - id: qwen3-8b
+    status: unverified
+    name: Qwen3 8B
+    kind: llm
+    params: "8B"
+    licence_id: "Apache-2.0 (LICENSE file read 2026-12-04 by Claude Code, an AI agent; not human-verified)"
+    commercial_ok: "yes"
+    source_url: "https://huggingface.co/Qwen/Qwen3-8B/blob/main/LICENSE"
+    notes: "Read 2026-12-04 from the primary text by Claude Code (AI agent) at the owner's request; not legal advice. LICENSE downloaded: plain Apache License 2.0, Copyright 2024 Alibaba Cloud, byte-identical to the 0.6B/1.7B/4B files; the Apache 2.0 text grants commercial use (commercial_ok yes). Greek in the Qwen3 blog language table, not on the HF card. Served as Qwen/Qwen3-8B-GGUF (official Qwen repo). Awaiting the owner: to mark verified, set status, verified_on and verifier with your own name (register rule: a human confirms)."
+  - id: llama-3.2-1b-3b
+    name: Llama 3.2 1B / 3B
+    kind: llm
+    params: "1B/3B"
+    licence_id: "Llama 3.2 Community Licence (reported)"
+    commercial_ok: conditional
+    obligations: [attribution, "Built with Llama", "700M MAU clause", AUP]
+    source_url: "PLACEHOLDER"
+    notes: "EU clause scope (vision only?) is background knowledge, unchecked."
+  - id: ministral-3-3b-8b
+    name: Ministral 3 3B / 8B
+    kind: llm
+    params: "3B/8B"
+    licence_id: "Apache-2.0 (reported: one secondary source)"
+    source_url: "PLACEHOLDER"
+  - id: meltemi-7b
+    name: Meltemi-7B
+    kind: llm
+    params: "7B"
+    licence_id: "Apache-2.0 (reported)"
+    source_url: "PLACEHOLDER"
+    notes: "Tier C only."
+  - id: llama-krikri-8b
+    status: unverified
+    name: Llama-Krikri-8B
+    kind: llm
+    params: "8B"
+    licence_id: "Llama 3.1 Community Licence (card metadata llama3.1; licence text read 2026-12-04 by Claude Code, an AI agent; not human-verified)"
+    commercial_ok: conditional
+    obligations: ["'Built with Llama' attribution", "'Llama' name prefix (satisfied by the model name)", "NOTICE text: 'Llama 3.1 is licensed under the Llama 3.1 Community License, Copyright (c) Meta Platforms, Inc. All Rights Reserved.'", "Acceptable Use Policy https://llama.meta.com/llama3_1/use-policy", "700M MAU clause"]
+    source_url: https://www.llama.com/llama3_1/license/
+    notes: "Read 2026-12-04 from the primary text by Claude Code (AI agent) at the owner's request; not legal advice. Source: Meta's own page https://www.llama.com/llama3_1/license/ (the Hugging Face copy is gated): Llama 3.1 Community License Agreement, release date July 23, 2024; confirmed the 'Built with Llama' attribution, the 'Llama' name prefix, the Notice text, the Acceptable Use Policy reference and the 700 million MAU clause. The ilsp repos (Llama-Krikri-8B-Instruct and its -GGUF) have NO LICENSE file, only card metadata llama3.1; applicability of the Llama 3.1 terms rests on that metadata and on Krikri being built on Llama-3.1-8B. Server reference / teacher. Whether outputs may train other models is unchecked. Served in the test build as ilsp/Llama-Krikri-8B-Instruct-GGUF. Obligations stay open until the app ships them (attribution + NOTICE + AUP link); commercial_ok stays conditional. Awaiting the owner: to mark verified, set status, verified_on and verifier with your own name (register rule: a human confirms)."
+  - id: maistros
+    name: Maistros
+    kind: llm
+    licence_id: "unknown"
+    source_url: "PLACEHOLDER"
+  - id: lexislm
+    name: LexisLM
+    kind: llm
+    licence_id: "unknown"
+    source_url: "PLACEHOLDER"
+    notes: "Weights may not exist."
+  - id: greekllama-1.1b
+    name: GreekLlama-1.1B
+    kind: llm
+    params: "1.1B"
+    licence_id: "unknown"
+    source_url: "PLACEHOLDER"
+  - id: sophea
+    name: Sophea
+    kind: llm
+    licence_id: "unknown"
+    source_url: "PLACEHOLDER"
+  - id: tiny-aya
+    name: Tiny Aya
+    kind: llm
+    params: "3.35B"
+    licence_id: "CC-BY-NC-4.0 (reported)"
+    commercial_ok: "no"
+    decision: excluded
+    source_url: "PLACEHOLDER"
+    notes: "Excluded per plan (reported non-commercial); still unverified."
+  - id: phi-4-mini
+    name: Phi-4-mini
+    kind: llm
+    licence_id: "MIT (unverified)"
+    decision: deprioritised
+    source_url: "PLACEHOLDER"
+    notes: "Weak non-English (reported)."
+  - id: gte-multilingual-base
+    name: gte-multilingual-base
+    kind: embedder
+    params: "~305M (unverified)"
+    licence_id: "Apache-2.0 (author's belief, unverified)"
+    source_url: "PLACEHOLDER"
+    notes: "Custom-code architecture (trust_remote_code) may block ONNX/GGUF export."
+  - id: embeddinggemma-300m
+    name: EmbeddingGemma-300M
+    kind: embedder
+    params: "300M"
+    licence_id: "CC-BY-4.0 or Gemma terms (conflicting reports)"
+    source_url: "PLACEHOLDER"
+  - id: multilingual-e5-small
+    name: multilingual-e5-small
+    kind: embedder
+    params: "118M"
+    licence_id: "MIT? (reported, unverified)"
+    source_url: "https://huggingface.co/intfloat/multilingual-e5-small"
+    notes: "Read 2026-12-20 by Claude Code (AI agent); not human-verified, not legal advice. API card metadata at revision 614241f622f53c4eeff9890bdc4f31cfecc418b3 says mit; the repo has no LICENSE file."
+  - id: bge-m3
+    name: bge-m3
+    kind: embedder
+    params: "568M"
+    licence_id: "MIT (reported)"
+    source_url: "https://huggingface.co/BAAI/bge-m3"
+    notes: "Quality ceiling candidate. Read 2026-12-20 by Claude Code (AI agent); not human-verified, not legal advice. API card metadata at revision 5617a9f61b028005a4858fdac845db406aefb181 says mit; the repo has no LICENSE file."
+  - id: qwen3-embedding-0.6b
+    name: Qwen3-Embedding-0.6B
+    kind: embedder
+    params: "0.6B"
+    licence_id: "Apache-2.0 (reported)"
+    source_url: "PLACEHOLDER"
+  - id: mmarco-mminilmv2-l12-reranker
+    name: cross-encoder/mmarco-mMiniLMv2-L12-H384-v1
+    kind: reranker
+    licence_id: "unknown"
+    source_url: "PLACEHOLDER"
+    notes: "Also check training-data terms (mMARCO)."
+  - id: mdeberta-v3-base-xnli
+    name: MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7
+    kind: judge
+    licence_id: "unknown"
+    source_url: "PLACEHOLDER"
+    notes: "Check training-data terms."
+  - id: llama.cpp
+    name: llama.cpp
+    kind: runtime
+    licence_id: "MIT (reported)"
+    source_url: "https://github.com/ggml-org/llama.cpp/blob/b13024/LICENSE"
+    notes: "Read 2026-12-20 by Claude Code (AI agent); not human-verified, not legal advice. https://github.com/ggml-org/llama.cpp/blob/b13024/LICENSE is the plain MIT License text. Covers tag b13024 (desktop tools); llamadart bundles its own build."
+  - id: litert-lm
+    name: LiteRT-LM
+    kind: runtime
+    licence_id: "Apache-2.0 (reported)"
+    source_url: "PLACEHOLDER: GitHub LICENSE file"
+  - id: executorch
+    name: ExecuTorch
+    kind: runtime
+    licence_id: "BSD (reported)"
+    source_url: "PLACEHOLDER: GitHub LICENSE file"
+  - id: mlc-llm
+    name: MLC LLM
+    kind: runtime
+    licence_id: "Apache-2.0 (reported)"
+    source_url: "PLACEHOLDER: GitHub LICENSE file"
+  - id: onnxruntime
+    name: ONNX Runtime
+    kind: runtime
+    licence_id: "MIT (reported)"
+    source_url: "https://github.com/microsoft/onnxruntime/blob/main/LICENSE"
+    notes: "Read 2026-12-20 by Claude Code (AI agent); not human-verified, not legal advice. https://github.com/microsoft/onnxruntime/blob/main/LICENSE is the plain MIT License text. Main branch, not the exact version in the app; third-party notices not read."
+  - id: flutter-onnxruntime
+    name: flutter_onnxruntime 1.10.0 (pub.dev, masicai; bundles com.microsoft.onnxruntime:onnxruntime-android 1.28.0)
+    kind: runtime
+    licence_id: "MIT (reported: LICENSE file in the pub.dev archive and the pub.dev licence tag; not verified by a human)"
+    source_url: "https://pub.dev/packages/flutter_onnxruntime/versions/1.10.0"
+    notes: "Dart plugin for the on-device embedder (app/pubspec.yaml, pinned exactly). The bundled onnxruntime-android AAR and its transitive notices are covered by the onnxruntime row and must be read too. Read 2026-12-20 by Claude Code (AI agent); not human-verified, not legal advice. https://pub.dev/packages/flutter_onnxruntime/versions/1.10.0 is the plain MIT License text. Read from the LICENSE file in the 1.10.0 archive."
+  - id: pinenacl
+    name: pinenacl 0.6.0 (pub.dev, pure-Dart TweetNaCl port; Ed25519 manifest verification in the app)
+    kind: runtime
+    licence_id: "MIT (reported: LICENSE file in the pub cache copy of pinenacl-0.6.0, read by the build agent; not verified by a human)"
+    source_url: "https://pub.dev/packages/pinenacl/versions/0.6.0"
+    notes: "app/pubspec.yaml, pinned exactly. Used only to verify the signed download manifest. Not independently audited. Read 2026-12-20 by Claude Code (AI agent); not human-verified, not legal advice. https://pub.dev/packages/pinenacl/versions/0.6.0 is the plain MIT License text. Read from the LICENSE file in the 0.6.0 archive."
+  - id: qwen3-gguf-repacks-test-build
+    name: "GGUF Q4_K_M repacks served to the personal test build (unsloth/Qwen3-0.6B-GGUF, unsloth/Qwen3-1.7B-GGUF, Qwen/Qwen3-4B-GGUF)"
+    kind: llm
+    params: "0.6B/1.7B/4B"
+    licence_id: "apache-2.0 (reported: Hugging Face model-card metadata of the three repos on 2026-12-03; LICENSE text not read)"
+    source_url: "https://huggingface.co/Qwen/Qwen3-4B-GGUF"
+    notes: "Ungated repos, pinned by commit sha in data/registry/app_models.yaml. Third-party quantisations (unsloth) are not the original authors' files. Personal test build only: nothing here is verified, nothing is a ship candidate. Read 2026-12-20 by Claude Code (AI agent); not human-verified, not legal advice. API metadata at the pinned revisions: apache-2.0 for unsloth/Qwen3-0.6B-GGUF, Qwen/Qwen3-4B-GGUF and Qwen/Qwen3-8B-GGUF. The two Qwen repos have a LICENSE file (listed, not re-read); the unsloth repo has none."
+  - id: gemma-4-gguf-unsloth-test-build
+    name: "GGUF Q4_K_M repacks of Gemma 4 served to the personal test build (unsloth/gemma-4-E2B-it-GGUF, unsloth/gemma-4-E4B-it-GGUF)"
+    kind: llm
+    params: "E2B/E4B"
+    licence_id: "apache-2.0 (API metadata of the unsloth repos, read 2026-12-04 by a research agent, not a human; repo LICENSE text not read)"
+    source_url: "https://huggingface.co/unsloth/gemma-4-E2B-it-GGUF"
+    notes: "Third-party conversions (unsloth), not Google's files. Pinned by commit sha in data/registry/app_models.yaml. Personal test build only; not run on a phone; whether llamadart's bundled llama.cpp loads the gemma4 architecture is UNVERIFIED. Read 2026-12-20 by Claude Code (AI agent); not human-verified, not legal advice. API metadata at the pinned revisions says apache-2.0 for both repos; neither has a LICENSE file."
+  - id: qwen3-1.7b-gguf-unsloth-test-build
+    name: "GGUF Q4_K_M repack unsloth/Qwen3-1.7B-GGUF (Qwen publishes only Q8_0 for 1.7B)"
+    kind: llm
+    params: "1.7B"
+    licence_id: "apache-2.0 (API metadata, read 2026-12-04 by a research agent, not a human)"
+    source_url: "https://huggingface.co/unsloth/Qwen3-1.7B-GGUF"
+    notes: "Third-party conversion (unsloth) of Qwen3-1.7B; see row qwen3-0.6b-1.7b-4b for the upstream licence reading. Read 2026-12-20 by Claude Code (AI agent); not human-verified, not legal advice. API metadata at the pinned revision says apache-2.0; no LICENSE file."
+  - id: llamadart
+    name: llamadart 0.25.0 (pub.dev, leehack; Dart binding for llama.cpp, runtime baseline llama.cpp v1.0.0-4 per its CHANGELOG)
+    kind: runtime
+    licence_id: "MIT (reported: GitHub licence API and the LICENSE file in the pub.dev archive; not verified by a human)"
+    source_url: "https://pub.dev/packages/llamadart/versions/0.25.0"
+    notes: "app/pubspec.yaml, pinned exactly. Its build hook downloads prebuilt native llama.cpp archives (SHA-256 checked by the hook) at build time: read the archive licences (llama.cpp MIT, ggml, vendored deps) before any ship. Single-maintainer package with releases every 1-3 days; the version is pinned and upgrades are deliberate. Not run on a phone yet. Read 2026-12-20 by Claude Code (AI agent); not human-verified, not legal advice. https://pub.dev/packages/llamadart/versions/0.25.0 is the plain MIT License text. Read from the LICENSE file in the 0.25.0 archive; the downloaded native binaries were not checked."
+  - id: gemma-4-e2b-vendor-speed
+    name: "Gemma 4 E2B ~52 tok/s Android GPU, ~56 tok/s iOS"
+    kind: vendor_number
+    licence_id: "n/a (not a licence)"
+    decision: background
+    source_url: "PLACEHOLDER"
+    notes: "Vendor-reported number. Never mix into our tables; re-measure."
+  - id: own-quants-qwen3-0.6b
+    name: "Own GGUF builds of Qwen3-0.6B (BF16 reference, Q8_0, Q6_K, Q5_K_M, Q4_K_M, Q3_K_M, Q2_K; llama.cpp b13024) - phase C2"
+    kind: llm
+    params: "0.6B"
+    licence_id: "inherits the base row (Apache-2.0 per qwen3-0.6b-1.7b-4b, itself unverified); no separate reading"
+    derived_from: qwen3-0.6b-1.7b-4b
+    training_data: "none: quantisation only, no imatrix, no fine-tuning"
+    decision: candidate
+    ship_candidate: false
+    notes: "Scope now: 10 artefacts of Qwen3-0.6B built (7 plain: BF16 reference, Q8_0, Q6_K, Q5_K_M, Q4_K_M, Q3_K_M, Q2_K; plus 3 imatrix variants, which are in the separate -imatrix-greek row), llama.cpp b13024. Only BF16, Q8_0 and Q4_K_M have an intrinsic evaluation so far. Built locally under runs/ (git-ignored) from the revision pinned in data/registry/compression.yaml; SHA-256 per file and the model file hashes in the runs manifest. Experiment artefacts only: personal test build, never distributed, not a ship candidate. Nothing here is verified."
+  - id: own-quants-qwen3-0.6b-imatrix-greek
+    name: "Own GGUF builds of Qwen3-0.6B with a Greek Wikipedia imatrix (Q4_K_M, Q3_K_M, Q2_K) - phase C2"
+    kind: llm
+    params: "0.6B"
+    licence_id: "inherits the base row (Apache-2.0 per qwen3-0.6b-1.7b-4b, itself unverified); no separate reading. The calibration corpus (row corpus-greek-wikipedia-elwiki-20231101, reported CC BY-SA 3.0 / GFDL, unverified) is a second input of the imatrix: whether share-alike reaches the imatrix-quantised weights is an OPEN question, not decided here"
+    derived_from: qwen3-0.6b-1.7b-4b
+    training_data: "imatrix calibration only (not fine-tuning): corpus row corpus-greek-wikipedia-elwiki-20231101, text data/corpora/splits/calibration.txt (SHA-256 in data/eval/corpora/greek_wikipedia_splits.manifest.json, split_text_sha256)"
+    decision: candidate
+    ship_candidate: false
+    notes: "Scope now: the 3 imatrix variants (Q4_K_M, Q3_K_M, Q2_K with -imat-greek) of Qwen3-0.6B are built and not yet evaluated; llama.cpp b13024, one llama-imatrix run on the BF16 GGUF. derived_from names the base model row; the corpus row corpus-greek-wikipedia-elwiki-20231101 is named here and in training_data (the schema holds one derived_from id) and must be cleared together with the base before any use beyond local experiments. Built locally under runs/ (git-ignored); imatrix SHA-256, calibration hash and settings in the runs manifest. Experiment artefacts only: never distributed, not a ship candidate. Nothing here is verified."
+  - id: own-quants-qwen3-1.7b
+    name: "Own GGUF builds of Qwen3-1.7B (BF16 reference, Q8_0, Q6_K, Q5_K_M, Q4_K_M, Q3_K_M, Q2_K; llama.cpp b13024) - phase C2"
+    kind: llm
+    params: "1.7B"
+    licence_id: "inherits the base row (Apache-2.0 per qwen3-0.6b-1.7b-4b, itself unverified); no separate reading"
+    derived_from: qwen3-0.6b-1.7b-4b
+    training_data: "none: quantisation only, no imatrix, no fine-tuning"
+    decision: candidate
+    ship_candidate: false
+    notes: "Scope now: the Qwen3-1.7B build (llama.cpp b13024; BF16 reference and the plain ladder, imatrix variants in the separate -imatrix-greek row) is incomplete and in progress; nothing of it is evaluated. Built locally under runs/ (git-ignored) from the revision pinned in data/registry/compression.yaml; SHA-256 per file and the model file hashes in the runs manifest. Experiment artefacts only: personal test build, never distributed, not a ship candidate. Nothing here is verified."
+  - id: own-quants-qwen3-1.7b-imatrix-greek
+    name: "Own GGUF builds of Qwen3-1.7B with a Greek Wikipedia imatrix (Q4_K_M, Q3_K_M, Q2_K) - phase C2"
+    kind: llm
+    params: "1.7B"
+    licence_id: "inherits the base row (Apache-2.0 per qwen3-0.6b-1.7b-4b, itself unverified); no separate reading. The calibration corpus (row corpus-greek-wikipedia-elwiki-20231101, reported CC BY-SA 3.0 / GFDL, unverified) is a second input of the imatrix: whether share-alike reaches the imatrix-quantised weights is an OPEN question, not decided here"
+    derived_from: qwen3-0.6b-1.7b-4b
+    training_data: "imatrix calibration only (not fine-tuning): corpus row corpus-greek-wikipedia-elwiki-20231101, text data/corpora/splits/calibration.txt (SHA-256 in data/eval/corpora/greek_wikipedia_splits.manifest.json, split_text_sha256)"
+    decision: candidate
+    ship_candidate: false
+    notes: "Scope now: imatrix variants (Q4_K_M, Q3_K_M, Q2_K with -imat-greek) of Qwen3-1.7B are NOT built yet (build in progress; the first llama-imatrix run hit its timeout) and not evaluated; llama.cpp b13024, one llama-imatrix run planned on the BF16 GGUF. derived_from names the base model row; the corpus row corpus-greek-wikipedia-elwiki-20231101 is named here and in training_data (the schema holds one derived_from id) and must be cleared together with the base before any use beyond local experiments. Built locally under runs/ (git-ignored); imatrix SHA-256, calibration hash and settings in the runs manifest. Experiment artefacts only: never distributed, not a ship candidate. Nothing here is verified."
+  - id: corpus-greek-wikipedia-elwiki-20231101
+    name: "Greek Wikipedia text, 20231101 snapshot (shard 2 of 3, hash-sampled documents) - calibration and held-out evaluation only"
+    kind: corpus
+    licence_id: "CC BY-SA 3.0 and GFDL as reported by the dataset card (wikimedia/wikipedia); not read by a human, share-alike effect on derived weights is an open question"
+    commercial_ok: unknown
+    decision: candidate
+    ship_candidate: false
+    source_url: "https://huggingface.co/datasets/wikimedia/wikipedia/blob/b04c8d1ceb2f5cd4588862100d08de323dccfbaa/20231101.el/train-00002-of-00003.parquet"
+    notes: "Reported licence is a lead, not a fact. Use: imatrix calibration and held-out perplexity only; never SFT text (sources.yaml training_use: forbidden). Text stays under data/corpora/ (git-ignored), only document ids and hashes are committed. Calibration and held-out come from the same shard and distribution (see contracts/data.md). Read 2026-12-20 by Claude Code (AI agent); not human-verified, not legal advice. The dataset card at the pinned revision states GFDL and CC BY-SA 3.0."
+  - id: corpus-invented-sft-v0
+    name: "Invented SFT set v0: extractive reference answers and chat examples over the dev side of the old invented set (phases A2a, A2b)"
+    kind: corpus
+    licence_id: "own work: invented passages and questions authored for this repo (see docs/PROVENANCE.md); answers are extracts of those passages; no third-party text"
+    commercial_ok: unknown
+    decision: candidate
+    ship_candidate: false
+    notes: "Files data/train/sft_answers.v0.jsonl and data/train/synthetic_sft.v0.jsonl (sha256 in their manifests). Reference answers are UNREVIEWED until the owner spot-check is recorded (sft_answers.v0.review_status.json). Contains no private document or golden set, no Greek Wikipedia or calibration text and nothing from the private data folder. Experiment input only; any adapter or GGUF trained on it needs its own derived row with ship_candidate: false. The authorship statement is the repo's own; nobody has verified it independently."
+  - id: sft-qwen3-1.7b-1c146b00-merged-hf
+    name: 'SFT export qwen3-1.7b+sft-1c146b00: merged bf16 HF checkpoint (safetensors) (phase A4)'
+    kind: llm
+    params: 1.7B
+    licence_id: inherits the base row (derived from Qwen3-1.7B (Apache-2.0 per row qwen3-0.6b-1.7b-4b, itself unverified)); no separate reading.
+    derived_from: qwen3-0.6b-1.7b-4b
+    training_data: 'LoRA SFT on corpus-invented-sft-v0 (invented): data/train/synthetic_sft.v0.jsonl'
+    decision: candidate
+    ship_candidate: false
+    notes: 'INVENTED corpus: pipeline validity, not agronomic quality. derived from Qwen3-1.7B (Apache-2.0 per row qwen3-0.6b-1.7b-4b, itself unverified); fine-tuned (LoRA, merged) on the invented dataset (row corpus-invented-sft-v0); run qwen3-1.7b-r16-lr0.0002-s0-1c146b00. Built locally under runs/sft_export (git-ignored); hashes in its manifest.json. Experiment artefact only: never distributed, not a ship candidate. Nothing here is verified.'
+  - id: sft-qwen3-1.7b-1c146b00-bf16
+    name: 'SFT export qwen3-1.7b+sft-1c146b00: GGUF BF16 (phase A4)'
+    kind: llm
+    params: 1.7B
+    licence_id: inherits the base row (derived from Qwen3-1.7B (Apache-2.0 per row qwen3-0.6b-1.7b-4b, itself unverified)); no separate reading.
+    derived_from: qwen3-0.6b-1.7b-4b
+    training_data: 'LoRA SFT on corpus-invented-sft-v0 (invented): data/train/synthetic_sft.v0.jsonl'
+    decision: candidate
+    ship_candidate: false
+    notes: 'INVENTED corpus: pipeline validity, not agronomic quality. derived from Qwen3-1.7B (Apache-2.0 per row qwen3-0.6b-1.7b-4b, itself unverified); fine-tuned (LoRA, merged) on the invented dataset (row corpus-invented-sft-v0); run qwen3-1.7b-r16-lr0.0002-s0-1c146b00. Built locally under runs/sft_export (git-ignored); hashes in its manifest.json. Experiment artefact only: never distributed, not a ship candidate. Nothing here is verified.'
+  - id: sft-qwen3-1.7b-1c146b00-q8_0
+    name: 'SFT export qwen3-1.7b+sft-1c146b00: GGUF Q8_0 (phase A4)'
+    kind: llm
+    params: 1.7B
+    licence_id: inherits the base row (derived from Qwen3-1.7B (Apache-2.0 per row qwen3-0.6b-1.7b-4b, itself unverified)); no separate reading.
+    derived_from: qwen3-0.6b-1.7b-4b
+    training_data: 'LoRA SFT on corpus-invented-sft-v0 (invented): data/train/synthetic_sft.v0.jsonl'
+    decision: candidate
+    ship_candidate: false
+    notes: 'INVENTED corpus: pipeline validity, not agronomic quality. derived from Qwen3-1.7B (Apache-2.0 per row qwen3-0.6b-1.7b-4b, itself unverified); fine-tuned (LoRA, merged) on the invented dataset (row corpus-invented-sft-v0); run qwen3-1.7b-r16-lr0.0002-s0-1c146b00. Built locally under runs/sft_export (git-ignored); hashes in its manifest.json. Experiment artefact only: never distributed, not a ship candidate. Nothing here is verified.'
+  - id: sft-qwen3-1.7b-1c146b00-q4_k_m
+    name: 'SFT export qwen3-1.7b+sft-1c146b00: GGUF Q4_K_M (phase A4)'
+    kind: llm
+    params: 1.7B
+    licence_id: inherits the base row (derived from Qwen3-1.7B (Apache-2.0 per row qwen3-0.6b-1.7b-4b, itself unverified)); no separate reading.
+    derived_from: qwen3-0.6b-1.7b-4b
+    training_data: 'LoRA SFT on corpus-invented-sft-v0 (invented): data/train/synthetic_sft.v0.jsonl'
+    decision: candidate
+    ship_candidate: false
+    notes: 'INVENTED corpus: pipeline validity, not agronomic quality. derived from Qwen3-1.7B (Apache-2.0 per row qwen3-0.6b-1.7b-4b, itself unverified); fine-tuned (LoRA, merged) on the invented dataset (row corpus-invented-sft-v0); run qwen3-1.7b-r16-lr0.0002-s0-1c146b00. Built locally under runs/sft_export (git-ignored); hashes in its manifest.json. Experiment artefact only: never distributed, not a ship candidate. Nothing here is verified.'
+  - id: sft-qwen3-1.7b-1c146b00-q4_k_m-imat-greek
+    name: 'SFT export qwen3-1.7b+sft-1c146b00: GGUF Q4_K_M with Greek imatrix (phase A4)'
+    kind: llm
+    params: 1.7B
+    licence_id: 'inherits the base row (derived from Qwen3-1.7B (Apache-2.0 per row qwen3-0.6b-1.7b-4b, itself unverified)); no separate reading. The imatrix was computed on the merged model from Greek Wikipedia text (row corpus-greek-wikipedia-elwiki-20231101, reported CC BY-SA 3.0 / GFDL, unverified): whether share-alike reaches the imatrix-quantised weights is an OPEN question.'
+    derived_from: qwen3-0.6b-1.7b-4b
+    training_data: 'LoRA SFT on corpus-invented-sft-v0 (invented): data/train/synthetic_sft.v0.jsonl; imatrix calibration only: corpus row corpus-greek-wikipedia-elwiki-20231101'
+    decision: candidate
+    ship_candidate: false
+    notes: 'INVENTED corpus: pipeline validity, not agronomic quality. derived from Qwen3-1.7B (Apache-2.0 per row qwen3-0.6b-1.7b-4b, itself unverified); fine-tuned (LoRA, merged) on the invented dataset (row corpus-invented-sft-v0); run qwen3-1.7b-r16-lr0.0002-s0-1c146b00. The imatrix was computed on the merged model from Greek Wikipedia text (row corpus-greek-wikipedia-elwiki-20231101, reported CC BY-SA 3.0 / GFDL, unverified): whether share-alike reaches the imatrix-quantised weights is an OPEN question. Built locally under runs/sft_export (git-ignored); hashes in its manifest.json. Experiment artefact only: never distributed, not a ship candidate. Nothing here is verified.'

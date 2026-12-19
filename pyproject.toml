@@ -1,0 +1,67 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "edge-llm"
+version = "0.1.0"
+description = "Limits study for an offline Greek LLM + RAG assistant on smartphones (desktop tooling, phone measurements to follow)"
+requires-python = ">=3.11"
+dependencies = ["numpy", "pyyaml", "pydantic>=2", "psutil"]
+
+[project.optional-dependencies]
+# hf: only for `make fertility` (tokenizer download with a pinned revision). Never needed by `make test`.
+hf = ["transformers>=4.40", "sentencepiece"]
+# embed: P4 embedder study / build-index (torch + ONNX export + INT8 quantisation). Never needed by `make test`.
+embed = ["torch", "transformers>=4.40", "onnx", "onnxscript", "onnxruntime", "huggingface_hub"]
+dev = ["pytest", "ruff"]
+# llm: tools/refusal_study.py generation (desktop llama.cpp). CPU wheel: pip install llama-cpp-python==0.3.37
+# --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu ; CUDA 12.4 wheel: .../whl/cu124 plus
+# nvidia-cuda-runtime-cu12==12.4.127 nvidia-cublas-cu12==12.4.5.8. Never needed by `make test`.
+llm = ["llama-cpp-python==0.3.37", "pyyaml"]
+# templates: tools/check_chat_templates.py renders the chat templates read from the GGUF headers (sandboxed jinja2).
+templates = ["jinja2==3.1.6"]
+
+# quant / train (plan: compression-adaptation-experiments, phase X0). Never needed by `make test`.
+# Pins: existence on the package index (pip index versions) and cp312 win_amd64 wheel availability (pip install --dry-run
+# --only-binary=:all: for pyarrow 26.0.1 and sentencepiece 0.2.3) checked on 2026-12-06; they are NOT yet proven to work
+# together: the combined install and the bitsandbytes 4-bit check are still to run (tools/toolchain_check.py).
+# No lock file exists yet; none is claimed. torch must be the CUDA wheel: pip install torch==2.14.1
+# --index-url https://download.pytorch.org/whl/cu126 (2.14.1+cu126 is listed on that index; the default PyPI wheel on
+# Windows is CPU-only).
+quant = ["gguf==0.19.0", "huggingface_hub==2.4.0", "transformers==5.22.2", "pyarrow==26.0.1", "sentencepiece==0.2.3"]
+train = [
+  "torch==2.14.1",
+  "transformers==5.22.2",
+  "accelerate==1.15.0",
+  "peft==0.22.0",
+  "bitsandbytes==0.50.2",
+  "huggingface_hub==2.4.0",
+]
+
+[project.scripts]
+edge-llm = "edge_llm.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "--strict-markers -m 'not model and not gpu'"
+markers = [
+  "model: needs real model weights or a llama.cpp binary (opt-in: pytest -m model)",
+  "gpu: needs a CUDA GPU (opt-in: pytest -m gpu)",
+  "network: reads from the network (Hugging Face); skipped unless EDGE_LLM_NETWORK=1",
+]
+
+[tool.ruff]
+line-length = 120
+src = ["src", "tests"]
+extend-exclude = ["*.ipynb"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["edge_llm"]

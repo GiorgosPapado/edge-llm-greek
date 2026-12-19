@@ -1,0 +1,91 @@
+# Compression / adaptation experiments registry (plan: docs/plans/PLAN_compression-adaptation-experiments.md, phase X0).
+# Loaded by edge_llm.compress.registry.load_compression_registry. A base-model `revision` must be a full 40-hex commit
+# SHA; anything else (including the marker TODO-unpinned or a missing key) is REJECTED, so unpinned entries cannot be used.
+# Revisions below were read from the Hugging Face API (HfApi.model_info(repo).sha) on 2026-12-06. They are the
+# SAFETENSORS source repos (the app_models.yaml pins are GGUF repack repos, a different object).
+# Nothing here is a licence verification: `licence_register_id` points at a row that stays `unverified`.
+resolved_on: "2026-12-06"
+base_models:
+  - id: qwen3-0.6b
+    hf_repo: Qwen/Qwen3-0.6B
+    revision: c1899de289a04d12100db370d81485cdf75e47ca
+    params_b: 0.6
+    licence_register_id: qwen3-0.6b-1.7b-4b
+    ladder: full
+  - id: qwen3-1.7b
+    hf_repo: Qwen/Qwen3-1.7B
+    revision: 70d244cc86ccca08cf5af4e1e306ecf908b1ad5e
+    params_b: 1.7
+    licence_register_id: qwen3-0.6b-1.7b-4b
+    ladder: full
+  - id: qwen3-4b
+    hf_repo: Qwen/Qwen3-4B
+    revision: 1cfa9a7208912126459214e8b04321603b3df60c
+    params_b: 4.0
+    licence_register_id: qwen3-0.6b-1.7b-4b
+    ladder: lite
+  - id: gemma-4-e2b-it
+    hf_repo: google/gemma-4-E2B-it
+    revision: 4adf15748de9e1a0097b6274cee9c15836c41c37
+    params_b: 2.0  # EFFECTIVE parameter count (the "E2B" in the name), not the total
+    # Total from HfApi.model_info(repo, revision).safetensors.total on 2026-12-06 (read-only): 5,123,178,051 BF16
+    # parameters (includes the large per-layer embedding tables). Size/RAM estimates must use the total, not 2.0.
+    params_total_b: 5.12
+    params_note: "params_b is effective (E2B); params_total_b from safetensors metadata, 2026-12-06"
+    licence_register_id: gemma-4-e2b
+    ladder: lite
+  - id: qwen3-8b
+    hf_repo: Qwen/Qwen3-8B
+    revision: b968826d9c46dd6066d109eabc6255188de91218
+    params_b: 8.0
+    licence_register_id: qwen3-8b
+    ladder: reference
+  - id: llama-krikri-8b-instruct
+    hf_repo: ilsp/Llama-Krikri-8B-Instruct
+    revision: 5b6f2625e9b329ec70ab8cb6cbea7a06629b431f
+    params_b: 8.0
+    licence_register_id: llama-krikri-8b
+    ladder: reference
+# Ladders: quant types to build (BF16 is the reference of the same model). imatrix variants apply to `imatrix_from`
+# and below (llama.cpp quant names, ordered high to low bits).
+ladders:
+  full:
+    quants: [Q8_0, Q6_K, Q5_K_M, Q4_K_M, Q3_K_M, Q2_K]
+    imatrix_from: Q4_K_M
+  lite:
+    quants: [Q8_0, Q5_K_M, Q4_K_M, Q3_K_M]
+    imatrix_from: Q4_K_M
+  reference:
+    quants: [Q4_K_M]
+    imatrix_from: null
+imatrix_variants:
+  - id: none
+    source: null
+  - id: greek
+    # PLACEHOLDER: this `source` string is not a real source. Phase C1 must replace it with the chosen calibration
+    # text (owner approval pending) and record its sha256 there.
+    source: "PLACEHOLDER data/corpora (phase C1, not yet fetched)"
+kv_grid:
+  kv_types: [f16, q8_0, q4_0]
+  ctx: [512, 2048, 4096]
+  # A quantised V cache needs flash attention in llama.cpp; without it q8_0/q4_0 rows are INVALID (not just slow).
+  quantised_v_needs_flash_attn: [q8_0, q4_0]
+  note: "q8_0 and q4_0 rows are only valid with flash attention enabled; record the flash-attn setting per run"
+# llama.cpp release tags. Asset names were listed from the GitHub releases API on 2026-12-06 (asset existence only;
+# nothing downloaded, no checksum recorded yet). One tag for all tools. The version bundled in llamadart 0.25.0 is
+# UNKNOWN (open question 5 of the plan); record both when known.
+llamacpp:
+  tag: b13024
+  cpu_asset: llama-b13024-bin-win-cpu-x64.zip
+  cuda_asset: llama-b13024-bin-win-cuda-12.4-x64.zip
+  cuda_runtime_asset: cudart-llama-bin-win-cuda-12.4-x64.zip
+  # Gemma 4 conversion on b13024: unverified (convert/quantize of google/gemma-4-E2B-it not tried on this tag).
+  # linux_build: the WSL2 fallback has NO prebuilt Linux CUDA binary in these assets; llama.cpp must be built from
+  # source inside the distro at the same tag (cmake -DGGML_CUDA=ON), and GPU passthrough there is not probed yet.
+  linux_build: "source build at tag b13024 inside WSL2 (no prebuilt Linux CUDA binary); not attempted"
+  gemma4_conversion: "unverified"
+  # Downloaded 2026-12-06 and sha256sum-compared with the digests the GitHub release API publishes (they matched).
+  asset_sha256: "cpu=d081e58e8c7428774e6bb512cc0c68f35bb274c145e49186369edb1ddba7364a cuda=47555ce07319915e0507e4773ca40620c09b728c11d9d283e83362502a97b59f cudart=8c79a9b226de4b3cacfd1f83d24f962d0773be79f1e7b75c6af4ded7e32ae1d6"
+  # target_commitish from the release API; llama-completion/-imatrix/-perplexity report commit 2ed8d0971 (same prefix).
+  # llama-quantize has no --version, so its build is inferred from coming out of the same zip, not read from it.
+  tag_commit: "2ed8d0971bdc7b488dd58d21fd6ce1a0dc2b5737"

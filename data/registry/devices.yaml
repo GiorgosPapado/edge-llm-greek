@@ -1,0 +1,18 @@
+# PLACEHOLDER tiers. Nothing here is measured or confirmed. Owner decision: target phones of the last 3 years (2023-2026); named reference phones still to be chosen (Q1).
+app_ram_budget_fraction_assumption: 0.4   # assumption, unverified; iOS jetsam limits to verify
+tiers:
+  - {tier: A, description: "~4 GB RAM Android", soc: TBD, os_version: TBD, ram_gb: 4, free_storage_gb: null, ownership: tbd}
+  - {tier: B, description: "6-8 GB Android / iPhone 6 GB", soc: TBD, os_version: TBD, ram_gb: 6, free_storage_gb: null, ownership: tbd}
+  - {tier: C, description: ">=8-12 GB flagship / recent iPhone Pro", soc: TBD, os_version: TBD, ram_gb: 8, free_storage_gb: null, ownership: tbd}
+# Named reference phones (owner-provided 2026-12-03). Specs below are the planner's background knowledge, NOT read off the device:
+# replace them with the values the app's platform probe reports (and `adb shell getprop`) before quoting them anywhere.
+reference_devices:
+  - id: samsung-galaxy-s25
+    tier: C
+    model: "Samsung Galaxy S25"
+    ownership: owner
+    soc: "Snapdragon 8 Elite for Galaxy (unverified)"
+    ram_gb: 12            # unverified; confirm with the probe
+    os_version: "Android 15 / One UI 7 (unverified)"
+    free_storage_gb: null
+    verified_on_device: false

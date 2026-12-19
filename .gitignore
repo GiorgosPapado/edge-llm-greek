@@ -1,0 +1,49 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+build/
+dist/
+
+# Weights and run output must never be committed
+models/
+runs/
+*.gguf
+*.litertlm
+*.onnx
+*.onnx_data
+*.safetensors
+*.bin
+*.pte
+# tiny invented fixture bundles (4 rows) are not weights
+!tests/fixtures/conformance/bundle_*/*.bin
+
+# Real farmer questions, expert answers, rater files: private, never committed
+data/private/
+
+# Downloaded text corpora (calibration / held-out Greek text): fetched by a pinned script, never committed
+data/corpora/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.env
+
+# App test build: bundled index asset (invented synthetic corpus, 4 small files) is not a weight
+!app/assets/index/vectors.bin
+# Embedder files for the Android build are copied here by tools/prepare_local_assets.py; only the README is tracked
+app/assets/local/*
+!app/assets/local/README.md
+
+# llama.cpp importance matrices (derived from model weights, not committed)
+*.dat
+*.imatrix
+
+# Plans and working notes stay out of this repository
+docs/plans/
+notes/

@@ -1,0 +1,15 @@
+{"qid": "inv1q-001-gl", "question": "posa arsenika fita chreiazetai to aktinidio gia gonimopoiisi;", "gold": ["inv1-p01"], "language": "greeklish", "topic_group": "kiwi", "base_qid": "inv1q-001"}
+{"qid": "inv1q-002-gl", "question": "pote kobw ta aktinidia, me poion ba8mo briks;", "gold": ["inv1-p03"], "language": "greeklish", "topic_group": "kiwi", "base_qid": "inv1q-002"}
+{"qid": "inv1q-003-gl", "question": "posa thhlyka dentra kalyptei ena arseniko fistikias;", "gold": ["inv1-p05"], "language": "greeklish", "topic_group": "pistachio", "base_qid": "inv1q-003"}
+{"qid": "inv1q-004-gl", "question": "pos ksirraino ta fistikia kai se ti thermokrasia;", "gold": ["inv1-p08"], "language": "greeklish", "topic_group": "pistachio", "base_qid": "inv1q-004"}
+{"qid": "inv1q-005-gl", "question": "kathe pote mazeuo ta karidia pou peftoun;", "gold": ["inv1-p10"], "language": "greeklish", "topic_group": "nuts", "base_qid": "inv1q-005"}
+{"qid": "inv1q-006-gl", "question": "pws katapol3mw to skoulhki sta kastana m3ta th sygomidi;", "gold": ["inv1-p12"], "language": "greeklish", "topic_group": "nuts", "base_qid": "inv1q-006"}
+{"qid": "inv1q-007-gl", "question": "pote fyteyw to skordo kai se ti vathos;", "gold": ["inv1-p13"], "language": "greeklish", "topic_group": "alliums", "base_qid": "inv1q-007"}
+{"qid": "inv1q-008-gl", "question": "kathe pote kano ampisispora sto lefko kremmidi;", "gold": ["inv1-p15"], "language": "greeklish", "topic_group": "alliums", "base_qid": "inv1q-008"}
+{"qid": "inv1q-009-gl", "question": "ti ygrasia chriazode ta saligaria kai me ti trefodai;", "gold": ["inv1-p18"], "language": "greeklish", "topic_group": "snails", "base_qid": "inv1q-009"}
+{"qid": "inv1q-010-gl", "question": "pote eine 3toima ta saligaria gia pwlhsh;", "gold": ["inv1-p20"], "language": "greeklish", "topic_group": "snails", "base_qid": "inv1q-010"}
+{"qid": "inv1q-011-gl", "question": "poio eyros oksythtas thelei to threptiko dialyma sthn ydroponia;", "gold": ["inv1-p22"], "language": "greeklish", "topic_group": "hydroponics", "base_qid": "inv1q-011"}
+{"qid": "inv1q-012-gl", "question": "se poses imeres kovetai to idroponiko maouli;", "gold": ["inv1-p24"], "language": "greeklish", "topic_group": "hydroponics", "base_qid": "inv1q-012"}
+{"qid": "inv1q-013-gl", "question": "posa zoa ana stremmata epitrepodai sti voskisi ageladon;", "gold": ["inv1-p25"], "language": "greeklish", "topic_group": "cattle", "base_qid": "inv1q-013"}
+{"qid": "inv1q-014-gl", "question": "pot3 83rizw th riganh kai ti afhnw sto fyto;", "gold": ["inv1-p29"], "language": "greeklish", "topic_group": "herbs", "base_qid": "inv1q-014"}
+{"qid": "inv1q-015-gl", "question": "ti isxyei gia fwtoboltaiko adlhshs nerou se agrotes;", "gold": ["inv1-p38"], "language": "greeklish", "topic_group": "finance-energy", "base_qid": "inv1q-015"}

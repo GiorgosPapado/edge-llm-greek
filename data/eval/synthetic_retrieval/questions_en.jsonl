@@ -1,0 +1,40 @@
+{"qid": "synq-en-001", "question": "When should olive trees be pruned so light reaches inside the tree?", "gold": ["syn-001"], "language": "en"}
+{"qid": "synq-en-002", "question": "How do pheromone traps help with the olive fruit fly?", "gold": ["syn-002"], "language": "en"}
+{"qid": "synq-en-003", "question": "At what stage should olives be picked to get low-acidity oil?", "gold": ["syn-003"], "language": "en"}
+{"qid": "synq-en-004", "question": "Why should vineyards be watered less after the grape harvest?", "gold": ["syn-004"], "language": "en"}
+{"qid": "synq-en-005", "question": "Which copper-based treatment is used against downy mildew in vines before flowering?", "gold": ["syn-005"], "language": "en"}
+{"qid": "synq-en-006", "question": "How is nitrogen fertiliser split for wheat?", "gold": ["syn-006"], "language": "en"}
+{"qid": "synq-en-007", "question": "What soil temperature is needed before sowing cotton?", "gold": ["syn-007"], "language": "en"}
+{"qid": "synq-en-008", "question": "How do I control spider mites in greenhouse tomatoes?", "gold": ["syn-008"], "language": "en"}
+{"qid": "synq-en-009", "question": "Where should potatoes be stored to stop them sprouting?", "gold": ["syn-009"], "language": "en"}
+{"qid": "synq-en-010", "question": "How long does manure composting take and how often must the pile be turned?", "gold": ["syn-010"], "language": "en"}
+{"qid": "synq-en-011", "question": "What does a soil analysis tell me and when is calcium recommended?", "gold": ["syn-011"], "language": "en"}
+{"qid": "synq-en-012", "question": "Which forage crop gives sheep and cows high protein in winter?", "gold": ["syn-012"], "language": "en"}
+{"qid": "synq-en-013", "question": "Who vaccinates sheep against peste des petits ruminants?", "gold": ["syn-013"], "language": "en"}
+{"qid": "synq-en-014", "question": "Within how many months must newborn lambs be tagged with an ear tag?", "gold": ["syn-014"], "language": "en"}
+{"qid": "synq-en-015", "question": "How do I protect bees from varroa and frost when producing honey?", "gold": ["syn-015"], "language": "en"}
+{"qid": "synq-en-016", "question": "How long is the conversion period for organic farming and who certifies it?", "gold": ["syn-016"], "language": "en"}
+{"qid": "synq-en-017", "question": "How do young farmers apply for support and what plan is required?", "gold": ["syn-017"], "language": "en"}
+{"qid": "synq-en-018", "question": "When is the basic income support paid out after the checks on declared parcels?", "gold": ["syn-018"], "language": "en"}
+{"qid": "synq-en-019", "question": "What happens if I submit the annual crop declaration after the deadline?", "gold": ["syn-019"], "language": "en"}
+{"qid": "synq-en-020", "question": "How is a farmland lease agreement made official and what must it state?", "gold": ["syn-020"], "language": "en"}
+{"qid": "synq-en-021", "question": "Who provides social insurance for self-employed farmers and how are contributions paid?", "gold": ["syn-021"], "language": "en"}
+{"qid": "synq-en-022", "question": "Does a tractor need a technical inspection before driving on a rural road?", "gold": ["syn-022"], "language": "en"}
+{"qid": "synq-en-023", "question": "Must an employer register each farm worker before the work starts?", "gold": ["syn-023"], "language": "en"}
+{"qid": "synq-en-024", "question": "How is annual leave calculated for employees?", "gold": ["syn-024"], "language": "en"}
+{"qid": "synq-en-025", "question": "What does the payroll of seasonal workers include?", "gold": ["syn-025"], "language": "en"}
+{"qid": "synq-en-026", "question": "Does a fixed-term harvest contract have to be in writing?", "gold": ["syn-026"], "language": "en"}
+{"qid": "synq-en-027", "question": "What breaks are workers entitled to during a heatwave in the field?", "gold": ["syn-027"], "language": "en"}
+{"qid": "synq-en-028", "question": "What protective equipment is needed when spraying pesticides?", "gold": ["syn-028"], "language": "en"}
+{"qid": "synq-en-029", "question": "Who must be told about a work accident that happens in the field?", "gold": ["syn-029"], "language": "en"}
+{"qid": "synq-en-030", "question": "How is severance pay on dismissal determined?", "gold": ["syn-030"], "language": "en"}
+{"qid": "synq-en-031", "question": "Which natural disasters does the agricultural insurance organisation compensate and within how many days must I report damage?", "gold": ["syn-031"], "language": "en"}
+{"qid": "synq-en-032", "question": "Who assesses the damage on my farm after a hailstorm?", "gold": ["syn-032"], "language": "en"}
+{"qid": "synq-en-033", "question": "Can a subsidy cover the purchase of a sprayer?", "gold": ["syn-033"], "language": "en"}
+{"qid": "synq-en-034", "question": "How does drip irrigation save water and reduce weeds?", "gold": ["syn-034"], "language": "en"}
+{"qid": "synq-en-035", "question": "Who issues the water use permit for a borehole?", "gold": ["syn-035"], "language": "en"}
+{"qid": "synq-en-036", "question": "Is it allowed to burn crop residues in summer?", "gold": ["syn-036"], "language": "en"}
+{"qid": "synq-en-037", "question": "When should herbicide be applied to cereals against weeds?", "gold": ["syn-037"], "language": "en"}
+{"qid": "synq-en-038", "question": "Why can't I spray fungicide on a windy day?", "gold": ["syn-038"], "language": "en"}
+{"qid": "synq-en-039", "question": "When is the right time to harvest wine grapes?", "gold": ["syn-039"], "language": "en"}
+{"qid": "synq-en-040", "question": "What must a farmer watch out for when oranges ripen in winter in Crete?", "gold": ["syn-040"], "language": "en"}

@@ -1,0 +1,23 @@
+Not-found gate calibration: test-split ledger audit note (desktop proxy, INVENTED corpus, provisional)
+
+The test split of results/rag/gate_calibration.{json,md} is ledger-guarded. The ledger runs/test_ledger.jsonl is local and
+gitignored (runs/ is not committed); its line hash is committed here so a later reader can check that the ledger they
+hold is the one behind these results. It does not prove the test split was looked at only once outside the ledger.
+
+ledger file: runs/test_ledger.jsonl (1 line)
+sha256 of the ledger line (UTF-8, without the trailing newline):
+  a06b799ea5eaaeea7580b873373cc17d74a6c29d83e58b7fa3da60a0ac0629f7
+config_hash (field in that line): 86fc09c633c876e0af80894c3cbf1ee587508e492d2d1f976946df77e398c331
+split_id: gate-cal-seed0-dev0.6
+ledger timestamp: 2026-12-04T20:26:04.101529+00:00
+code_commit recorded in the line: 691489d-dirty (working tree was dirty; the code is not pinned by a commit)
+data_snapshot_hash: de20bfe84d6f75901ce090a81471e367a2d8934fd24a8b04258bc0209e4b93f8
+
+frozen config: score S2 (margin), threshold 0.023529981311998904 (dev operating point at FRR <= 0.05), chosen on dev only.
+Check: python -c "import hashlib;print(hashlib.sha256(open('runs/test_ledger.jsonl',encoding='utf-8').read().rstrip('\n').encode()).hexdigest())"
+
+Out-of-corpus items (data/eval/out_of_corpus): that no item was changed after the first retrieval look COULD NOT BE VERIFIED.
+The directory is untracked in git (no history), questions.jsonl was last modified 2026-12-04 22:22:29 local time, 34 s
+after the first dev-only run wrote runs/gate_calibration/dev_only.json (22:21:55). Only the 13 near-domain Greek
+questions recorded in that run were compared: they are identical to the current file. The other items were not
+recorded in that run, so their texts at that time cannot be compared.

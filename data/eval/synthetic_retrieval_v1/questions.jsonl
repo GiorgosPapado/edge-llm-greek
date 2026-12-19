@@ -1,0 +1,15 @@
+{"qid": "inv1q-001", "question": "Πόσα αρσενικά φυτά χρειάζεται το ακτινίδιο για γονιμοποίηση;", "gold": ["inv1-p01"], "language": "el", "topic_group": "kiwi"}
+{"qid": "inv1q-002", "question": "Πότε κόβω τα ακτινίδια, με ποιον βαθμό Μπριξ;", "gold": ["inv1-p03"], "language": "el", "topic_group": "kiwi"}
+{"qid": "inv1q-003", "question": "Πόσα θηλυκά δέντρα καλύπτει ένα αρσενικό φιστικιάς;", "gold": ["inv1-p05"], "language": "el", "topic_group": "pistachio"}
+{"qid": "inv1q-004", "question": "Πώς ξηραίνω τα φιστίκια και σε τι θερμοκρασία;", "gold": ["inv1-p08"], "language": "el", "topic_group": "pistachio"}
+{"qid": "inv1q-005", "question": "Κάθε πότε μαζεύω τα καρύδια που πέφτουν;", "gold": ["inv1-p10"], "language": "el", "topic_group": "nuts"}
+{"qid": "inv1q-006", "question": "Πώς καταπολεμώ το σκουλήκι στα κάστανα μετά τη συγκομιδή;", "gold": ["inv1-p12"], "language": "el", "topic_group": "nuts"}
+{"qid": "inv1q-007", "question": "Πότε φυτεύω το σκόρδο και σε τι βάθος;", "gold": ["inv1-p13"], "language": "el", "topic_group": "alliums"}
+{"qid": "inv1q-008", "question": "Κάθε πότε κάνω αμειψισπορά στο λευκό κρεμμύδι;", "gold": ["inv1-p15"], "language": "el", "topic_group": "alliums"}
+{"qid": "inv1q-009", "question": "Τι υγρασία χρειάζονται τα σαλιγκάρια και με τι τρέφονται;", "gold": ["inv1-p18"], "language": "el", "topic_group": "snails"}
+{"qid": "inv1q-010", "question": "Πότε είναι έτοιμα τα σαλιγκάρια για πώληση;", "gold": ["inv1-p20"], "language": "el", "topic_group": "snails"}
+{"qid": "inv1q-011", "question": "Ποιο εύρος οξύτητας θέλει το θρεπτικό διάλυμα στην υδροπονία;", "gold": ["inv1-p22"], "language": "el", "topic_group": "hydroponics"}
+{"qid": "inv1q-012", "question": "Σε πόσες ημέρες κόβεται το υδροπονικό μαρούλι;", "gold": ["inv1-p24"], "language": "el", "topic_group": "hydroponics"}
+{"qid": "inv1q-013", "question": "Πόσα ζώα ανά στρέμματα επιτρέπονται στη βόσκηση αγελάδων;", "gold": ["inv1-p25"], "language": "el", "topic_group": "cattle"}
+{"qid": "inv1q-014", "question": "Πότε θερίζω τη ρίγανη και τι αφήνω στο φυτό;", "gold": ["inv1-p29"], "language": "el", "topic_group": "herbs"}
+{"qid": "inv1q-015", "question": "Τι ισχύει για φωτοβολταϊκό άντλησης νερού σε αγρότες;", "gold": ["inv1-p38"], "language": "el", "topic_group": "finance-energy"}

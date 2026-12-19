@@ -1,0 +1,333 @@
+{
+  "synthetic": true,
+  "metadata": {
+    "measurement_kind": "stub_backend",
+    "device": "synthetic-4gb,synthetic-8gb",
+    "fit_date": "2026-01-01",
+    "git_sha": "synthetic-fixture",
+    "seed": 7,
+    "alpha": 1.0
+  },
+  "caveats": [
+    "Predictions from a per-device ridge fit, not measurements; verify with a sustained run.",
+    "Tier coefficients apply only to the device they were fitted on.",
+    "SYNTHETIC: stub data, not a measurement and not a phone result."
+  ],
+  "budget": {
+    "ram_fraction": 0.4,
+    "ttft_p50_s": 4.0,
+    "ttft_p95_s": 8.0,
+    "min_decode_tps": 8.0,
+    "prompt_tokens": 2000,
+    "ctx": 4096
+  },
+  "candidates": [
+    {
+      "model": "μοντέλο",
+      "quant": "Q4",
+      "params_b": 0.5,
+      "bits_per_weight": 4.5,
+      "n_layers": 16,
+      "n_kv_heads": 4,
+      "head_dim": 64,
+      "kv_bits": 16.0,
+      "quality": 0.4,
+      "download_gb": 0.4
+    },
+    {
+      "model": "tiny-model",
+      "quant": "Q4",
+      "params_b": 1.0,
+      "bits_per_weight": 4.5,
+      "n_layers": 16,
+      "n_kv_heads": 4,
+      "head_dim": 64,
+      "kv_bits": 16.0,
+      "quality": 0.5,
+      "download_gb": 0.7
+    },
+    {
+      "model": "mesaio-mikro",
+      "quant": "Q4",
+      "params_b": 2.0,
+      "bits_per_weight": 4.5,
+      "n_layers": 18,
+      "n_kv_heads": 4,
+      "head_dim": 128,
+      "kv_bits": 16.0,
+      "quality": 0.7,
+      "download_gb": 1.4
+    },
+    {
+      "model": "μεγάλο",
+      "quant": "Q4",
+      "params_b": 3.0,
+      "bits_per_weight": 4.5,
+      "n_layers": 24,
+      "n_kv_heads": 4,
+      "head_dim": 128,
+      "kv_bits": 16.0,
+      "quality": 0.8,
+      "download_gb": 2.0
+    },
+    {
+      "model": "big-model",
+      "quant": "Q8",
+      "params_b": 4.0,
+      "bits_per_weight": 8.5,
+      "n_layers": 28,
+      "n_kv_heads": 8,
+      "head_dim": 128,
+      "kv_bits": 16.0,
+      "quality": 0.85,
+      "download_gb": 4.3
+    },
+    {
+      "model": "huge-7b",
+      "quant": "Q4",
+      "params_b": 7.0,
+      "bits_per_weight": 4.5,
+      "n_layers": 32,
+      "n_kv_heads": 8,
+      "head_dim": 128,
+      "kv_bits": 16.0,
+      "quality": 0.9,
+      "download_gb": 4.2
+    }
+  ],
+  "tiers": [
+    {
+      "name": "A",
+      "device": "synthetic-4gb",
+      "ram_gb": 4.0,
+      "p95_over_p50": 1.4,
+      "n_base_models": 5,
+      "envelope": {
+        "params_b": [
+          0.5,
+          4.0
+        ],
+        "bits_per_weight": [
+          4.5,
+          8.5
+        ],
+        "prompt_tokens": [
+          1000.0,
+          2000.0
+        ],
+        "ctx": [
+          2048.0,
+          4096.0
+        ]
+      },
+      "ttft": {
+        "intercept": 0.2902030944745396,
+        "coef": [
+          0.5899331351074983,
+          0.09343907433907155,
+          0.3363158095483026,
+          0.04298147987970271
+        ],
+        "mean": [
+          0.49698132995760014,
+          6.5,
+          7.254328869262108,
+          7.971192576439373
+        ],
+        "scale": [
+          0.7556076803063433,
+          2.0,
+          0.34657359027997275,
+          0.3465735902799722
+        ]
+      },
+      "decode": {
+        "intercept": 2.664888645471019,
+        "coef": [
+          -0.670250314113754,
+          -0.2776767425509865,
+          0.009248180932835113,
+          -0.002205089818490801
+        ],
+        "mean": [
+          0.49698132995760014,
+          6.5,
+          7.254328869262108,
+          7.971192576439373
+        ],
+        "scale": [
+          0.7556076803063433,
+          2.0,
+          0.34657359027997275,
+          0.3465735902799722
+        ]
+      }
+    },
+    {
+      "name": "B",
+      "device": "synthetic-8gb",
+      "ram_gb": 8.0,
+      "p95_over_p50": 1.4,
+      "n_base_models": 5,
+      "envelope": {
+        "params_b": [
+          0.5,
+          4.0
+        ],
+        "bits_per_weight": [
+          4.5,
+          8.5
+        ],
+        "prompt_tokens": [
+          1000.0,
+          2000.0
+        ],
+        "ctx": [
+          2048.0,
+          4096.0
+        ]
+      },
+      "ttft": {
+        "intercept": -0.3950717403512262,
+        "coef": [
+          0.5900930184178845,
+          0.09125482393236806,
+          0.3414966620057245,
+          0.0375849532344533
+        ],
+        "mean": [
+          0.49698132995760014,
+          6.5,
+          7.254328869262108,
+          7.971192576439373
+        ],
+        "scale": [
+          0.7556076803063433,
+          2.0,
+          0.34657359027997275,
+          0.3465735902799722
+        ]
+      },
+      "decode": {
+        "intercept": 3.36439105219237,
+        "coef": [
+          -0.6674608907983041,
+          -0.2833783195519792,
+          -0.003361536585767638,
+          -0.002637992025570064
+        ],
+        "mean": [
+          0.49698132995760014,
+          6.5,
+          7.254328869262108,
+          7.971192576439373
+        ],
+        "scale": [
+          0.7556076803063433,
+          2.0,
+          0.34657359027997275,
+          0.3465735902799722
+        ]
+      }
+    }
+  ],
+  "_expected": {
+    "safety_margin": 1.2,
+    "tiers": {
+      "A": {
+        "chosen": "tiny-model-Q4",
+        "evaluations": {
+          "μοντέλο-Q4": {
+            "feasible": true,
+            "ram_gb": 1.0180306367999998,
+            "ttft_p50_s": 0.842991791116712,
+            "ttft_p95_s": 1.1801885075633967,
+            "decode_tps": 45.739961090902504
+          },
+          "tiny-model-Q4": {
+            "feasible": true,
+            "ram_gb": 1.3555306368000002,
+            "ttft_p50_s": 1.4482698922003827,
+            "ttft_p95_s": 2.0275778490805356,
+            "decode_tps": 24.732710055199004
+          },
+          "mesaio-mikro-Q4": {
+            "feasible": false,
+            "ram_gb": 2.1311939328,
+            "ttft_p50_s": 2.488144846435061,
+            "ttft_p95_s": 3.483402785009085,
+            "decode_tps": 13.373578203506774
+          },
+          "μεγάλο-Q4": {
+            "feasible": false,
+            "ram_gb": 2.8665919104,
+            "ttft_p50_s": 3.4147361122673536,
+            "ttft_p95_s": 4.780630557174295,
+            "decode_tps": 9.333586256080551
+          },
+          "big-model-Q8": {
+            "feasible": false,
+            "ram_gb": 6.2637144576,
+            "ttft_p50_s": 5.153021619464476,
+            "ttft_p95_s": 7.214230267250266,
+            "decode_tps": 4.149889979033444
+          },
+          "huge-7b-Q4": {
+            "feasible": false,
+            "ram_gb": 5.969245094400001,
+            "ttft_p50_s": 6.616850772120937,
+            "ttft_p95_s": 9.263591080969311,
+            "decode_tps": 4.401901578739933
+          }
+        }
+      },
+      "B": {
+        "chosen": "μεγάλο-Q4",
+        "evaluations": {
+          "μοντέλο-Q4": {
+            "feasible": true,
+            "ram_gb": 1.0180306367999998,
+            "ttft_p50_s": 0.425557100653394,
+            "ttft_p95_s": 0.5957799409147516,
+            "decode_tps": 90.98914274167018
+          },
+          "tiny-model-Q4": {
+            "feasible": true,
+            "ram_gb": 1.3555306368000002,
+            "ttft_p50_s": 0.7312193824502649,
+            "ttft_p95_s": 1.0237071354303708,
+            "decode_tps": 49.32610008809392
+          },
+          "mesaio-mikro-Q4": {
+            "feasible": true,
+            "ram_gb": 2.1311939328,
+            "ttft_p50_s": 1.2564278317762863,
+            "ttft_p95_s": 1.7589989644868007,
+            "decode_tps": 26.740159062806413
+          },
+          "μεγάλο-Q4": {
+            "feasible": true,
+            "ram_gb": 2.8665919104,
+            "ttft_p50_s": 1.7244725934474519,
+            "ttft_p95_s": 2.4142616308264326,
+            "decode_tps": 18.690244109837376
+          },
+          "big-model-Q8": {
+            "feasible": false,
+            "ram_gb": 6.2637144576,
+            "ttft_p50_s": 2.5911367530402885,
+            "ttft_p95_s": 3.6275914542564034,
+            "decode_tps": 8.22454558163432
+          },
+          "huge-7b-Q4": {
+            "feasible": false,
+            "ram_gb": 5.969245094400001,
+            "ttft_p50_s": 3.3421685776001464,
+            "ttft_p95_s": 4.679036008640205,
+            "decode_tps": 8.842298873157926
+          }
+        }
+      }
+    }
+  }
+}

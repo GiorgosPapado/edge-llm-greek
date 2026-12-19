@@ -1,0 +1,3 @@
+tags:
+  model:
+    # needs real weights (env EDGE_LLM_TEST_GGUF); tests skip with a reason when absent

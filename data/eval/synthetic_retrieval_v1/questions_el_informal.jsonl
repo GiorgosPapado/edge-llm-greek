@@ -1,0 +1,15 @@
+{"qid": "inv1q-001-inf", "question": "ποσα αρσενικα φυτα χρειαζεται το ακτινιδιο για γονιμοποιηση", "gold": ["inv1-p01"], "language": "el_informal", "topic_group": "kiwi", "base_qid": "inv1q-001"}
+{"qid": "inv1q-002-inf", "question": "ποτε κοβω τα ακτινιδια με ποιον βαθμο μπριξ", "gold": ["inv1-p03"], "language": "el_informal", "topic_group": "kiwi", "base_qid": "inv1q-002"}
+{"qid": "inv1q-003-inf", "question": "ποσα θηλυκα δεντρα καλυπτει ενα αρσενικο φιστικιασ", "gold": ["inv1-p05"], "language": "el_informal", "topic_group": "pistachio", "base_qid": "inv1q-003"}
+{"qid": "inv1q-004-inf", "question": "πωσ ξηραινω τα φιστικια και σε τι θερμοκρασια", "gold": ["inv1-p08"], "language": "el_informal", "topic_group": "pistachio", "base_qid": "inv1q-004"}
+{"qid": "inv1q-005-inf", "question": "καθε ποτε μαζευω τα καρυδια που πεφτουν", "gold": ["inv1-p10"], "language": "el_informal", "topic_group": "nuts", "base_qid": "inv1q-005"}
+{"qid": "inv1q-006-inf", "question": "πωσ καταπολεμω το σκουληκι στα καστανα μετα τη συγκομιδη", "gold": ["inv1-p12"], "language": "el_informal", "topic_group": "nuts", "base_qid": "inv1q-006"}
+{"qid": "inv1q-007-inf", "question": "ποτε φυτευω το σκορδο και σε τι βαθοσ", "gold": ["inv1-p13"], "language": "el_informal", "topic_group": "alliums", "base_qid": "inv1q-007"}
+{"qid": "inv1q-008-inf", "question": "καθε ποτε κανω αμειψισπορα στο λευκο κρεμμυδι", "gold": ["inv1-p15"], "language": "el_informal", "topic_group": "alliums", "base_qid": "inv1q-008"}
+{"qid": "inv1q-009-inf", "question": "τι υγρασια χρειαζονται τα σαλιγκαρια και με τι τρεφονται", "gold": ["inv1-p18"], "language": "el_informal", "topic_group": "snails", "base_qid": "inv1q-009"}
+{"qid": "inv1q-010-inf", "question": "ποτε ειναι ετοιμα τα σαλιγκαρια για πωληση", "gold": ["inv1-p20"], "language": "el_informal", "topic_group": "snails", "base_qid": "inv1q-010"}
+{"qid": "inv1q-011-inf", "question": "ποιο ευροσ οξυτητασ θελει το θρεπτικο διαλυμα στην υδροπονια", "gold": ["inv1-p22"], "language": "el_informal", "topic_group": "hydroponics", "base_qid": "inv1q-011"}
+{"qid": "inv1q-012-inf", "question": "σε ποσεσ ημερεσ κοβεται το υδροπονικο μαρουλι", "gold": ["inv1-p24"], "language": "el_informal", "topic_group": "hydroponics", "base_qid": "inv1q-012"}
+{"qid": "inv1q-013-inf", "question": "ποσα ζωα ανα στρεμματα επιτρεπονται στη βοσκηση αγελαδων", "gold": ["inv1-p25"], "language": "el_informal", "topic_group": "cattle", "base_qid": "inv1q-013"}
+{"qid": "inv1q-014-inf", "question": "ποτε θεριζω τη ριγανη και τι αφηνω στο φυτο", "gold": ["inv1-p29"], "language": "el_informal", "topic_group": "herbs", "base_qid": "inv1q-014"}
+{"qid": "inv1q-015-inf", "question": "τι ισχυει για φωτοβολταικο αντλησησ νερου σε αγροτεσ", "gold": ["inv1-p38"], "language": "el_informal", "topic_group": "finance-energy", "base_qid": "inv1q-015"}

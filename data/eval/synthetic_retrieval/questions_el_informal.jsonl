@@ -1,0 +1,128 @@
+{"qid": "synq-001-inf", "question": "ποτε πρεπει να κλαδευω την ελια για να εχει φωσ το δεντρο", "gold": ["syn-001"], "language": "el_informal", "base_qid": "synq-001"}
+{"qid": "synq-002-inf", "question": "γιατι η κλαδεψη μειωνει την υγρασια μεσα στην ελια", "gold": ["syn-001"], "language": "el_informal", "base_qid": "synq-002"}
+{"qid": "synq-003-inf", "question": "ποτε εμφανιζεται ο δακοσ και πωσ τον παρακολουθω", "gold": ["syn-002"], "language": "el_informal", "base_qid": "synq-003"}
+{"qid": "synq-004-inf", "question": "τι ειναι οι παγιδεσ φερομονησ για το εντομο τησ ελιασ", "gold": ["syn-002"], "language": "el_informal", "base_qid": "synq-004"}
+{"qid": "synq-005-inf", "question": "ποτε μαζευω τουσ καρπουσ για χαμηλη οξυτητα στο λαδι", "gold": ["syn-003"], "language": "el_informal", "base_qid": "synq-005"}
+{"qid": "synq-006-inf", "question": "με ποιο χρωμα καρπου ξεκινα η συγκομιδη ελαιολαδου", "gold": ["syn-003"], "language": "el_informal", "base_qid": "synq-006"}
+{"qid": "synq-007-inf", "question": "ποσο ποτιζω το αμπελι μετα τον τρυγο", "gold": ["syn-004"], "language": "el_informal", "base_qid": "synq-007"}
+{"qid": "synq-008-inf", "question": "η υγρασια στο αμπελι φερνει περονοσπορο", "gold": ["syn-004"], "language": "el_informal", "base_qid": "synq-008"}
+{"qid": "synq-009-inf", "question": "ποιο σκευασμα χρησιμοποιω για περονοσπορο πριν την ανθηση", "gold": ["syn-005"], "language": "el_informal", "base_qid": "synq-009"}
+{"qid": "synq-010-inf", "question": "χαλκοσ στην αμπελο στη βλαστηση ποτε", "gold": ["syn-005"], "language": "el_informal", "base_qid": "synq-010"}
+{"qid": "synq-011-inf", "question": "σε ποσεσ δοσεισ βαζω αζωτο στο σιταρι", "gold": ["syn-006"], "language": "el_informal", "base_qid": "synq-011"}
+{"qid": "synq-012-inf", "question": "ποτε γινεται η δευτερη λιπανση στα σιτηρα με αζωτο", "gold": ["syn-006"], "language": "el_informal", "base_qid": "synq-012"}
+{"qid": "synq-013-inf", "question": "σε ποια θερμοκρασια εδαφουσ ξεκινα η σπορα του βαμβακιου", "gold": ["syn-007"], "language": "el_informal", "base_qid": "synq-013"}
+{"qid": "synq-014-inf", "question": "ποτε σπερνω βαμβακι", "gold": ["syn-007"], "language": "el_informal", "base_qid": "synq-014"}
+{"qid": "synq-015-inf", "question": "πωσ ελεγχω τον τετρανυχο στισ ντοματεσ", "gold": ["syn-008"], "language": "el_informal", "base_qid": "synq-015"}
+{"qid": "synq-016-inf", "question": "ζημια στα φυλλα των ντοματων του θερμοκηπιου τι παγιδεσ βαζω", "gold": ["syn-008"], "language": "el_informal", "base_qid": "synq-016"}
+{"qid": "synq-017-inf", "question": "που αποθηκευω τισ πατατεσ για να μη φυτρωσουν", "gold": ["syn-009"], "language": "el_informal", "base_qid": "synq-017"}
+{"qid": "synq-018-inf", "question": "γιατι φυτρωνουν οι κονδυλοι στην αποθηκη", "gold": ["syn-009"], "language": "el_informal", "base_qid": "synq-018"}
+{"qid": "synq-019-inf", "question": "ποσο διαρκει η κομποστοποιηση τησ κοπριασ", "gold": ["syn-010"], "language": "el_informal", "base_qid": "synq-019"}
+{"qid": "synq-020-inf", "question": "καθε ποτε αναμοχλευω τον σωρο κοπριασ για αερισμο", "gold": ["syn-010"], "language": "el_informal", "base_qid": "synq-020"}
+{"qid": "synq-021-inf", "question": "τι δειχνει η αναλυση εδαφουσ για το ph", "gold": ["syn-011"], "language": "el_informal", "base_qid": "synq-021"}
+{"qid": "synq-022-inf", "question": "οξινο εδαφοσ τι προτεινει ο γεωπονοσ", "gold": ["syn-011"], "language": "el_informal", "base_qid": "synq-022"}
+{"qid": "synq-023-inf", "question": "ποιο κτηνοτροφικο φυτο δινει πρωτεινη στα προβατα", "gold": ["syn-012"], "language": "el_informal", "base_qid": "synq-023"}
+{"qid": "synq-024-inf", "question": "τριφυλλι για αγελαδεσ τον χειμωνα", "gold": ["syn-012"], "language": "el_informal", "base_qid": "synq-024"}
+{"qid": "synq-025-inf", "question": "ποιοσ κανει τον εμβολιασμο για πανωλη των μικρων μηρυκαστικων", "gold": ["syn-013"], "language": "el_informal", "base_qid": "synq-025"}
+{"qid": "synq-026-inf", "question": "που καταγραφεται το εμβολιο των προβατων", "gold": ["syn-013"], "language": "el_informal", "base_qid": "synq-026"}
+{"qid": "synq-027-inf", "question": "σε ποσο χρονο βαζω ενωτιο στα νεογεννητα αρνια", "gold": ["syn-014"], "language": "el_informal", "base_qid": "synq-027"}
+{"qid": "synq-028-inf", "question": "σημανση αρνιων με ενωτιο ποια προθεσμια", "gold": ["syn-014"], "language": "el_informal", "base_qid": "synq-028"}
+{"qid": "synq-029-inf", "question": "πωσ προστατευω τισ μελισσεσ απο τη βαρροα", "gold": ["syn-015"], "language": "el_informal", "base_qid": "synq-029"}
+{"qid": "synq-030-inf", "question": "τι ελεγχω στην κυψελη για παραγωγη μελιου", "gold": ["syn-015"], "language": "el_informal", "base_qid": "synq-030"}
+{"qid": "synq-031-inf", "question": "ποια πιστοποιηση χρειαζεται για βιολογικη καλλιεργεια", "gold": ["syn-016"], "language": "el_informal", "base_qid": "synq-031"}
+{"qid": "synq-032-inf", "question": "ποσα χρονια διαρκει η μετατροπη σε βιολογικο κτημα", "gold": ["syn-016"], "language": "el_informal", "base_qid": "synq-032"}
+{"qid": "synq-033-inf", "question": "πωσ υποβαλλεται η ενισχυση νεων αγροτων", "gold": ["syn-017"], "language": "el_informal", "base_qid": "synq-033"}
+{"qid": "synq-034-inf", "question": "χρειαζεται επιχειρηματικο σχεδιο για νεο αγροτη", "gold": ["syn-017"], "language": "el_informal", "base_qid": "synq-034"}
+{"qid": "synq-035-inf", "question": "ποτε πληρωνεται η ενιαια ενισχυση εισοδηματοσ", "gold": ["syn-018"], "language": "el_informal", "base_qid": "synq-035"}
+{"qid": "synq-036-inf", "question": "ποιοσ ελεγχει τα δηλωμενα στρεμματα πριν την πληρωμη", "gold": ["syn-018"], "language": "el_informal", "base_qid": "synq-036"}
+{"qid": "synq-037-inf", "question": "ποτε υποβαλλεται η δηλωση καλλιεργειασ", "gold": ["syn-019"], "language": "el_informal", "base_qid": "synq-037"}
+{"qid": "synq-038-inf", "question": "τι μειωση εχω αν καθυστερησω τη δηλωση", "gold": ["syn-019"], "language": "el_informal", "base_qid": "synq-038"}
+{"qid": "synq-039-inf", "question": "πωσ γινεται η μισθωση αγροτικησ γησ", "gold": ["syn-020"], "language": "el_informal", "base_qid": "synq-039"}
+{"qid": "synq-040-inf", "question": "πρεπει το μισθωμα να δηλωθει στην εφορια", "gold": ["syn-020"], "language": "el_informal", "base_qid": "synq-040"}
+{"qid": "synq-041-inf", "question": "ποιοσ φορεασ ασφαλιζει τουσ αγροτεσ", "gold": ["syn-021"], "language": "el_informal", "base_qid": "synq-041"}
+{"qid": "synq-042-inf", "question": "ποσο συχνα πληρωνω ασφαλιστικη εισφορα ωσ αυτοαπασχολουμενοσ", "gold": ["syn-021"], "language": "el_informal", "base_qid": "synq-042"}
+{"qid": "synq-043-inf", "question": "χρειαζεται τεχνικο ελεγχο το τρακτερ", "gold": ["syn-022"], "language": "el_informal", "base_qid": "synq-043"}
+{"qid": "synq-044-inf", "question": "μπορω να βγαλω το τρακτερ σε επαρχιακο δρομο χωρισ ασφαλιση", "gold": ["syn-022"], "language": "el_informal", "base_qid": "synq-044"}
+{"qid": "synq-045-inf", "question": "ποτε δηλωνω τον εργατη γησ στο συστημα", "gold": ["syn-023"], "language": "el_informal", "base_qid": "synq-045"}
+{"qid": "synq-046-inf", "question": "ποια υποχρεωση εχει ο εργοδοτησ πριν ξεκινησει ο εργατησ", "gold": ["syn-023"], "language": "el_informal", "base_qid": "synq-046"}
+{"qid": "synq-047-inf", "question": "πωσ υπολογιζεται η αδεια αναψυχησ", "gold": ["syn-024"], "language": "el_informal", "base_qid": "synq-047"}
+{"qid": "synq-048-inf", "question": "αυξανεται η αδεια με τα χρονια υπηρεσιασ", "gold": ["syn-024"], "language": "el_informal", "base_qid": "synq-048"}
+{"qid": "synq-049-inf", "question": "τι περιλαμβανει η μισθοδοσια εποχικων εργατων", "gold": ["syn-025"], "language": "el_informal", "base_qid": "synq-049"}
+{"qid": "synq-050-inf", "question": "δικαιουνται δωρο οι εποχικοι με ημερομισθιο", "gold": ["syn-025"], "language": "el_informal", "base_qid": "synq-050"}
+{"qid": "synq-051-inf", "question": "πρεπει να ειναι γραπτη η συμβαση για τη συγκομιδη", "gold": ["syn-026"], "language": "el_informal", "base_qid": "synq-051"}
+{"qid": "synq-052-inf", "question": "τι αναγραφεται στη συμβαση ορισμενου χρονου", "gold": ["syn-026"], "language": "el_informal", "base_qid": "synq-052"}
+{"qid": "synq-053-inf", "question": "τι ισχυει για το ωραριο στον καυσωνα", "gold": ["syn-027"], "language": "el_informal", "base_qid": "synq-053"}
+{"qid": "synq-054-inf", "question": "δικαιουνται διαλειμματα με νερο οι εργατεσ το καλοκαιρι", "gold": ["syn-027"], "language": "el_informal", "base_qid": "synq-054"}
+{"qid": "synq-055-inf", "question": "τι προστατευτικα φοραω στον ψεκασμο με φυτοφαρμακα", "gold": ["syn-028"], "language": "el_informal", "base_qid": "synq-055"}
+{"qid": "synq-056-inf", "question": "χρειαζεται μασκα και γαντια για ψεκασμο", "gold": ["syn-028"], "language": "el_informal", "base_qid": "synq-056"}
+{"qid": "synq-057-inf", "question": "που δηλωνω εργατικο ατυχημα στο χωραφι", "gold": ["syn-029"], "language": "el_informal", "base_qid": "synq-057"}
+{"qid": "synq-058-inf", "question": "τραυματιστηκε εργαζομενοσ ποιον ενημερωνω", "gold": ["syn-029"], "language": "el_informal", "base_qid": "synq-058"}
+{"qid": "synq-059-inf", "question": "απο τι εξαρταται η αποζημιωση απολυσησ", "gold": ["syn-030"], "language": "el_informal", "base_qid": "synq-059"}
+{"qid": "synq-060-inf", "question": "ποτε καταβαλλεται η αποζημιωση στην καταγγελια συμβασησ", "gold": ["syn-030"], "language": "el_informal", "base_qid": "synq-060"}
+{"qid": "synq-061-inf", "question": "ο ελγα πληρωνει ζημια απο χαλαζι", "gold": ["syn-031"], "language": "el_informal", "base_qid": "synq-061"}
+{"qid": "synq-062-inf", "question": "σε ποσεσ ημερεσ δηλωνω ζημια απο παγετο", "gold": ["syn-031"], "language": "el_informal", "base_qid": "synq-062"}
+{"qid": "synq-063-inf", "question": "ποιοσ κανει την εκτιμηση τησ ζημιασ στο κτημα", "gold": ["syn-032"], "language": "el_informal", "base_qid": "synq-063"}
+{"qid": "synq-064-inf", "question": "τι ειναι το πρακτικο εκτιμησησ του πραγματογνωμονα", "gold": ["syn-032"], "language": "el_informal", "base_qid": "synq-064"}
+{"qid": "synq-065-inf", "question": "επιδοτειται η αγορα ψεκαστικου μηχανηματοσ", "gold": ["syn-033"], "language": "el_informal", "base_qid": "synq-065"}
+{"qid": "synq-066-inf", "question": "τι δικαιολογητικα θελω για επιδοτηση μηχανηματοσ προσφορεσ και τιμολογια", "gold": ["syn-033"], "language": "el_informal", "base_qid": "synq-066"}
+{"qid": "synq-067-inf", "question": "εξοικονομει νερο το σταγονικο ποτισμα στα λαχανικα", "gold": ["syn-034"], "language": "el_informal", "base_qid": "synq-067"}
+{"qid": "synq-068-inf", "question": "πωσ μειωνονται τα ζιζανια αναμεσα στισ γραμμεσ με σταγονικο", "gold": ["syn-034"], "language": "el_informal", "base_qid": "synq-068"}
+{"qid": "synq-069-inf", "question": "ποιοσ εκδιδει αδεια χρησησ νερου για γεωτρηση", "gold": ["syn-035"], "language": "el_informal", "base_qid": "synq-069"}
+{"qid": "synq-070-inf", "question": "για ποσα ετη ισχυει η αδεια γεωτρησησ", "gold": ["syn-035"], "language": "el_informal", "base_qid": "synq-070"}
+{"qid": "synq-071-inf", "question": "επιτρεπεται το καψιμο υπολειμματων το καλοκαιρι", "gold": ["syn-036"], "language": "el_informal", "base_qid": "synq-071"}
+{"qid": "synq-072-inf", "question": "ποσο ειναι το προστιμο για φωτια στην υπαιθρο", "gold": ["syn-036"], "language": "el_informal", "base_qid": "synq-072"}
+{"qid": "synq-073-inf", "question": "ποτε ψεκαζω ζιζανιοκτονο στα σιτηρα", "gold": ["syn-037"], "language": "el_informal", "base_qid": "synq-073"}
+{"qid": "synq-074-inf", "question": "με ποσα φυλλα τα ζιζανια ειναι ετοιμα για ψεκασμο το φθινοπωρο", "gold": ["syn-037"], "language": "el_informal", "base_qid": "synq-074"}
+{"qid": "synq-075-inf", "question": "μπορω να ψεκασω μυκητοκτονο με δυνατο ανεμο", "gold": ["syn-038"], "language": "el_informal", "base_qid": "synq-075"}
+{"qid": "synq-076-inf", "question": "πωσ αποφευγω να παρασυρθει το σκευασμα στα γειτονικα χωραφια", "gold": ["syn-038"], "language": "el_informal", "base_qid": "synq-076"}
+{"qid": "synq-077-inf", "question": "ποιοσ βαθμοσ μπομε χρειαζεται για τρυγο", "gold": ["syn-039"], "language": "el_informal", "base_qid": "synq-077"}
+{"qid": "synq-078-inf", "question": "ποτε μαζευω σταφυλια για κρασι", "gold": ["syn-039"], "language": "el_informal", "base_qid": "synq-078"}
+{"qid": "synq-079-inf", "question": "ποτε ωριμαζουν τα πορτοκαλια στην κρητη", "gold": ["syn-040"], "language": "el_informal", "base_qid": "synq-079"}
+{"qid": "synq-080-inf", "question": "τι προσεχω τη νυχτα στα πορτοκαλια τον χειμωνα", "gold": ["syn-040"], "language": "el_informal", "base_qid": "synq-080"}
+{"qid": "synq-081-inf", "question": "ποια ποικιλια ελιασ κανει υψηλησ ποιοτητασ λαδι σε ξηρικα", "gold": ["syn-041"], "language": "el_informal", "base_qid": "synq-081"}
+{"qid": "synq-082-inf", "question": "η κορωνεικη κανει καλα σε ορεινα κτηματα", "gold": ["syn-041"], "language": "el_informal", "base_qid": "synq-082"}
+{"qid": "synq-083-inf", "question": "ποτε γινεται ο εμβολιασμοσ τησ μηλιασ", "gold": ["syn-042"], "language": "el_informal", "base_qid": "synq-083"}
+{"qid": "synq-084-inf", "question": "απο που παιρνω μοσχευματα για μηλια", "gold": ["syn-042"], "language": "el_informal", "base_qid": "synq-084"}
+{"qid": "synq-085-inf", "question": "ποσο γρηγορα ψυχω το γαλα κατσικιων μετα το αρμεγμα", "gold": ["syn-043"], "language": "el_informal", "base_qid": "synq-085"}
+{"qid": "synq-086-inf", "question": "σε ποια θερμοκρασια φυλασσεται το γαλα", "gold": ["syn-043"], "language": "el_informal", "base_qid": "synq-086"}
+{"qid": "synq-087-inf", "question": "τι αδεια χρειαζεται για να φτιαξω φετα", "gold": ["syn-044"], "language": "el_informal", "base_qid": "synq-087"}
+{"qid": "synq-088-inf", "question": "πρεπει να σημαινεται η προελευση του τυριου", "gold": ["syn-044"], "language": "el_informal", "base_qid": "synq-088"}
+{"qid": "synq-089-inf", "question": "ποσεσ ωρεσ φωσ θελουν οι κοτεσ ωοτοκιασ", "gold": ["syn-045"], "language": "el_informal", "base_qid": "synq-089"}
+{"qid": "synq-090-inf", "question": "τι ασβεστιο δινω για γερο κελυφοσ αυγων", "gold": ["syn-045"], "language": "el_informal", "base_qid": "synq-090"}
+{"qid": "synq-091-inf", "question": "τι χρειαζεται για μεταφορα ζωων με φορτηγο", "gold": ["syn-046"], "language": "el_informal", "base_qid": "synq-091"}
+{"qid": "synq-092-inf", "question": "χρειαζεται πιστοποιητικο μεταφορεα για τα ζωα", "gold": ["syn-046"], "language": "el_informal", "base_qid": "synq-092"}
+{"qid": "synq-093-inf", "question": "ισχυει ειδικο καθεστωσ φπα για αγροτεσ", "gold": ["syn-047"], "language": "el_informal", "base_qid": "synq-093"}
+{"qid": "synq-094-inf", "question": "ποτε απαλλασσομαι απο την εκδοση τιμολογιων ωσ αγροτησ", "gold": ["syn-047"], "language": "el_informal", "base_qid": "synq-094"}
+{"qid": "synq-095-inf", "question": "ποτε κανω αναγγελια προσληψησ στο εργανη", "gold": ["syn-048"], "language": "el_informal", "base_qid": "synq-095"}
+{"qid": "synq-096-inf", "question": "πρεπει να δηλωθει νεοσ υπαλληλοσ την ημερα εναρξησ", "gold": ["syn-048"], "language": "el_informal", "base_qid": "synq-096"}
+{"qid": "synq-097-inf", "question": "ποσο διαρκει η αδεια μητροτητασ", "gold": ["syn-049"], "language": "el_informal", "base_qid": "synq-097"}
+{"qid": "synq-098-inf", "question": "ποιοσ πληρωνει το επιδομα μητροτητασ", "gold": ["syn-049"], "language": "el_informal", "base_qid": "synq-098"}
+{"qid": "synq-099-inf", "question": "τι χρειαζομαι για αδεια ασθενειασ", "gold": ["syn-050"], "language": "el_informal", "base_qid": "synq-099"}
+{"qid": "synq-100-inf", "question": "ποιον ενημερωνω αν αρρωστησω τον προισταμενο", "gold": ["syn-050"], "language": "el_informal", "base_qid": "synq-100"}
+{"qid": "synq-101-inf", "question": "ποσεσ ωρεσ ειναι η εργασιμη εβδομαδα", "gold": ["syn-051"], "language": "el_informal", "base_qid": "synq-101"}
+{"qid": "synq-102-inf", "question": "πωσ αμειβονται οι υπερωριεσ", "gold": ["syn-051"], "language": "el_informal", "base_qid": "synq-102"}
+{"qid": "synq-103-inf", "question": "πωσ εκπαιδευω το προσωπικο στα ρομποτικα αρμεκτικα", "gold": ["syn-052"], "language": "el_informal", "base_qid": "synq-103"}
+{"qid": "synq-104-inf", "question": "πωσ μειωνονται οι μαστιτιδεσ στο κοπαδι", "gold": ["syn-052"], "language": "el_informal", "base_qid": "synq-104"}
+{"qid": "synq-105-inf", "question": "καθε ποτε γινεται αξιολογηση αποδοσησ εργαζομενων", "gold": ["syn-053"], "language": "el_informal", "base_qid": "synq-105"}
+{"qid": "synq-106-inf", "question": "τι περιλαμβανει η συναντηση αξιολογησησ με τον προισταμενο", "gold": ["syn-053"], "language": "el_informal", "base_qid": "synq-106"}
+{"qid": "synq-107-inf", "question": "τι αδεια οδηγησησ χρειαζεται για μεταφορα εργατων με λεωφορειο", "gold": ["syn-054"], "language": "el_informal", "base_qid": "synq-107"}
+{"qid": "synq-108-inf", "question": "χρειαζεται ασφαλιση επιβατων για τη μετακινηση εργατων", "gold": ["syn-054"], "language": "el_informal", "base_qid": "synq-108"}
+{"qid": "synq-109-inf", "question": "ποσα ατομα θελει η συλλογη ελιων με δονητη", "gold": ["syn-055"], "language": "el_informal", "base_qid": "synq-109"}
+{"qid": "synq-110-inf", "question": "χρειαζονται διχτυα οταν μαζευω ελιεσ με δονητη", "gold": ["syn-055"], "language": "el_informal", "base_qid": "synq-110"}
+{"qid": "synq-111-inf", "question": "επιτρεπεται καμερα στον χωρο εργασιασ", "gold": ["syn-056"], "language": "el_informal", "base_qid": "synq-111"}
+{"qid": "synq-112-inf", "question": "πωσ προστατευονται τα προσωπικα δεδομενα των εργαζομενων", "gold": ["syn-056"], "language": "el_informal", "base_qid": "synq-112"}
+{"qid": "synq-113-inf", "question": "ποιοσ εκπροσωπει τουσ εργαζομενουσ στισ συλλογικεσ διαπραγματευσεισ", "gold": ["syn-057"], "language": "el_informal", "base_qid": "synq-113"}
+{"qid": "synq-114-inf", "question": "πωσ καθοριζονται οι κατωτατοι μισθοι", "gold": ["syn-057"], "language": "el_informal", "base_qid": "synq-114"}
+{"qid": "synq-115-inf", "question": "ποσο διαρκει η πρακτικη ασκηση φοιτητων γεωπονιασ", "gold": ["syn-058"], "language": "el_informal", "base_qid": "synq-115"}
+{"qid": "synq-116-inf", "question": "ποιοσ καλυπτει την πρακτικη στο αγροκτημα", "gold": ["syn-058"], "language": "el_informal", "base_qid": "synq-116"}
+{"qid": "synq-117-inf", "question": "πωσ με βοηθα η προγνωση βροχησ στην αρδευση", "gold": ["syn-059"], "language": "el_informal", "base_qid": "synq-117"}
+{"qid": "synq-118-inf", "question": "προγνωση ανεμου για ψεκασμουσ τησ εβδομαδασ", "gold": ["syn-059"], "language": "el_informal", "base_qid": "synq-118"}
+{"qid": "synq-119-inf", "question": "πωσ γινεται η ηλιοαπολυμανση στο θερμοκηπιο", "gold": ["syn-060"], "language": "el_informal", "base_qid": "synq-119"}
+{"qid": "synq-120-inf", "question": "ποσεσ εβδομαδεσ καλυπτω το εδαφοσ με διαφανεσ πλαστικο", "gold": ["syn-060"], "language": "el_informal", "base_qid": "synq-120"}
+{"qid": "synq-121-inf", "question": "τι πρεπει να γραφει το προιον με γεωγραφικη ενδειξη", "gold": ["syn-061"], "language": "el_informal", "base_qid": "synq-121"}
+{"qid": "synq-122-inf", "question": "ποιοσ ελεγχει την ονομασια προελευσησ των προιοντων", "gold": ["syn-061"], "language": "el_informal", "base_qid": "synq-122"}
+{"qid": "synq-123-inf", "question": "ποτε δενω τισ κληματιδεσ στο συρμα", "gold": ["syn-062"], "language": "el_informal", "base_qid": "synq-123"}
+{"qid": "synq-124-inf", "question": "πωσ αποφευγω να σπασει ο ανεμοσ τα αμπελια", "gold": ["syn-062"], "language": "el_informal", "base_qid": "synq-124"}
+{"qid": "synq-125-inf", "question": "που βρισκω δωρεαν συμβουλεσ γεωπονου", "gold": ["syn-063"], "language": "el_informal", "base_qid": "synq-125"}
+{"qid": "synq-126-inf", "question": "ποια υπηρεσια τησ περιφερειασ δινει συμβουλεσ στουσ παραγωγουσ", "gold": ["syn-063"], "language": "el_informal", "base_qid": "synq-126"}
+{"qid": "synq-127-inf", "question": "τι αδεια χρειαζεται εργαζομενοσ απο τριτη χωρα για εποχικη εργασια", "gold": ["syn-064"], "language": "el_informal", "base_qid": "synq-127"}
+{"qid": "synq-128-inf", "question": "χρειαζεται αδεια διαμονησ για να δουλεψει στο αγροκτημα", "gold": ["syn-064"], "language": "el_informal", "base_qid": "synq-128"}

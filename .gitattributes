@@ -1,0 +1,8 @@
+# Text files are checked out with LF on every OS: many fixtures, eval sets and manifests are pinned by SHA-256,
+# and a CRLF checkout (Windows core.autocrlf=true) changes the bytes.
+* text=auto eol=lf
+
+*.bin binary
+*.npz binary
+*.png binary
+*.edgetok binary

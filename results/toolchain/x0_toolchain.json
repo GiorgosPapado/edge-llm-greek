@@ -1,0 +1,151 @@
+{
+  "kind": "environment capture, not a measurement result",
+  "llama_cpp": {
+    "pinned_tag": "b13024",
+    "tools": {
+      "llama-quantize": {
+        "ok": false,
+        "binary": "llama-quantize.EXE",
+        "returncode": 1,
+        "parsed": null,
+        "matches_pin": false,
+        "version_unverifiable": true,
+        "output_head": [
+          "usage: runs\\llama.cpp\\b13024-cuda\\bin\\llama-quantize.EXE [--help] [--allow-requantize] [--leave-output-tensor] [--pure] [--imatrix] [--include-weights]",
+          "       [--exclude-weights] [--output-tensor-type] [--token-embedding-type] [--tensor-type] [--tensor-type-file] [--prune-layers]",
+          "       [--keep-split] [--override-kv] [--dry-run] [--max-buffer-size] [--target-bpw] [--target-size] [--target-exclude] [--state-file]"
+        ]
+      },
+      "llama-imatrix": {
+        "ok": true,
+        "binary": "llama-imatrix.EXE",
+        "returncode": 0,
+        "parsed": {
+          "build": "13024",
+          "commit": "2ed8d0971"
+        },
+        "matches_pin": true,
+        "version_unverifiable": false,
+        "output_head": [
+          "version: 1.1.1-dev (build 13024, commit 2ed8d0971)",
+          "built with Clang 22.1.8 for Windows x86_64"
+        ]
+      },
+      "llama-perplexity": {
+        "ok": true,
+        "binary": "llama-perplexity.EXE",
+        "returncode": 0,
+        "parsed": {
+          "build": "13024",
+          "commit": "2ed8d0971"
+        },
+        "matches_pin": true,
+        "version_unverifiable": false,
+        "output_head": [
+          "version: 1.1.1-dev (build 13024, commit 2ed8d0971)",
+          "built with Clang 22.1.8 for Windows x86_64"
+        ]
+      },
+      "llama-completion": {
+        "ok": true,
+        "binary": "llama-completion.EXE",
+        "returncode": 0,
+        "parsed": {
+          "build": "13024",
+          "commit": "2ed8d0971"
+        },
+        "matches_pin": true,
+        "version_unverifiable": false,
+        "output_head": [
+          "version: 1.1.1-dev (build 13024, commit 2ed8d0971)",
+          "built with Clang 22.1.8 for Windows x86_64"
+        ]
+      }
+    },
+    "all_tools_match_pin": true,
+    "version_unverifiable_tools": [
+      "llama-quantize"
+    ]
+  },
+  "gpu_nvidia_smi": {
+    "ok": true,
+    "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "total_mib": 6144,
+    "free_mib": 5878,
+    "driver": "610.62",
+    "gpu_count": 1,
+    "gpus": [
+      {
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "total_mib": 6144,
+        "free_mib": 5878,
+        "driver": "610.62"
+      }
+    ]
+  },
+  "torch": {
+    "installed": true,
+    "version": "2.14.1+cu126",
+    "cuda_build": "12.6",
+    "cuda_build_present": true,
+    "cuda_available": true,
+    "ok": true,
+    "device": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "free_vram_gb": 4.99,
+    "total_vram_gb": 6.0
+  },
+  "bitsandbytes_4bit": {
+    "bitsandbytes_installed": true,
+    "torch_cuda_version": "12.6",
+    "status": "ok",
+    "ok": true,
+    "version": "0.50.2",
+    "output_shape": [
+      1,
+      64
+    ]
+  },
+  "disk": {
+    "repo": {
+      "drive": "C:",
+      "free_gb": 50.2,
+      "total_gb": 475.8,
+      "exists": true
+    },
+    "hf_cache": {
+      "drive": "C:",
+      "free_gb": 50.2,
+      "total_gb": 475.8,
+      "exists": true,
+      "same_drive_as_repo": true
+    }
+  },
+  "wsl2": {
+    "available": true,
+    "distros": [
+      {
+        "name": "docker-desktop",
+        "state": "Stopped",
+        "version": 2
+      }
+    ],
+    "usable_distros": [],
+    "wsl1_distros": [],
+    "decision": "native Windows works for 4-bit; WSL2 not needed"
+  },
+  "contains_host_paths": false,
+  "metadata": {
+    "date": "2026-12-06",
+    "git_sha": "0d42ffb-dirty",
+    "host": {
+      "device": "<host>",
+      "soc": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+      "os": "Windows 11 (10.0.26200)",
+      "cpu_count_logical": 12,
+      "cpu_count_physical": 6,
+      "ram_gb": 23.77,
+      "python": "3.12.10"
+    },
+    "label": "desktop proxy, not a phone measurement"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "query": [
+    0.3,
+    0.9,
+    0.2,
+    0.0
+  ],
+  "embedder_id": "fixture-embedder",
+  "embedder_revision": "r1",
+  "fp32": {
+    "n_chunks": 4,
+    "fingerprint": "721aa1ebe7caf232320279b237bdb75574df3bab7631817e2cb2ff425f0423b0",
+    "similarities": [
+      0.4003956615924835,
+      0.9933481216430664,
+      0.9587225914001465,
+      0.31739574670791626
+    ]
+  },
+  "int8": {
+    "n_chunks": 4,
+    "fingerprint": "721aa1ebe7caf232320279b237bdb75574df3bab7631817e2cb2ff425f0423b0",
+    "similarities": [
+      0.39960747957229614,
+      0.9941303133964539,
+      0.9577789306640625,
+      0.31830453872680664
+    ]
+  }
+}

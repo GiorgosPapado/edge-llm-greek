@@ -1,0 +1,81 @@
+# Public Greek text sources. Private data never enters this repo (contracts/data.md).
+# Schema: src/edge_llm/eval/sources.py (validated by tests/unit/test_corpus.py).
+# Owner-approved for USE (2026-12-06), but every LICENCE is UNVERIFIED until a human reads the official text and fills
+# licence_checked_on. `use`: calibration | heldout_ppl | sft_candidate. Downloaded text lives in gitignored data/corpora/;
+# text_committed stays false (no licence is verified). Planning facts and licence reports below are leads, not facts.
+sources:
+  - id: src-elwiki-20231101
+    title: "Greek Wikipedia, 20231101 snapshot, parquet shard 2 of 3 (wikimedia/wikipedia, config 20231101.el)"
+    domain: general
+    publisher: "Wikimedia Foundation (dataset repo wikimedia/wikipedia)"
+    kind: hf_parquet
+    url: "https://huggingface.co/datasets/wikimedia/wikipedia/blob/b04c8d1ceb2f5cd4588862100d08de323dccfbaa/20231101.el/train-00002-of-00003.parquet"
+    hf_repo: wikimedia/wikipedia
+    revision: b04c8d1ceb2f5cd4588862100d08de323dccfbaa
+    file: 20231101.el/train-00002-of-00003.parquet
+    sha256: 691862a68967f686155d3b8682b0c86b27e0292f5664b33bd6e873fb83e2b81c
+    licence: "UNVERIFIED"   # reported by the dataset card: CC BY-SA 3.0 and GFDL (vendor-reported lead, not read by a human)
+    licence_checked_on: null
+    status: candidate
+    use: [calibration, heldout_ppl]
+    training_use: forbidden  # share-alike effect on derived weights is an open question; never SFT text
+    fetch_status: fetched
+    fetched_on: 2026-12-06
+    text_committed: false
+    notes: "Hash-sampled documents only (see data/eval/corpora/*.manifest.json). Shard chosen because it is the smallest (187 MB)."
+
+  - id: src-eurlex-32021R2115
+    title: "Regulation (EU) 2021/2115, CAP Strategic Plans (Greek language version)"
+    domain: agro
+    publisher: "Publications Office of the European Union (EUR-Lex)"
+    kind: url
+    url: "https://eur-lex.europa.eu/legal-content/EL/TXT/HTML/?uri=CELEX:32021R2115"
+    licence: "UNVERIFIED"   # EUR-Lex reuse policy / Decision 2011/833/EU is a lead only
+    status: candidate
+    use: [heldout_ppl]
+    training_use: undecided
+    fetch_status: not_fetched
+    text_committed: false
+    notes: "candidate, not fetched: eur-lex.europa.eu answered GET with HTTP 202 and x-amzn-waf-action: challenge (bot challenge, empty body) on 2026-12-06, also for /robots.txt. Not circumvented."
+
+  - id: src-eurlex-32021R2116
+    title: "Regulation (EU) 2021/2116, financing, management and monitoring of the CAP (Greek language version)"
+    domain: agro
+    publisher: "Publications Office of the European Union (EUR-Lex)"
+    kind: url
+    url: "https://eur-lex.europa.eu/legal-content/EL/TXT/HTML/?uri=CELEX:32021R2116"
+    licence: "UNVERIFIED"
+    status: candidate
+    use: [heldout_ppl]
+    training_use: undecided
+    fetch_status: not_fetched
+    text_committed: false
+    notes: "candidate, not fetched (WAF challenge, see src-eurlex-32021R2115)."
+
+  - id: src-eurlex-32013R1308
+    title: "Regulation (EU) No 1308/2013, common organisation of the markets in agricultural products (Greek language version)"
+    domain: agro
+    publisher: "Publications Office of the European Union (EUR-Lex)"
+    kind: url
+    url: "https://eur-lex.europa.eu/legal-content/EL/TXT/HTML/?uri=CELEX:32013R1308"
+    licence: "UNVERIFIED"
+    status: candidate
+    use: [heldout_ppl]
+    training_use: undecided
+    fetch_status: not_fetched
+    text_committed: false
+    notes: "candidate, not fetched (WAF challenge, see src-eurlex-32021R2115)."
+
+  - id: src-eurlex-32009R1107
+    title: "Regulation (EC) No 1107/2009, placing of plant protection products on the market (Greek language version)"
+    domain: agro
+    publisher: "Publications Office of the European Union (EUR-Lex)"
+    kind: url
+    url: "https://eur-lex.europa.eu/legal-content/EL/TXT/HTML/?uri=CELEX:32009R1107"
+    licence: "UNVERIFIED"
+    status: candidate
+    use: [heldout_ppl]
+    training_use: undecided
+    fetch_status: not_fetched
+    text_committed: false
+    notes: "candidate, not fetched (WAF challenge, see src-eurlex-32021R2115)."

@@ -1,0 +1,27 @@
+{
+  "bundle_version": 1,
+  "embedder_id": "multilingual-e5-small",
+  "embedder_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+  "normaliser_version": "normalize-v1",
+  "corpus_fingerprint": "8b4186288e6942106f4cfd44a791047a9b5e25cbf1dbe772a562a99f8e879ddb",
+  "dense_dtype": "fp32",
+  "n_chunks": 64,
+  "dim": 384,
+  "vectors_file": "vectors.bin",
+  "vectors_dtype": "float32",
+  "vectors_rows": 64,
+  "vectors_dim": 384,
+  "byte_order": "little",
+  "scales_file": null,
+  "gate": {
+    "score": "margin",
+    "threshold": 0.023529981311998904,
+    "status": "provisional_synthetic",
+    "results_file": "results/rag/gate_calibration.json",
+    "n": 330,
+    "calibration_corpus": "INVENTED",
+    "n_clusters": 57,
+    "corpus_fingerprint": "8b4186288e6942106f4cfd44a791047a9b5e25cbf1dbe772a562a99f8e879ddb",
+    "results_sha256": "ef1b5becc82d9ff12205b77e0179fce8760887d3a18ea03eb7f914036178c53f"
+  }
+}

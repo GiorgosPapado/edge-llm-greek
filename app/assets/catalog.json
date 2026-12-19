@@ -1,0 +1,217 @@
+{
+ "synthetic": true,
+ "label": "unmeasured placeholder numbers",
+ "candidates": [
+  {
+   "model": "Qwen3-0.6B",
+   "quant": "Q4_K_M",
+   "params_b": 0.6,
+   "bits_per_weight": 4.85,
+   "n_layers": 28,
+   "n_kv_heads": 8,
+   "head_dim": 128,
+   "download_gb": 0.4,
+   "size_bytes": 396705472
+  },
+  {
+   "model": "Qwen3-1.7B",
+   "quant": "Q4_K_M",
+   "params_b": 1.7,
+   "bits_per_weight": 4.85,
+   "n_layers": 28,
+   "n_kv_heads": 8,
+   "head_dim": 128,
+   "download_gb": 1.11,
+   "size_bytes": 1107409472
+  },
+  {
+   "model": "Qwen3-4B",
+   "quant": "Q4_K_M",
+   "params_b": 4.0,
+   "bits_per_weight": 4.85,
+   "n_layers": 36,
+   "n_kv_heads": 8,
+   "head_dim": 128,
+   "download_gb": 2.5,
+   "size_bytes": 2497280256
+  },
+  {
+   "model": "Qwen3-8B",
+   "quant": "Q4_K_M",
+   "params_b": 8.0,
+   "bits_per_weight": 4.85,
+   "n_layers": 36,
+   "n_kv_heads": 8,
+   "head_dim": 128,
+   "download_gb": 5.03,
+   "size_bytes": 5027783488
+  },
+  {
+   "model": "gemma-4-E2B-it",
+   "quant": "Q4_K_M",
+   "params_b": 2.0,
+   "bits_per_weight": 4.85,
+   "n_layers": 35,
+   "n_kv_heads": 1,
+   "head_dim": 256,
+   "download_gb": 3.11,
+   "size_bytes": 3106738272
+  },
+  {
+   "model": "gemma-4-E4B-it",
+   "quant": "Q4_K_M",
+   "params_b": 4.0,
+   "bits_per_weight": 4.85,
+   "n_layers": 42,
+   "n_kv_heads": 2,
+   "head_dim": 256,
+   "download_gb": 4.98,
+   "size_bytes": 4977171584
+  },
+  {
+   "model": "Llama-Krikri-8B-Instruct",
+   "quant": "Q4_K_M",
+   "params_b": 8.0,
+   "bits_per_weight": 4.85,
+   "n_layers": 32,
+   "n_kv_heads": 8,
+   "head_dim": 128,
+   "download_gb": 5.04,
+   "size_bytes": 5041147264
+  }
+ ],
+ "tiers": [
+  {
+   "name": "A",
+   "device": "synthetic-4gb",
+   "ram_gb": 4,
+   "p95_over_p50": 1.5,
+   "envelope": {
+    "params_b": [
+     0.5,
+     4
+    ],
+    "bits_per_weight": [
+     4,
+     5
+    ],
+    "prompt_tokens": [
+     2000,
+     2000
+    ],
+    "ctx": [
+     4096,
+     4096
+    ]
+   },
+   "ttft": {
+    "intercept": 0.4054651081081644,
+    "coef": [
+     0.8,
+     0,
+     0,
+     0
+    ],
+    "mean": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "decode": {
+    "intercept": 2.302585092994046,
+    "coef": [
+     -1,
+     0,
+     0,
+     0
+    ],
+    "mean": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "name": "B",
+   "device": "synthetic-8gb",
+   "ram_gb": 8,
+   "p95_over_p50": 1.5,
+   "envelope": {
+    "params_b": [
+     0.5,
+     4
+    ],
+    "bits_per_weight": [
+     4,
+     5
+    ],
+    "prompt_tokens": [
+     2000,
+     2000
+    ],
+    "ctx": [
+     4096,
+     4096
+    ]
+   },
+   "ttft": {
+    "intercept": 0,
+    "coef": [
+     0.8,
+     0,
+     0,
+     0
+    ],
+    "mean": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "decode": {
+    "intercept": 2.995732273553991,
+    "coef": [
+     -1,
+     0,
+     0,
+     0
+    ],
+    "mean": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  }
+ ]
+}

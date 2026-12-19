@@ -1,0 +1,60 @@
+{"qid": "inv1q-001", "language": "el", "gold": ["inv1-p01"], "key_facts": ["ένα προς οκτώ", "αρσενικά φυτά"]}
+{"qid": "inv1q-001-inf", "language": "el_informal", "gold": ["inv1-p01"], "key_facts": ["ένα προς οκτώ", "αρσενικά φυτά"]}
+{"qid": "inv1q-en-001", "language": "en", "gold": ["inv1-p01"], "key_facts": ["ένα προς οκτώ", "αρσενικά φυτά"]}
+{"qid": "inv1q-001-gl", "language": "greeklish", "gold": ["inv1-p01"], "key_facts": ["ένα προς οκτώ", "αρσενικά φυτά"]}
+{"qid": "inv1q-002", "language": "el", "gold": ["inv1-p03"], "key_facts": ["έξι και μισό βαθμούς Μπριξ", "σπόροι γίνουν σκούροι"]}
+{"qid": "inv1q-002-inf", "language": "el_informal", "gold": ["inv1-p03"], "key_facts": ["έξι και μισό βαθμούς Μπριξ", "σπόροι γίνουν σκούροι"]}
+{"qid": "inv1q-en-002", "language": "en", "gold": ["inv1-p03"], "key_facts": ["έξι και μισό βαθμούς Μπριξ", "σπόροι γίνουν σκούροι"]}
+{"qid": "inv1q-002-gl", "language": "greeklish", "gold": ["inv1-p03"], "key_facts": ["έξι και μισό βαθμούς Μπριξ", "σπόροι γίνουν σκούροι"]}
+{"qid": "inv1q-003", "language": "el", "gold": ["inv1-p05"], "key_facts": ["ένα αρσενικό δέντρο αρκεί για δέκα θηλυκά"]}
+{"qid": "inv1q-003-inf", "language": "el_informal", "gold": ["inv1-p05"], "key_facts": ["ένα αρσενικό δέντρο αρκεί για δέκα θηλυκά"]}
+{"qid": "inv1q-en-003", "language": "en", "gold": ["inv1-p05"], "key_facts": ["ένα αρσενικό δέντρο αρκεί για δέκα θηλυκά"]}
+{"qid": "inv1q-003-gl", "language": "greeklish", "gold": ["inv1-p05"], "key_facts": ["ένα αρσενικό δέντρο αρκεί για δέκα θηλυκά"]}
+{"qid": "inv1q-004", "language": "el", "gold": ["inv1-p08"], "key_facts": ["δώδεκα ώρες", "σαράντα πέντε βαθμούς"]}
+{"qid": "inv1q-004-inf", "language": "el_informal", "gold": ["inv1-p08"], "key_facts": ["δώδεκα ώρες", "σαράντα πέντε βαθμούς"]}
+{"qid": "inv1q-en-004", "language": "en", "gold": ["inv1-p08"], "key_facts": ["δώδεκα ώρες", "σαράντα πέντε βαθμούς"]}
+{"qid": "inv1q-004-gl", "language": "greeklish", "gold": ["inv1-p08"], "key_facts": ["δώδεκα ώρες", "σαράντα πέντε βαθμούς"]}
+{"qid": "inv1q-005", "language": "el", "gold": ["inv1-p10"], "key_facts": ["κάθε τρεις ημέρες", "μουχλιάσουν"]}
+{"qid": "inv1q-005-inf", "language": "el_informal", "gold": ["inv1-p10"], "key_facts": ["κάθε τρεις ημέρες", "μουχλιάσουν"]}
+{"qid": "inv1q-en-005", "language": "en", "gold": ["inv1-p10"], "key_facts": ["κάθε τρεις ημέρες", "μουχλιάσουν"]}
+{"qid": "inv1q-005-gl", "language": "greeklish", "gold": ["inv1-p10"], "key_facts": ["κάθε τρεις ημέρες", "μουχλιάσουν"]}
+{"qid": "inv1q-006", "language": "el", "gold": ["inv1-p12"], "key_facts": ["κρύο νερό για εννέα ημέρες", "προνύμφες"]}
+{"qid": "inv1q-006-inf", "language": "el_informal", "gold": ["inv1-p12"], "key_facts": ["κρύο νερό για εννέα ημέρες", "προνύμφες"]}
+{"qid": "inv1q-en-006", "language": "en", "gold": ["inv1-p12"], "key_facts": ["κρύο νερό για εννέα ημέρες", "προνύμφες"]}
+{"qid": "inv1q-006-gl", "language": "greeklish", "gold": ["inv1-p12"], "key_facts": ["κρύο νερό για εννέα ημέρες", "προνύμφες"]}
+{"qid": "inv1q-007", "language": "el", "gold": ["inv1-p13"], "key_facts": ["μέσα Νοεμβρίου", "βάθος τριών εκατοστών"]}
+{"qid": "inv1q-007-inf", "language": "el_informal", "gold": ["inv1-p13"], "key_facts": ["μέσα Νοεμβρίου", "βάθος τριών εκατοστών"]}
+{"qid": "inv1q-en-007", "language": "en", "gold": ["inv1-p13"], "key_facts": ["μέσα Νοεμβρίου", "βάθος τριών εκατοστών"]}
+{"qid": "inv1q-007-gl", "language": "greeklish", "gold": ["inv1-p13"], "key_facts": ["μέσα Νοεμβρίου", "βάθος τριών εκατοστών"]}
+{"qid": "inv1q-008", "language": "el", "gold": ["inv1-p15"], "key_facts": ["αμειψισπορά είναι τετραετής", "ζεστό και υγρό καιρό"]}
+{"qid": "inv1q-008-inf", "language": "el_informal", "gold": ["inv1-p15"], "key_facts": ["αμειψισπορά είναι τετραετής", "ζεστό και υγρό καιρό"]}
+{"qid": "inv1q-en-008", "language": "en", "gold": ["inv1-p15"], "key_facts": ["αμειψισπορά είναι τετραετής", "ζεστό και υγρό καιρό"]}
+{"qid": "inv1q-008-gl", "language": "greeklish", "gold": ["inv1-p15"], "key_facts": ["αμειψισπορά είναι τετραετής", "ζεστό και υγρό καιρό"]}
+{"qid": "inv1q-009", "language": "el", "gold": ["inv1-p18"], "key_facts": ["ογδόντα τοις εκατό", "φύλλα λαχανίδας"]}
+{"qid": "inv1q-009-inf", "language": "el_informal", "gold": ["inv1-p18"], "key_facts": ["ογδόντα τοις εκατό", "φύλλα λαχανίδας"]}
+{"qid": "inv1q-en-009", "language": "en", "gold": ["inv1-p18"], "key_facts": ["ογδόντα τοις εκατό", "φύλλα λαχανίδας"]}
+{"qid": "inv1q-009-gl", "language": "greeklish", "gold": ["inv1-p18"], "key_facts": ["ογδόντα τοις εκατό", "φύλλα λαχανίδας"]}
+{"qid": "inv1q-010", "language": "el", "gold": ["inv1-p20"], "key_facts": ["σχηματίσει χείλος", "δώδεκα γραμμάρια"]}
+{"qid": "inv1q-010-inf", "language": "el_informal", "gold": ["inv1-p20"], "key_facts": ["σχηματίσει χείλος", "δώδεκα γραμμάρια"]}
+{"qid": "inv1q-en-010", "language": "en", "gold": ["inv1-p20"], "key_facts": ["σχηματίσει χείλος", "δώδεκα γραμμάρια"]}
+{"qid": "inv1q-010-gl", "language": "greeklish", "gold": ["inv1-p20"], "key_facts": ["σχηματίσει χείλος", "δώδεκα γραμμάρια"]}
+{"qid": "inv1q-011", "language": "el", "gold": ["inv1-p22"], "key_facts": ["μεταξύ 5,8 και 6,2", "φωσφορικό οξύ"]}
+{"qid": "inv1q-011-inf", "language": "el_informal", "gold": ["inv1-p22"], "key_facts": ["μεταξύ 5,8 και 6,2", "φωσφορικό οξύ"]}
+{"qid": "inv1q-en-011", "language": "en", "gold": ["inv1-p22"], "key_facts": ["μεταξύ 5,8 και 6,2", "φωσφορικό οξύ"]}
+{"qid": "inv1q-011-gl", "language": "greeklish", "gold": ["inv1-p22"], "key_facts": ["μεταξύ 5,8 και 6,2", "φωσφορικό οξύ"]}
+{"qid": "inv1q-012", "language": "el", "gold": ["inv1-p24"], "key_facts": ["τριάντα πέντε ημέρες", "με ρίζα"]}
+{"qid": "inv1q-012-inf", "language": "el_informal", "gold": ["inv1-p24"], "key_facts": ["τριάντα πέντε ημέρες", "με ρίζα"]}
+{"qid": "inv1q-en-012", "language": "en", "gold": ["inv1-p24"], "key_facts": ["τριάντα πέντε ημέρες", "με ρίζα"]}
+{"qid": "inv1q-012-gl", "language": "greeklish", "gold": ["inv1-p24"], "key_facts": ["τριάντα πέντε ημέρες", "με ρίζα"]}
+{"qid": "inv1q-013", "language": "el", "gold": ["inv1-p25"], "key_facts": ["δύο ζώα ανά εκατό στρέμματα", "Μάιο έως Οκτώβριο"]}
+{"qid": "inv1q-013-inf", "language": "el_informal", "gold": ["inv1-p25"], "key_facts": ["δύο ζώα ανά εκατό στρέμματα", "Μάιο έως Οκτώβριο"]}
+{"qid": "inv1q-en-013", "language": "en", "gold": ["inv1-p25"], "key_facts": ["δύο ζώα ανά εκατό στρέμματα", "Μάιο έως Οκτώβριο"]}
+{"qid": "inv1q-013-gl", "language": "greeklish", "gold": ["inv1-p25"], "key_facts": ["δύο ζώα ανά εκατό στρέμματα", "Μάιο έως Οκτώβριο"]}
+{"qid": "inv1q-014", "language": "el", "gold": ["inv1-p29"], "key_facts": ["λίγο πριν ανθίσει", "ένα τρίτο του φυτού"]}
+{"qid": "inv1q-014-inf", "language": "el_informal", "gold": ["inv1-p29"], "key_facts": ["λίγο πριν ανθίσει", "ένα τρίτο του φυτού"]}
+{"qid": "inv1q-en-014", "language": "en", "gold": ["inv1-p29"], "key_facts": ["λίγο πριν ανθίσει", "ένα τρίτο του φυτού"]}
+{"qid": "inv1q-014-gl", "language": "greeklish", "gold": ["inv1-p29"], "key_facts": ["λίγο πριν ανθίσει", "ένα τρίτο του φυτού"]}
+{"qid": "inv1q-015", "language": "el", "gold": ["inv1-p38"], "key_facts": ["εκατό κιλοβάτ", "ενεργειακή άδεια"]}
+{"qid": "inv1q-015-inf", "language": "el_informal", "gold": ["inv1-p38"], "key_facts": ["εκατό κιλοβάτ", "ενεργειακή άδεια"]}
+{"qid": "inv1q-en-015", "language": "en", "gold": ["inv1-p38"], "key_facts": ["εκατό κιλοβάτ", "ενεργειακή άδεια"]}
+{"qid": "inv1q-015-gl", "language": "greeklish", "gold": ["inv1-p38"], "key_facts": ["εκατό κιλοβάτ", "ενεργειακή άδεια"]}
