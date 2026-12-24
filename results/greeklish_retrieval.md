@@ -1,4 +1,29 @@
-# Report (desktop proxy, not a phone measurement)
+# Greeklish retrieval: converting to Greek script first
+
+*Desktop proxy, not a phone measurement. Invented questions and passages unless stated.*
+
+## Summary
+
+**What was tested.** 128 invented Greek questions were rewritten in Greeklish (Greek typed in Latin letters) by rule, in
+four spelling schemes. BM25 keyword search then looked for the one right passage among 64 invented Greek passages, with
+the question as typed and after conversion to Greek script.
+
+Share of questions whose right passage is in the top 4 (95% CI):
+
+| Spelling scheme | Greek original | Greeklish as typed | Greeklish converted to Greek script |
+|---|---|---|---|
+| all four, mixed (headline) | 92.2% (88 to 96) | 0.8% (0 to 2) | 96.1% (92 to 99) |
+| phonetic | 92.2% (88 to 96) | 0.8% (0 to 2) | 96.1% (92 to 99) |
+| visual | 92.2% (88 to 96) | 0.8% (0 to 2) | 96.9% (94 to 99) |
+| latin | 92.2% (88 to 96) | 0.8% (0 to 2) | 96.9% (94 to 99) |
+| typo | 92.2% (88 to 96) | 0.8% (0 to 2) | 96.1% (92 to 99) |
+
+**Conclusion.** Keyword search finds almost nothing for Greeklish as typed (0.8%); after conversion it finds 96.1%, about
+the same as for the Greek original (92.2%).
+
+**Read it with care.** Keyword search only: a dense embedder already finds 38% to 52% of these questions unconverted
+(`results/rag/embedder_study.md`). The same author wrote the questions and the converter, and the converter's vocabulary comes
+from the same 64 passages, so this is optimistic. No Greeklish from real users was tested.
 
 ## Caveats
 
@@ -40,300 +65,5 @@
 
 ## Results
 
-```json
-{
-  "headline_round_robin_schemes": {
-    "recall_at_4": {
-      "greek": {
-        "value": 0.9219,
-        "ci95": [
-          0.875,
-          0.9609
-        ],
-        "n": 128
-      },
-      "greeklish_converted": {
-        "value": 0.9609,
-        "ci95": [
-          0.9219,
-          0.9922
-        ],
-        "n": 128
-      },
-      "greeklish_unconverted": {
-        "value": 0.0078,
-        "ci95": [
-          0.0,
-          0.0234
-        ],
-        "n": 128
-      }
-    },
-    "paired_difference": {
-      "greek_minus_greeklish_converted": {
-        "value": -0.0391,
-        "ci95": [
-          -0.0781,
-          0.0
-        ],
-        "n": 128
-      },
-      "greek_minus_greeklish_unconverted": {
-        "value": 0.9141,
-        "ci95": [
-          0.8672,
-          0.9609
-        ],
-        "n": 128
-      },
-      "greeklish_converted_minus_unconverted": {
-        "value": 0.9531,
-        "ci95": [
-          0.9141,
-          0.9844
-        ],
-        "n": 128
-      }
-    },
-    "diagnostics": {
-      "text_changed_by_engine": 1.0,
-      "ambiguous_fraction": 0.0
-    }
-  },
-  "by_scheme": {
-    "phonetic": {
-      "recall_at_4": {
-        "greek": {
-          "value": 0.9219,
-          "ci95": [
-            0.875,
-            0.9609
-          ],
-          "n": 128
-        },
-        "greeklish_converted": {
-          "value": 0.9609,
-          "ci95": [
-            0.9219,
-            0.9922
-          ],
-          "n": 128
-        },
-        "greeklish_unconverted": {
-          "value": 0.0078,
-          "ci95": [
-            0.0,
-            0.0234
-          ],
-          "n": 128
-        }
-      },
-      "paired_difference": {
-        "greek_minus_greeklish_converted": {
-          "value": -0.0391,
-          "ci95": [
-            -0.0781,
-            0.0
-          ],
-          "n": 128
-        },
-        "greek_minus_greeklish_unconverted": {
-          "value": 0.9141,
-          "ci95": [
-            0.8672,
-            0.9609
-          ],
-          "n": 128
-        },
-        "greeklish_converted_minus_unconverted": {
-          "value": 0.9531,
-          "ci95": [
-            0.9141,
-            0.9844
-          ],
-          "n": 128
-        }
-      },
-      "diagnostics": {
-        "text_changed_by_engine": 1.0,
-        "ambiguous_fraction": 0.0
-      }
-    },
-    "visual": {
-      "recall_at_4": {
-        "greek": {
-          "value": 0.9219,
-          "ci95": [
-            0.875,
-            0.9609
-          ],
-          "n": 128
-        },
-        "greeklish_converted": {
-          "value": 0.9688,
-          "ci95": [
-            0.9375,
-            0.9922
-          ],
-          "n": 128
-        },
-        "greeklish_unconverted": {
-          "value": 0.0078,
-          "ci95": [
-            0.0,
-            0.0234
-          ],
-          "n": 128
-        }
-      },
-      "paired_difference": {
-        "greek_minus_greeklish_converted": {
-          "value": -0.0469,
-          "ci95": [
-            -0.0859,
-            -0.0156
-          ],
-          "n": 128
-        },
-        "greek_minus_greeklish_unconverted": {
-          "value": 0.9141,
-          "ci95": [
-            0.8672,
-            0.9609
-          ],
-          "n": 128
-        },
-        "greeklish_converted_minus_unconverted": {
-          "value": 0.9609,
-          "ci95": [
-            0.9219,
-            0.9922
-          ],
-          "n": 128
-        }
-      },
-      "diagnostics": {
-        "text_changed_by_engine": 1.0,
-        "ambiguous_fraction": 0.0
-      }
-    },
-    "latin": {
-      "recall_at_4": {
-        "greek": {
-          "value": 0.9219,
-          "ci95": [
-            0.875,
-            0.9609
-          ],
-          "n": 128
-        },
-        "greeklish_converted": {
-          "value": 0.9688,
-          "ci95": [
-            0.9375,
-            0.9922
-          ],
-          "n": 128
-        },
-        "greeklish_unconverted": {
-          "value": 0.0078,
-          "ci95": [
-            0.0,
-            0.0234
-          ],
-          "n": 128
-        }
-      },
-      "paired_difference": {
-        "greek_minus_greeklish_converted": {
-          "value": -0.0469,
-          "ci95": [
-            -0.0859,
-            -0.0156
-          ],
-          "n": 128
-        },
-        "greek_minus_greeklish_unconverted": {
-          "value": 0.9141,
-          "ci95": [
-            0.8672,
-            0.9609
-          ],
-          "n": 128
-        },
-        "greeklish_converted_minus_unconverted": {
-          "value": 0.9609,
-          "ci95": [
-            0.9219,
-            0.9922
-          ],
-          "n": 128
-        }
-      },
-      "diagnostics": {
-        "text_changed_by_engine": 1.0,
-        "ambiguous_fraction": 0.0
-      }
-    },
-    "typo": {
-      "recall_at_4": {
-        "greek": {
-          "value": 0.9219,
-          "ci95": [
-            0.875,
-            0.9609
-          ],
-          "n": 128
-        },
-        "greeklish_converted": {
-          "value": 0.9609,
-          "ci95": [
-            0.9219,
-            0.9922
-          ],
-          "n": 128
-        },
-        "greeklish_unconverted": {
-          "value": 0.0078,
-          "ci95": [
-            0.0,
-            0.0234
-          ],
-          "n": 128
-        }
-      },
-      "paired_difference": {
-        "greek_minus_greeklish_converted": {
-          "value": -0.0391,
-          "ci95": [
-            -0.0781,
-            0.0
-          ],
-          "n": 128
-        },
-        "greek_minus_greeklish_unconverted": {
-          "value": 0.9141,
-          "ci95": [
-            0.8672,
-            0.9609
-          ],
-          "n": 128
-        },
-        "greeklish_converted_minus_unconverted": {
-          "value": 0.9531,
-          "ci95": [
-            0.9141,
-            0.9844
-          ],
-          "n": 128
-        }
-      },
-      "diagnostics": {
-        "text_changed_by_engine": 1.0,
-        "ambiguous_fraction": 0.0
-      }
-    }
-  },
-  "vocabulary_size": 570
-}
-```
+Full results: [`greeklish_retrieval.json`](greeklish_retrieval.json) (key `results`). Regenerate with
+`python tools/greeklish_retrieval.py`. It needs no model. A rerun overwrites this page, including the summary.

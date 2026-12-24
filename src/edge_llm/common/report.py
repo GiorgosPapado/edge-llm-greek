@@ -13,6 +13,7 @@ REQUIRED_FIELDS = (
     "device", "soc", "os", "runtime", "runtime_version", "model", "model_revision", "quant", "ctx",
     "threads", "prompt_length", "run_count", "date", "git_sha", "measurement_kind",
 )  # fmt: skip
+MAX_INLINE_LINES = 100  # longer results are linked, not repeated, in the Markdown file
 MEASUREMENT_KINDS = ("phone", "desktop_proxy", "stub_backend", "vendor_reported")
 KIND_LABELS = {
     "desktop_proxy": "desktop proxy, not a phone measurement",
@@ -72,11 +73,16 @@ def write_results(
 
 
 def _render_md(payload: dict[str, Any]) -> str:
-    """Render caveats first, then metadata, then results."""
+    """Render caveats first, then metadata, then results: inline if short, otherwise a link to the JSON file."""
     lines = [f"# Report ({payload['label']})", "", "## Caveats", ""]
     lines += [f"- {c}" for c in payload["caveats"]]
     lines += ["", "## Metadata", "", "| field | value |", "|---|---|"]
     lines += [f"| {k} | {v} |" for k, v in payload["metadata"].items()]
     body = json.dumps(payload["results"], indent=2, ensure_ascii=False, default=str)
-    lines += ["", "## Results", "", "```json", body, "```", ""]
+    lines += ["", "## Results", ""]
+    if body.count("\n") < MAX_INLINE_LINES:
+        lines += ["```json", body, "```", ""]
+    else:
+        name = payload["metadata"]["source_results_file"]
+        lines += [f"Full results: [`{name}`]({name}) (key `results`).", ""]
     return "\n".join(lines)
