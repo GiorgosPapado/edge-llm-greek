@@ -8,8 +8,8 @@ What it does, on the INVENTED set `data/eval/synthetic_retrieval_v1` (split `inv
      answer-quality flags of `task_eval_quality`; "lexical presence, not correctness");
   4. paired, clustered bootstrap contrasts of each rung against that model's own Q8_0 (`refusal_metrics.contrast`),
      with the verdict suppressed ("not testable") for slices of fewer than MIN_CLUSTERS clusters;
-  5. the ladder-floor check and the CPU/GPU backend parity summary. The freeze rule (open question Q7 of
-     PLAN_c4-c5-a1-a6-execution.md) lives in `task_eval_freeze`.
+  5. the ladder-floor check and the CPU/GPU backend parity summary. The freeze rule
+     lives in `task_eval_freeze`.
 
 Generation is injected (`Generator`): the llama.cpp client is phase C4a and is not imported here.
 The test side is reachable only through `test_jobs()`; the dev path never calls it. Dev numbers are optimistic.

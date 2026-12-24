@@ -1,6 +1,6 @@
 # Owner model-comparison set: schema and rules
 
-Plan: `docs/plans/PLAN_owner-model-test-set.md`. Code: `src/edge_llm/eval/owner_set.py`, `owner_set_build.py`,
+Code: `src/edge_llm/eval/owner_set.py`, `owner_set_build.py`,
 `tools/owner_set.py`. Tiny invented test fixture: `tests/fixtures/owner_set_tiny/`.
 
 ## Rules (read first)
@@ -71,8 +71,8 @@ A missing `manifest.json`; a sha256 mismatch (files vs manifest); schema problem
 on all base items and a seeded 25% of the variants (`sampled` = yes) -> `apply-review --reviewer NAME` -> `manifest
 --drafted-by NAME` (freeze) -> commit the text-free manifest.
 
-## Scoring definitions (implemented in Phase 3)
+## Scoring definitions (implemented in `src/edge_llm/compress/task_eval_owner.py`)
 
-See the plan: (a) scorer v2 columns; (b) `correct_refusal` / `answered_anyway` split by off-domain and on-topic;
+(a) scorer v2 columns; (b) `correct_refusal` / `answered_anyway` split by off-domain and on-topic;
 gen_short = normalised key-fact coverage over alternative groups, `all_facts`, Greek-script floor, `refused`;
 gen_mc = accuracy, unparseable rate, letter distribution. The (c) prompt family is `general-v0`.

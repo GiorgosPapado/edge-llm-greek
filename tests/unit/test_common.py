@@ -89,6 +89,16 @@ def test_report_refuses_each_missing_field(tmp_path, field):
     assert list(tmp_path.iterdir()) == []
 
 
+def test_long_results_are_linked_not_repeated_in_markdown(tmp_path):
+    """Per-item dumps stay in the JSON file; short results are still shown inline."""
+    js, md = write_results(tmp_path / "long", {"per_item": list(range(500))}, full_meta())
+    text = md.read_text(encoding="utf-8")
+    assert "## Results" in text and "(long.json)" in text and "```json" not in text
+    assert len(json.loads(js.read_text(encoding="utf-8"))["results"]["per_item"]) == 500
+    _, md = write_results(tmp_path / "short", {"x": 1}, full_meta())
+    assert "```json" in md.read_text(encoding="utf-8")
+
+
 def test_report_refuses_bad_kind(tmp_path):
     """An unknown measurement_kind is rejected."""
     with pytest.raises(MetadataError):

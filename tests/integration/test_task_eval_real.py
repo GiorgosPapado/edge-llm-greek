@@ -1,4 +1,4 @@
-"""Opt-in (markers `model` and `gpu`): the real llama.cpp generation client (plan C4a), never run by `make test`.
+"""Opt-in (markers `model` and `gpu`): the real llama.cpp generation client, never run by `make test`.
 
 Checks, with a real Qwen3-0.6B GGUF: the backend's token ids for an el, an en and a greeklish prompt equal the HF
 tokenizer's ids of the same string (special tokens parsed, no BOS), and each prompt gets one greedy answer.

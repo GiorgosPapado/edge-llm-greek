@@ -9,4 +9,4 @@ class LiteRTLMBackend:
     version = "not-implemented"
 
     def __init__(self, *args: object, **kwargs: object):
-        raise NotImplementedError("LiteRT-LM backend is a stub (plan P2/P3, needs a phone)")
+        raise NotImplementedError("LiteRT-LM backend is a stub (needs a phone)")

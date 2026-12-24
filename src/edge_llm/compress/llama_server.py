@@ -1,4 +1,4 @@
-"""llama.cpp generation client for the task evals (plan C4a): one model load per config, greedy, byte-stable.
+"""llama.cpp generation client for the task evals: one model load per config, greedy, byte-stable.
 
 Two backends behind one interface (`GenerationBackend`): a `llama-server` process (preferred: one load serves all
 generations) and, when `llama-server` is missing from the build folder, `llama-completion` once per prompt.

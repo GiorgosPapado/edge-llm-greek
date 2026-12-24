@@ -1,4 +1,4 @@
-"""Owner-set job family for the task eval (plan PLAN_owner-model-test-set.md, phase 3). Pure: no weights, GPU, network,
+"""Owner-set job family for the task eval (rules: data/eval/owner_set/SCHEMA.md). Pure: no weights, GPU, network,
 clock or file read at import (the set is loaded by `eval.owner_set.load_set`, injected here).
 
 Two prompt families, each with its own prompt-set sha256:

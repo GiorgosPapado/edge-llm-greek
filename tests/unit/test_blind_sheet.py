@@ -1,4 +1,4 @@
-"""N-model blind sheet (plan PLAN_owner-model-test-set.md, phase 4): seeded balanced order, stratified selection with
+"""N-model blind sheet: seeded balanced order, stratified selection with
 differing answers first, KEY round-trip, unblinding summary. Greek, English and Greeklish rows. Tiny INVENTED fixture
 (`tests/fixtures/owner_set_tiny/`) only: no weights, no private data.
 Run: python -m pytest tests/unit/test_blind_sheet.py

@@ -14,7 +14,7 @@ G2_CV_LIMIT = 0.10
 
 
 def protocol_warnings(warmup: int, repeats: int, launches: int) -> list[str]:
-    """Warnings when the run is below the plan's protocol (warmup >= 2, repeats >= 5, launches >= 3)."""
+    """Warnings when the run is below the measurement protocol (warmup >= 2, repeats >= 5, launches >= 3)."""
     w = []
     if warmup < MIN_WARMUP:
         w.append(f"warmup {warmup} < {MIN_WARMUP}: below protocol")

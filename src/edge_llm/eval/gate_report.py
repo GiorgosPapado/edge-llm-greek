@@ -4,7 +4,7 @@ A record is a dict with: qid, set ('in' answerable | 'out' out-of-corpus), langu
 group; ids must differ between the two sets), S1, S2, S3 (floats or None) and bm25 (float). Positive class of the
 gate task is 'out' (refuse); a score is high when the question looks answerable, and the gate accepts score >= t.
 
-Protocol (docs/plans/PLAN_rag-gate-calibration.md, P1): split by cluster into dev/test; choose the score and the
+Protocol: split by cluster into dev/test; choose the score and the
 threshold on dev only; evaluate the chosen config on test once (the caller records that in the ledger). The
 descriptive sections use all items but nothing is chosen from them.
 """
@@ -29,7 +29,7 @@ PLACEHOLDER_THRESHOLD = 0.3
 SCORES = ("S1", "S2", "S3", "S4")
 FEATURES = ("S1", "S2", "S3", "bm25")
 LANGUAGES = ("el", "el_informal", "en", "greeklish")
-MIN_TEST_AUC_LOWER = 0.8  # plan: proposed minimum CI lower bound to accept any gate (owner to confirm)
+MIN_TEST_AUC_LOWER = 0.8  # proposed minimum CI lower bound to accept any gate (owner to confirm)
 
 
 def r4(x: float | None) -> float | None:

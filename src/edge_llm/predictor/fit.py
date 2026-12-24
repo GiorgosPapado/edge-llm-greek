@@ -1,7 +1,7 @@
 """Per-device ridge predictor of log(TTFT) and log(decode tok/s) (clean-room).
 
 Features: log(params), bits/weight, log(prompt tokens), log(ctx). One model per device; predicting for a device that
-was not fitted raises TransferError (plan P3: refit on every new device, never transfer without measuring).
+was not fitted raises TransferError (refit on every new device, never transfer without measuring).
 Validation is leave-one-BASE-MODEL-out (LOMO), not random rows: quant variants of one base model are held out
 together, otherwise a 4-bit variant is "predicted" from its own 8-bit sibling. Per-fold errors and the worst fold are
 reported, and MAPE is shown next to measurement noise (CV), which is a different statistic (see

@@ -53,7 +53,7 @@ REGISTRY = ROOT / "data" / "registry" / "app_models.yaml"
 MODELS = {"qwen3-0.6b": "Qwen3-0.6B", "qwen3-1.7b": "Qwen3-1.7B"}
 CONTEXTS = ("gold", "top4")
 PROMPTS = ("current", "softened")
-QUOTA = {"el": 30, "el_informal": 30, "en": 20, "greeklish": 30}  # answerable; plan P3
+QUOTA = {"el": 30, "el_informal": 30, "en": 20, "greeklish": 30}  # answerable
 OOC_PER_LANGUAGE = 10  # 40 out-of-corpus
 GOLD_WATCH = ("syn-002", "syn-041")  # always included when in dev (phone refusals)
 SEED, DEV_FRACTION = 0, 0.6  # as tools/gate_calibration.py
@@ -420,7 +420,7 @@ CAVEATS = [
     "Dev split only and one author wrote passages and questions: optimistic, not real farmer language. n per cell is "
     "small (about 110 answerable and 40 out-of-corpus items, passage-clustered), so intervals are wide.",
     "The gate is bypassed on purpose: these are model behaviours, not app behaviours. The app's sampler settings "
-    "(top_p, top_k, seed) are not set by the app; greedy here is the plan's choice, not a measured app match.",
+    "(top_p, top_k, seed) are not set by the app; greedy here is our choice, not a measured app match.",
     "Desktop llama.cpp (llama-cpp-python CUDA wheel, GPU offload) is not llamadart's bundled llama.cpp; GPU float "
     "arithmetic can differ from the phone CPU, so token-level outputs may differ even with the same prompt.",
     "Refusal = the exact not-found sentence (strict); a broad Greek/English marker rate is also reported. Citation "

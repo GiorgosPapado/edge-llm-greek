@@ -30,7 +30,7 @@ class Budget {
   final int promptTokens;
   final int ctx;
 
-  /// Free storage must be at least this multiple of the download (plan P6).
+  /// Free storage must be at least this multiple of the download.
   final double storageFactor;
 }
 

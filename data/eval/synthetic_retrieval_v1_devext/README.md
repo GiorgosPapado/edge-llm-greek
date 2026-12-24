@@ -2,7 +2,7 @@
 
 This folder holds items written AFTER the SFT and prompt-arm dev results were seen, for the refusal-calibration check
 (`src/edge_llm/compress/task_eval_calib.py`, `tools/task_eval.py --jobs calib`). It is a convention folder: the items
-themselves are authored only if the owner keeps SFT (plan `PLAN_a1-a5-scorer-fixes.md`, Phase 4, open question 5).
+themselves are authored only if the owner keeps SFT.
 
 Rules:
 

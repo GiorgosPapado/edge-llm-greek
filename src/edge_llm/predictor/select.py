@@ -1,6 +1,6 @@
 """Pick the best candidate that fits the budgets, per tier (clean-room).
 
-Budgets (plan Q2, accepted): peak RSS <= 40% of RAM, TTFT p50 <= 4 s and p95 <= 8 s at a 2k-token prompt,
+Budgets (accepted): peak RSS <= 40% of RAM, TTFT p50 <= 4 s and p95 <= 8 s at a 2k-token prompt,
 sustained decode >= 8 tok/s. The safety margin inflates predicted RAM and TTFT and deflates predicted decode speed;
 it must be justified by the P3 sustained runs (a short probe cannot see thermal throttling).
 

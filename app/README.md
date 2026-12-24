@@ -1,3 +1,3 @@
 # app
 
-Placeholder until P6 (needs phones and the Q6 stack decision).
+Android test app (Flutter). Build steps and limits: `docs/APP_TEST_BUILD.md`.

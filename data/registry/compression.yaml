@@ -1,4 +1,4 @@
-# Compression / adaptation experiments registry (plan: docs/plans/PLAN_compression-adaptation-experiments.md, phase X0).
+# Compression / adaptation experiments registry.
 # Loaded by edge_llm.compress.registry.load_compression_registry. A base-model `revision` must be a full 40-hex commit
 # SHA; anything else (including the marker TODO-unpinned or a missing key) is REJECTED, so unpinned entries cannot be used.
 # Revisions below were read from the Hugging Face API (HfApi.model_info(repo).sha) on 2026-12-06. They are the
@@ -73,7 +73,7 @@ kv_grid:
   note: "q8_0 and q4_0 rows are only valid with flash attention enabled; record the flash-attn setting per run"
 # llama.cpp release tags. Asset names were listed from the GitHub releases API on 2026-12-06 (asset existence only;
 # nothing downloaded, no checksum recorded yet). One tag for all tools. The version bundled in llamadart 0.25.0 is
-# UNKNOWN (open question 5 of the plan); record both when known.
+# UNKNOWN; record both when known.
 llamacpp:
   tag: b13024
   cpu_asset: llama-b13024-bin-win-cpu-x64.zip

@@ -182,7 +182,7 @@ const int defaultSpeedProbeMaxTokens = 48;
 /// tokens; the binding emits one piece per token, so a multi-byte token split
 /// across pieces can make the count differ by a few percent.
 ///
-/// It runs seconds, so it does not see thermal throttling (plan P6).
+/// It runs seconds, so it does not see thermal throttling.
 class LlamaSpeedProbe implements SpeedProbe {
   LlamaSpeedProbe({
     required this.runtime,

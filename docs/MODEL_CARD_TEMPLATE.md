@@ -1,6 +1,6 @@
 # Model card template (one card per shipped model tier)
 
-Plan P7: "Model card per tier: intended use, Greek-only, measured limits with metadata, failure modes, not-found
+Goal: "Model card per tier: intended use, Greek-only, measured limits with metadata, failure modes, not-found
 behaviour, agronomic-advice disclaimer." Copy this file to `docs/model_cards/<model-id>.md` and fill it in.
 
 ## Rule that overrides everything below
@@ -51,9 +51,9 @@ threads, prompt length, run count, date, git sha, source results file.
 | Decode speed (tokens/s) | NOT MEASURED | `speed_probe_<stamp>.json` pulled from the phone, copied to `results/` and committed | phone measurement: single short run |
 | Model load time (s) | NOT MEASURED | same speed_probe file (`result.load_seconds`) | as above |
 | Time to first token on the app's real path | NOT MEASURED | `smoke_<stamp>.json` (`questions[].time_to_first_token_ms`), committed. **Caveat, to be printed next to any such value:** it includes retrieval and query embedding, uses a short prompt (far below 2k tokens), the first question is a cold start, and each value is one observation. It is NOT the plan's p50 <= 4 s at 2k tokens budget metric (the file says `ttft_comparable_to_budget: false`). | phone measurement: functional smoke, invented corpus, single run |
-| Sustained speed / thermal behaviour | NOT MEASURED | a sustained-run results file (plan P3/P6, 10-minute run); the speed probe cannot see throttling | NOT MEASURED |
+| Sustained speed / thermal behaviour | NOT MEASURED | a sustained-run results file (10-minute run); the speed probe cannot see throttling | NOT MEASURED |
 | Peak memory | NOT MEASURED | a runtime memory measurement file | NOT MEASURED |
-| Retrieval recall@4 | NOT MEASURED on device | `results/rag/*` (desktop proxy: `embedder_study.md`); on-device needs its own file (plan gate G4) | desktop proxy, not a phone measurement |
+| Retrieval recall@4 | NOT MEASURED on device | `results/rag/*` (desktop proxy: `embedder_study.md`); on-device needs its own file | desktop proxy, not a phone measurement |
 | Not-found gate false-accept / false-reject | NOT MEASURED on device | `results/rag/gate_calibration.md` (desktop proxy, INVENTED corpus) | desktop proxy, not a phone measurement |
 | Answer quality in Greek | NOT MEASURED | a committed Greek eval result for this model (none exists; the catalog has no quality scores on purpose) | NOT MEASURED |
 | Offline answers | NOT MEASURED | `smoke_<stamp>.json` with `offline_label` = "offline answer proven" (airplane mode switched on by hand), committed. Quote it as "all N samples read none (point-in-time readings, not continuous)", with N from `network.sample_count`; it does not prove that no traffic happened between readings. | phone measurement |
@@ -97,7 +97,7 @@ not say "verified" until the row has `status: verified`, `verified_on`, a real `
 | Llama-Krikri-8B-Instruct | `llama-krikri-8b` | unverified | **"Built with Llama"** attribution shown in the app; the "Llama" name prefix (satisfied by the model name); the **NOTICE** text "Llama 3.1 is licensed under the Llama 3.1 Community License, Copyright (c) Meta Platforms, Inc. All Rights Reserved." bundled; the **Acceptable Use Policy** (https://llama.meta.com/llama3_1/use-policy) passed to users; the 700M MAU clause. The ilsp repos have no LICENSE file (card metadata only): applicability rests on that metadata. Outputs as training data: unchecked. `commercial_ok` stays conditional. |
 | Runtime and plugins | `llamadart`, `llama.cpp`, `onnxruntime`, `flutter-onnxruntime` | unverified | notices of the bundled native archives must be read before shipping |
 
-Before release (plan P7): `verified_on` within 90 days for every shipped artefact, NOTICE bundled, AUP passed on.
+Before release: `verified_on` within 90 days for every shipped artefact, NOTICE bundled, AUP passed on.
 
 ## 8. Agronomic-advice disclaimer (text the card and the app must carry)
 

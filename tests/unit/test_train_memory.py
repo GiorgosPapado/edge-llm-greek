@@ -54,7 +54,7 @@ TOL = 0.2
 # vs table 3.5 / 5.2. Their seq-1024 cells match within TOL. Documented deviation, not fitted away.
 WIDE_TOL = {("1.7b", "qlora_nf4", 512): 0.31, ("4b", "qlora_nf4", 512): 0.31}
 
-# (model, method, seq, expected GB) -- parent plan table (6 GB laptop): seq 1024 and seq 512 columns.
+# (model, method, seq, expected GB) -- design table (6 GB laptop): seq 1024 and seq 512 columns.
 OLD_6GB = [
     ("0.6b", LORA, 1024, 3.6),
     ("0.6b", LORA, 512, 2.9),
