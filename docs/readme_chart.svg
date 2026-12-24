@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 334" width="800" height="334" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">Two retrieval fixes, before and after</title>
+<desc id="d">Unanswerable questions let through (lower is better): Best-cosine score 67%, Margin score 27%. Greeklish questions with the right passage in the top 4 (higher is better): As typed 1%, Converted to Greek script 96%</desc>
+<rect width="800" height="334" fill="#ffffff"/>
+<text x="20.0" y="30.0" font-size="16" fill="#1f2328" font-weight="600">Unanswerable questions let through (lower is better)</text>
+<line x1="240.0" y1="44" x2="240.0" y2="116" stroke="#d8dde3"/>
+<text x="240.0" y="131.0" font-size="12" fill="#59636e" text-anchor="middle">0%</text>
+<line x1="480.0" y1="44" x2="480.0" y2="116" stroke="#d8dde3"/>
+<text x="480.0" y="131.0" font-size="12" fill="#59636e" text-anchor="middle">50%</text>
+<line x1="720.0" y1="44" x2="720.0" y2="116" stroke="#d8dde3"/>
+<text x="720.0" y="131.0" font-size="12" fill="#59636e" text-anchor="middle">100%</text>
+<text x="228.0" y="67.0" font-size="14" fill="#1f2328" text-anchor="end">Best-cosine score</text>
+<rect x="240" y="50.0" width="323.1" height="24" fill="#a3a9b3"/>
+<line x1="507.7" y1="62.0" x2="609.2" y2="62.0" stroke="#1f2328" stroke-width="1.5"/>
+<text x="619.2" y="67.0" font-size="15" fill="#1f2328" font-weight="600">67%</text>
+<text x="228.0" y="103.0" font-size="14" fill="#1f2328" text-anchor="end">Margin score</text>
+<rect x="240" y="86.0" width="129.2" height="24" fill="#2563b8"/>
+<line x1="304.6" y1="98.0" x2="443.1" y2="98.0" stroke="#1f2328" stroke-width="1.5"/>
+<text x="453.1" y="103.0" font-size="15" fill="#1f2328" font-weight="600">27%</text>
+<text x="20.0" y="168.0" font-size="16" fill="#1f2328" font-weight="600">Greeklish questions with the right passage in the top 4 (higher is better)</text>
+<line x1="240.0" y1="182" x2="240.0" y2="254" stroke="#d8dde3"/>
+<text x="240.0" y="269.0" font-size="12" fill="#59636e" text-anchor="middle">0%</text>
+<line x1="480.0" y1="182" x2="480.0" y2="254" stroke="#d8dde3"/>
+<text x="480.0" y="269.0" font-size="12" fill="#59636e" text-anchor="middle">50%</text>
+<line x1="720.0" y1="182" x2="720.0" y2="254" stroke="#d8dde3"/>
+<text x="720.0" y="269.0" font-size="12" fill="#59636e" text-anchor="middle">100%</text>
+<text x="228.0" y="205.0" font-size="14" fill="#1f2328" text-anchor="end">As typed</text>
+<rect x="240" y="188.0" width="3.7" height="24" fill="#a3a9b3"/>
+<line x1="240.0" y1="200.0" x2="251.2" y2="200.0" stroke="#1f2328" stroke-width="1.5"/>
+<text x="261.2" y="205.0" font-size="15" fill="#1f2328" font-weight="600">1%</text>
+<text x="228.0" y="241.0" font-size="14" fill="#1f2328" text-anchor="end">Converted to Greek script</text>
+<rect x="240" y="224.0" width="461.2" height="24" fill="#2563b8"/>
+<line x1="682.5" y1="236.0" x2="716.3" y2="236.0" stroke="#1f2328" stroke-width="1.5"/>
+<text x="726.3" y="241.0" font-size="15" fill="#1f2328" font-weight="600">96%</text>
+<text x="20.0" y="320.0" font-size="12" fill="#59636e">Measured on PCs, not on a phone. Invented questions, n = 52 and 128. Thin lines: 95% confidence intervals.</text>
+</svg>
