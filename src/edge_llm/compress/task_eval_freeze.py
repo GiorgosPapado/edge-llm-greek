@@ -1,13 +1,13 @@
-"""Freeze rule v2 for the ladder task eval (open question Q7 of PLAN_c4-c5-a1-a6-execution.md). Pure.
+"""Freeze rule v2 for the ladder task eval. Pure.
 
 Rule v1 (`FREEZE_RULE` of the first C4c dev run) is SUPERSEDED. v2 was written AFTER the v1 dev results were seen, in
 response to an ML-systems review of them (the baseline refused most questions, answers hit the n_predict limit, echo
 and empty answers were invisible, key facts failed on number words, CI verdicts were drawn from 3 clusters). Configs
-frozen on dev are therefore optimistic; this is stated in the rule text, in the plan and in the report.
+frozen on dev are therefore optimistic; this is stated in the rule text and in the report.
 
-The rule text, the thresholds the code uses and the plan's Q7 section must agree: the text is built from
-`FREEZE_THRESHOLDS`, `FREEZE_RULE_SHA256` covers text plus a canonical dump of the thresholds, a unit test compares the
-plan with `FREEZE_RULE`, and the T1 side refuses a frozen set written under another version or sha.
+The rule text and the thresholds the code uses must agree: the text is built from `FREEZE_THRESHOLDS`,
+`FREEZE_RULE_SHA256` covers text plus a canonical dump of the thresholds, and the T1 side
+refuses a frozen set written under another version or sha.
 """
 
 from __future__ import annotations

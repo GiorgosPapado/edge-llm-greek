@@ -1,4 +1,4 @@
-# PLACEHOLDER tiers. Nothing here is measured or confirmed. Owner decision: target phones of the last 3 years (2023-2026); named reference phones still to be chosen (Q1).
+# PLACEHOLDER tiers. Nothing here is measured or confirmed. Owner decision: target phones of the last 3 years (2023-2026); named reference phones still to be chosen.
 app_ram_budget_fraction_assumption: 0.4   # assumption, unverified; iOS jetsam limits to verify
 tiers:
   - {tier: A, description: "~4 GB RAM Android", soc: TBD, os_version: TBD, ram_gb: 4, free_storage_gb: null, ownership: tbd}

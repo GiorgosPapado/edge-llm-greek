@@ -5,7 +5,7 @@
     python tools/kv_grid.py report --llama-dir runs/llama.cpp/b13024-cuda/bin --device CUDA0
 
 For every manifest (default: runs/quant/manifest.json and runs/quant/*/manifest.json) and every --config (default
-Q8_0 and Q4_K_M+imat-greek: the plan's rungs until C4c freezes the configs; pass the frozen ones with --config):
+Q8_0 and Q4_K_M+imat-greek; once the task eval freezes the configs, pass the frozen ones with --config):
   * perplexity of the held-out text (leading slice, the same ~--token-budget tokens at every ctx) for KV type
     {f16, q8_0, q4_0} x ctx {512, 2048, 4096} (registry kv_grid), flash attention ON for every cell;
   * task eval (dev split of the invented v1 set, via the C4a llama-server backend) at ctx 4096 for each KV type;
@@ -17,7 +17,7 @@ A cell whose log shows another K/V type, or flash attention not enabled, is an e
 binary SHA-256, code version (git sha + `-dirty`), device and ngl; a re-run skips cells whose key still matches.
 `report` writes results/compression/kv_grid.{json,md} from the recorded cells only (missing cells are listed).
 All rows are "desktop proxy, not a phone measurement"; llama.cpp's KV types are not necessarily what the app's
-llamadart exposes (Q5 of the parent plan). Everything runs under runs/ and every subprocess has a timeout.
+llamadart exposes. Everything runs under runs/ and every subprocess has a timeout.
 """
 
 from __future__ import annotations
@@ -43,7 +43,7 @@ OUT_BASE = ROOT / "results/compression/kv_grid"
 DEFAULT_CONFIGS = ("Q8_0", "Q4_K_M+imat-greek")
 TOKEN_BUDGET = 76800  # 150 windows of 512, the ladder's held-out slice
 PARTIAL_EVERY = 10
-# Unmeasured guesses used only by `plan` for the runtime estimate; the plan's own figure is about 1.5 h.
+# Unmeasured guesses used only by `plan` for the runtime estimate.
 GUESS_PPL_CELL_MIN = 1.5
 GUESS_TASK_CELL_MIN = 8.0
 
@@ -440,7 +440,7 @@ def cmd_plan(args: argparse.Namespace) -> int:
         print(f"{c.kind:4} {c.cell_id}  flash-attn on")
     est = (n_ppl * GUESS_PPL_CELL_MIN + n_task * GUESS_TASK_CELL_MIN) / 60
     print(f"{n_ppl} perplexity cells + {n_task} task cells; rough estimate {est:.1f} h "
-          "(unmeasured guesses; the plan says about 1.5 h on the 12 GB desktop)")  # fmt: skip
+          "(unmeasured guesses)")  # fmt: skip
     return 0
 
 

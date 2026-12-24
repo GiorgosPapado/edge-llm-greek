@@ -48,7 +48,7 @@ abstract class LlamaPort {
 }
 
 /// llama.cpp through the `llamadart` package, CPU only (no GPU offload: Android
-/// GPU paths are experimental and the plan measures CPU first).
+/// GPU paths are experimental and CPU is measured first).
 class LlamadartPort implements LlamaPort {
   ld.LlamaEngine? _engine;
 

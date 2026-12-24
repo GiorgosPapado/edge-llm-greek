@@ -1,4 +1,4 @@
-"""Blind answer sheets for the owner (plan PLAN_owner-model-test-set.md, phase 4): N models (2..4) side by side, and
+"""Blind answer sheets for the owner: N models (2..4) side by side, and
 the shared CSV helpers of the 2-way SFT sheet (`train.sft_compare` imports them from here and keeps its API).
 
 The sheet shows `answer_1..answer_N` in a per-row random order (a seeded, position-balanced deck of permutations) and

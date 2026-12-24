@@ -2,7 +2,7 @@
 
 Generated from `data/registry/licences.yaml` by `make licences`. Do not edit by hand.
 
-Rows: 45; unverified: 45. Values below are REPORTED LEADS from the plan, not checked against official text. An AI agent's reading of a primary text is evidence in a row's notes, not verification.
+Rows: 45; unverified: 45. Values below are REPORTED LEADS, not checked against official text. An AI agent's reading of a primary text is evidence in a row's notes, not verification.
 
 How the owner confirms a row: read the official text, then in `data/registry/licences.yaml` set `status: verified`, `verified_on` and `verifier` (your own name); a human confirms, code never does.
 

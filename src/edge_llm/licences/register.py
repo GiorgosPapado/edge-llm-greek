@@ -107,7 +107,7 @@ def render_markdown(rows: list[LicenceRow]) -> str:
         "",
         "Generated from `data/registry/licences.yaml` by `make licences`. Do not edit by hand.",
         "",
-        f"Rows: {len(rows)}; unverified: {n_unv}. Values below are REPORTED LEADS from the plan, "
+        f"Rows: {len(rows)}; unverified: {n_unv}. Values below are REPORTED LEADS, "
         "not checked against official text. An AI agent's reading of a primary text is evidence in a row's notes, "
         "not verification.",
         "",

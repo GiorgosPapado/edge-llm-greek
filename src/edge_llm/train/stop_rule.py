@@ -1,6 +1,6 @@
 """The SFT stop rule, the dev selection rule and the T2 artefact check (A5), as pure functions. No I/O.
 
-Stop rule (binding plan PLAN_compression-adaptation-experiments.md, reproduced). Stop the SFT line when ANY of:
+Stop rule (binding, fixed before training). Stop the SFT line when ANY of:
   * false refusal on answerable questions rises, with the paired-bootstrap CI excluding 0 (a contrast that is "not
     testable" below MIN_CLUSTERS clusters never stops, and never passes silently: see `incomplete`);
   * the Greek-script ratio drops: the ladder floor of the rung fails;

@@ -5,8 +5,8 @@ need them, so `plan` and the pure unit tests run without weights, a GPU or even 
 real model and writes the run report is in `edge_llm.train.sft_run`.
 
 Loss rule: the prompt (system + context + question + the assistant header) is masked to -100; only the answer tokens,
-including the closing `<|im_end|>`, carry loss. A custom loop is used instead of `transformers.Trainer` (deviation from
-the plan text) so the masking, the per-epoch validation, the early stop on val loss and the exact seeding are all
+including the closing `<|im_end|>`, carry loss. A custom loop is used instead of `transformers.Trainer`
+so the masking, the per-epoch validation, the early stop on val loss and the exact seeding are all
 visible and unit-testable.
 """
 

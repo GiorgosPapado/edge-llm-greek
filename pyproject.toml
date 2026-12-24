@@ -22,7 +22,7 @@ llm = ["llama-cpp-python==0.3.37", "pyyaml"]
 # templates: tools/check_chat_templates.py renders the chat templates read from the GGUF headers (sandboxed jinja2).
 templates = ["jinja2==3.1.6"]
 
-# quant / train (plan: compression-adaptation-experiments, phase X0). Never needed by `make test`.
+# quant / train (compression and adaptation experiments). Never needed by `make test`.
 # Pins: existence on the package index (pip index versions) and cp312 win_amd64 wheel availability (pip install --dry-run
 # --only-binary=:all: for pyarrow 26.0.1 and sentencepiece 0.2.3) checked on 2026-12-06; they are NOT yet proven to work
 # together: the combined install and the bitsandbytes 4-bit check are still to run (tools/toolchain_check.py).

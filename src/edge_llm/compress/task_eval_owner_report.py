@@ -1,12 +1,12 @@
-"""N-model report of the owner set (plan PLAN_owner-model-test-set.md, phase 4). Pure: no model, GPU, network, clock;
+"""N-model report of the owner set (rules: data/eval/owner_set/SCHEMA.md). Pure: no model, GPU, network, clock;
 the caller loads the cache and the set and passes them in. Desktop proxy, not a phone measurement.
 
 Input: per rung (config label, or `label@arm` for an A1 prompt arm) the answers of every owner job. An arm rung takes
 its rag-family answers from the arm run and its (c) general answers from the SAME rung's app run (`merged_answers`).
 Output (`build_results`, `render_tables`): one slice per category and per category x language, a column per rung (mean
 and n), paired cluster-bootstrap contrasts of every other rung against the reference rung (`owner_contrasts`: the
-MIN_CLUSTERS and denominator gates; `n/c` = not computed because a gate failed), letter bias for gen_mc, and the labels
-the plan requires. The rendered output holds qids and aggregates only: NO question, passage, option, key-fact or answer
+MIN_CLUSTERS and denominator gates; `n/c` = not computed because a gate failed), letter bias for gen_mc, and the
+required labels. The rendered output holds qids and aggregates only: NO question, passage, option, key-fact or answer
 text (`find_text_leaks` checks the rendered text against the set before anything is written).
 """
 
@@ -181,7 +181,7 @@ SET_LABEL = (
 
 
 def caveats(results: Mapping[str, Any], set_sha: str, looks: int, unreviewed: bool, reference: str) -> list[str]:
-    """The labels and limits every owner report carries (plan, Phase 5 acceptance)."""
+    """The labels and limits every owner report carries."""
     out = [
         SET_LABEL.format(sha=set_sha) + (". SET UNREVIEWED (run with --allow-unreviewed)" if unreviewed else ""),
         "DESKTOP PROXY, NOT A PHONE MEASUREMENT: llama.cpp on one desktop GPU.",

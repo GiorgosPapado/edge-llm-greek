@@ -31,7 +31,7 @@ from edge_llm.compress.task_eval_run import (
 from edge_llm.eval.ledger import LedgerError, TestLedger
 
 TEST_KIND = "c4-task-eval-test"
-MAX_ENTRIES = 4  # plan Q7: at most 4 C4 entries on v1 test (2 more are reserved for SFT)
+MAX_ENTRIES = 4  # at most 4 C4 entries on v1 test (2 more are reserved for SFT)
 TEST_LABEL = (
     "v1 TEST side, gross-failure check only: point estimates, no CI, no contrast, no decision; INVENTED corpus; "
     "desktop proxy, not a phone measurement"

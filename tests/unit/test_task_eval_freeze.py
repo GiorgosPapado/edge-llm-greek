@@ -74,7 +74,7 @@ def _freeze(jobs, tables, **kw):
     return fz.freeze_configs(tables, jobs, n_boot=200, **kw)["qwen3-0.6b"]
 
 
-# ------------------------------------------------------------ rule text, code and plan agree
+# ------------------------------------------------------------ rule text and code agree
 
 
 def test_rule_text_and_code_agree_and_the_sha_is_pinned():
@@ -328,8 +328,8 @@ def test_report_has_quality_columns_disclosures_and_rule_v2(tool, tmp_path):
         assert col in md, col
     n = res["retrieval"]["dev_prompts_with_test_passage_distractor"]
     assert n > 0 and f"{n} of {res['n_jobs']} dev prompts" in md
-    for text in ("all 40 passages", "not a label leak", "section 5b", "test_jobs()", "UNCORRECTED", "TRUNCATION",
-                 "PARITY", "single run cannot rank rungs of the 0.6B model",
+    for text in ("all 40 passages", "not a label leak", "one scratch script", "test_jobs()", "UNCORRECTED",
+                 "TRUNCATION", "PARITY", "single run cannot rank rungs of the 0.6B model",
                  "WRITTEN AFTER THE DEV RESULTS"):  # fmt: skip
         assert text in md, text
     assert (

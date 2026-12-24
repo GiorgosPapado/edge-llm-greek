@@ -21,7 +21,7 @@ class DeviceInfo {
 }
 
 /// Result of the few-second decode-speed micro-probe. It cannot see thermal
-/// throttling (plan P6), so it is reported next to the recommendation and
+/// throttling, so it is reported next to the recommendation and
 /// never replaces the safety margin.
 class SpeedProbeResult {
   const SpeedProbeResult({required this.decodeTps, required this.loadSeconds});

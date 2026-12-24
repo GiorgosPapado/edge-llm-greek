@@ -15,7 +15,7 @@ llama-perplexity sizes the cache as n_seq x ctx (batch 2048 -> 4 sequences at ct
 from the single-slot server's: compare KV buffers per cell, or compare the same tool.
 
 Rows are DESKTOP ONLY: the KV types llama.cpp offers are not necessarily the ones the app's llamadart exposes
-(open question Q5 of the parent plan).
+(an open question).
 """
 
 from __future__ import annotations
@@ -36,7 +36,7 @@ CODE_PATHS = ("tools", "src", "data/registry", "pyproject.toml")  # a change her
 KV_BITS = {"f16": 16.0, "q8_0": 8.5, "q4_0": 4.5}  # bits per element (q8_0: 34 B per 32, q4_0: 18 B per 32)
 QUANTISED_V = ("q8_0", "q4_0")
 TASK_CTX = 4096
-DESKTOP_ONLY = "desktop only: llamadart KV-type support unknown (Q5 of the parent plan)"
+DESKTOP_ONLY = "desktop only: llamadart KV-type support unknown"
 MIB = 1024 * 1024
 
 KV_BUFFER_RE = re.compile(r"(\S+) KV buffer size =\s*(\d+(?:\.\d+)?) MiB")

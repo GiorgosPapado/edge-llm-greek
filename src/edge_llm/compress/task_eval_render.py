@@ -32,9 +32,9 @@ def disclosures(results: Mapping[str, Any]) -> list[str]:
         f"{results['n_jobs']} dev prompts in this run). The test passages enter only as context text; no test "
         "question, answer or label is used on the dev side.",
         "The Greeklish query-rewrite vocabulary is built from all 40 passages of the set, test-side passages included. "
-        "This deviates from the plan ('train side only'); the behaviour is kept and disclosed. It is a word list "
-        "without questions, gold ids or labels, so it is not a label leak.",
-        "Process note (notes/HANDOVER_SESSION_2026-12-12.md, section 5b): one scratch script called "
+        "This deviates from the intended rule ('train side only'); the behaviour is kept and disclosed. It is a word "
+        "list without questions, gold ids or labels, so it is not a label leak.",
+        "Process note: one scratch script called "
         "`test_jobs()` once, "
         "outside the ledger path, to look at test-side retrieval contexts. No model was scored on them and no number "
         "from that look is used here; treat the Greeklish rewrite as not tuned on test.",
@@ -196,7 +196,7 @@ def _frozen_lines(results: Mapping[str, Any]) -> list[str]:
     lines += [
         "",
         f"Rule v{rule['version']} sha256 {rule['sha256']}. {rule['provenance']}. "
-        "The rule text is in the JSON (`freeze_rule.text`) and in the plan, Q7.",
+        "The rule text is in the JSON (`freeze_rule.text`).",
     ]
     return lines
 

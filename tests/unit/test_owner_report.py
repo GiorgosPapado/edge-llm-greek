@@ -1,5 +1,5 @@
-"""Owner-set N-model report, blind sheet and unblind through `tools/task_eval.py` (plan PLAN_owner-model-test-set.md,
-phase 4): reference-rung pairing, n/c gates, the text-free output (with a negative control), the `looks` counter, the
+"""Owner-set N-model report, blind sheet and unblind through `tools/task_eval.py`:
+reference-rung pairing, n/c gates, the text-free output (with a negative control), the `looks` counter, the
 required labels. The set is the INVENTED fixture `tests/fixtures/owner_set_tiny/` (copied to tmp_path: the report
 writes `looks` into the private manifest); caches are made by the fake llama.cpp backend. No weights, GPU or private
 data. Run: python -m pytest tests/unit/test_owner_report.py

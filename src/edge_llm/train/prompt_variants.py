@@ -1,4 +1,4 @@
-"""A1 prompt arms (plan PLAN_a1-a5-scorer-fixes.md, phase 2): the app prompt, an abstractive-instruction variant and
+"""A1 prompt arms: the app prompt, an abstractive-instruction variant and
 three few-shot variants, composed on top of `rag.prompt.build_prompt` without changing it. Pure: no model, GPU,
 network or clock; nothing loads at import.
 

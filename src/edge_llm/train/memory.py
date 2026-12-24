@@ -1,6 +1,6 @@
 """Pure VRAM estimator for LoRA / QLoRA SFT (batch size scales the per-token terms; no torch, no I/O).
 
-Estimates, TO BE MEASURED (`torch.cuda.max_memory_allocated`). Formula, from the plan:
+Estimates, TO BE MEASURED (`torch.cuda.max_memory_allocated`). Formula:
   weights (bf16 2 B/param; NF4 ~0.53 B/param on the non-embedding weights, embeddings kept bf16)
   + LoRA 16 B/param (fp32 copy, grad, 2 Adam states)
   + logits tokens x vocab x 10 B (bf16, fp32 upcast, grad)

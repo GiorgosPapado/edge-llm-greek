@@ -79,7 +79,7 @@ means uninstalling (and losing the app's downloaded model and index). Switching 
 release key also needs one uninstall.
 
 ## Smoke test (P6)
-Plan P6: "install -> download -> checksum -> offline answer to 10 fixed questions in airplane mode". Typing Greek over adb is
+Goal: "install -> download -> checksum -> offline answer to 10 fixed questions in airplane mode". Typing Greek over adb is
 unreliable, so the 10 questions live in the app (`app/assets/smoke_questions.json`, invented text; the gold passage ids are
 passages of the invented corpus `data/eval/synthetic_retrieval/passages.jsonl`). Nothing has run on a phone yet: this
 section describes the procedure, not a result.
@@ -122,7 +122,7 @@ INVENTED corpus, single run, not a quality evaluation" (a demo/stub composition 
   removing accents). It is NOT a correctness check: a wrong answer can contain the words, a right one can use others. A
   keyword that already occurs in the question is ignored.
 - Time to first token starts at the beginning of retrieval (query embedding included), uses a short prompt, the first question is
-  a cold start, and each value is one observation: it is NOT the plan's p50 <= 4 s at 2k tokens budget metric (the file says
+  a cold start, and each value is one observation: it is NOT the p50 <= 4 s at 2k tokens budget metric (the file says
   `ttft_comparable_to_budget: false`).
 - `sampler`: temperature actually sent (0.0); top_p, top_k and seed are not set by the app, engine defaults apply, values not
   recorded. Also `repeat_runs: 1`, `warmup_runs: 0`, `device_specs: "as read, unverified"`; `is_emulator` is null (not read).

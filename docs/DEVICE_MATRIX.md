@@ -1,6 +1,6 @@
 # Device matrix
 
-PLACEHOLDER rows until the owner answers Q1. Source of truth: data/registry/devices.yaml.
+PLACEHOLDER rows until the target phones are chosen. Source of truth: data/registry/devices.yaml.
 
 | Tier | Target | RAM | App RAM budget | Ownership |
 |---|---|---|---|---|

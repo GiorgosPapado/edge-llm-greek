@@ -1,6 +1,6 @@
 """Sustained run: continuous Q&A for a fixed duration, decode tok/s per window, throttle ratio.
 
-Plan P2: 10 min of back-to-back Q&A, decode tok/s in 30 s windows, throttle ratio = last window / first window,
+Protocol: 10 min of back-to-back Q&A, decode tok/s in 30 s windows, throttle ratio = last window / first window,
 thermal/battery samples at each window boundary. The clock and the sampler are injected so tests run instantly;
 on a phone the sampler wraps `dumpsys thermalservice` / battery readings and the clock is `time.monotonic`.
 The result is noisy by nature: screen state, brightness and charge state belong in the report metadata.

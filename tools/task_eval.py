@@ -26,14 +26,14 @@ must not share a cache). `calib-report` joins that cache with the standard run o
 `--tag`: the gold-context jobs are the "correct retrieval" side) and writes the calibration gap, `--out` required.
 
 `--prompt-arm {p0,p0-abs,p1-ext,p2-ext,p2-abs}` (plan/run/parity/report; plan also takes `all`) runs an A1 prompt arm
-(train/prompt_variants.py, plan PLAN_a1-a5-scorer-fixes.md phase 2). The arm id and sha go into the cache entry name
+(train/prompt_variants.py). The arm id and sha go into the cache entry name
 (`...|arm=<id>`) and key, so arms never reuse or replace the default (`app`) entries. `plan` prints the arm sha, the
 prompt-set sha and prompt token counts (local HF tokenizer; `--tokenizer-dir`) and refuses an arm whose longest prompt
 + n_predict exceeds the 4096 context; `run` re-checks that and refuses p2-abs until the owner has reviewed its
 abstractive example. `report --prompt-arm` requires `--out` outside results/compression. Dev only, optimistic.
 Not combinable yet with `--jobs calib` (refused).
 
-`--jobs owner --owner-set <dir>` (plan, run; plan PLAN_owner-model-test-set.md phase 3) runs the private owner
+`--jobs owner --owner-set <dir>` (plan, run) runs the private owner
 comparison set (eval/owner_set.py; loaded with its sha, review and leak gates; `--allow-unreviewed` labels it). Cache
 `runs/task_eval/<tag>-owner/`, its own prompt-set sha256 per family: (a)/(b) the app prompt (or `--prompt-arm`) on the
 STORED contexts, (c) the no-context `general-v0` prompt. A non-app arm runs the (a)/(b) jobs only. `--arm-data-root`

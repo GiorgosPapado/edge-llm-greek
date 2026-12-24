@@ -1,4 +1,4 @@
-"""Build the A1 few-shot example rows (phase 2 of PLAN_a1-a5-scorer-fixes.md). CPU-only, deterministic; needs no
+"""Build the A1 few-shot example rows. CPU-only, deterministic; needs no
 weights, GPU or network.
 
     python tools/fewshot_build.py [--review-file runs/a1/fewshot_review.md] [--force]

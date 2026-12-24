@@ -1,4 +1,4 @@
-/// Greek-first grounded prompt builder (plan P2/P3, rag-security).
+/// Greek-first grounded prompt builder.
 ///
 /// The prompt has two parts: a system message with the fixed rules, and a user
 /// message holding the numbered context block and the question. Retrieved text

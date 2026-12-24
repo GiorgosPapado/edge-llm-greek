@@ -1,7 +1,7 @@
 """SFT data, part 1 (phase A2a): the dev side of the OLD invented set, its train/val split and the extractive reference
 answers with their owner review sheet. Pure: no model, GPU, network or clock; nothing loads at import.
 
-Data rule (docs/plans/PLAN_c4-c5-a1-a6-execution.md): SFT text = `data/eval/synthetic_retrieval` (64 invented passages),
+Data rule: SFT text = `data/eval/synthetic_retrieval` (64 invented passages),
 DEV side only. The dev side is `split_clusters(seed 0, 0.6)` on the gold-passage ids and on the out-of-corpus
 `topic_group` (the same assignment as the recorded `gate-cal-seed0-dev0.6`); it is then split by passage into
 train/val (`split_clusters(seed 1, 0.75)`). Test-side rows are dropped at load time, before anything else sees them.

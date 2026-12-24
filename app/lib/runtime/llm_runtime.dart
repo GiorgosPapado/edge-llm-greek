@@ -1,5 +1,5 @@
 /// Runtime abstraction: the rest of the app talks only to [LlmRuntime], so the
-/// engine can be swapped (decision matrix in docs/plans/PLAN_edge-llm.md).
+/// engine can be swapped.
 ///
 /// How the real engines would implement it (NOT written yet, no native code):
 ///

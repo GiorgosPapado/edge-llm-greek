@@ -74,7 +74,7 @@ class AndroidDeviceProbe implements DeviceProbe {
       : _ch = channel ?? const MethodChannel(platformChannelName);
   final MethodChannel _ch;
 
-  /// Plan Q1 placeholder: Android 13+.
+  /// Placeholder until the target phones are chosen: Android 13+.
   final int minSdk;
 
   @override

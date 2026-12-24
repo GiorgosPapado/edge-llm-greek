@@ -1,4 +1,4 @@
-"""Owner job family (plan PLAN_owner-model-test-set.md, phase 3): jobs, the general-v0 prompt, scoring per category,
+"""Owner job family: jobs, the general-v0 prompt, scoring per category,
 the MC letter parser, think strip, arms, and the additive key-fact groups of `task_eval_quality`.
 
 The set is the 6-base-item INVENTED fixture `tests/fixtures/owner_set_tiny/` (el, en, greeklish). No model, GPU or
