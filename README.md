@@ -1,5 +1,11 @@
 # edge-llm
 
+- **Goal:** Measure how far a Greek question-answering assistant can go offline on a phone.
+- **What I did:** Built the measurement tools and an Android test app, and compared small models, search and compression.
+- **Result:** Unanswerable questions let through fell from 67% to 27%; Greeklish search rose from 1% to 96%.
+- **Not included:** Real user questions, long phone runs.
+- **Finished:** 26 December 2026
+
 How far can a Greek question-answering assistant go when it runs entirely offline on a phone? This repository measures
 it: a small language model plus document search, tested on a laptop or desktop first and then in an Android app.
 
@@ -103,3 +109,8 @@ The code is © 2026 George, all rights reserved (see `LICENSE`): no licence to u
 Models, tokenizers, runtimes and text sources keep their own licences. They are listed in `docs/LICENCE_REGISTER.md`.
 **None has been verified by a person yet**, so treat every entry there as a lead, not a fact. Model weights are not
 included in this repository.
+
+## Finished
+
+Finished on 26 December 2026. No further work is planned.
+Known limits: see [Limits](#limits).
