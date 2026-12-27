@@ -11,9 +11,9 @@ dependencies = ["numpy", "pyyaml", "pydantic>=2", "psutil"]
 
 [project.optional-dependencies]
 # hf: only for `make fertility` (tokenizer download with a pinned revision). Never needed by `make test`.
-hf = ["transformers>=4.40", "sentencepiece"]
+hf = ["transformers>=5.25.0", "sentencepiece"]
 # embed: P4 embedder study / build-index (torch + ONNX export + INT8 quantisation). Never needed by `make test`.
-embed = ["torch", "transformers>=4.40", "onnx", "onnxscript", "onnxruntime", "huggingface_hub"]
+embed = ["torch", "transformers>=5.25.0", "onnx", "onnxscript", "onnxruntime", "huggingface_hub"]
 dev = ["pytest", "ruff"]
 # llm: tools/refusal_study.py generation (desktop llama.cpp). CPU wheel: pip install llama-cpp-python==0.3.37
 # --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu ; CUDA 12.4 wheel: .../whl/cu124 plus
@@ -24,15 +24,16 @@ templates = ["jinja2==3.1.6"]
 
 # quant / train (compression and adaptation experiments). Never needed by `make test`.
 # Pins: existence on the package index (pip index versions) and cp312 win_amd64 wheel availability (pip install --dry-run
-# --only-binary=:all: for pyarrow 26.0.1 and sentencepiece 0.2.3) checked on 2026-12-06; they are NOT yet proven to work
+# --only-binary=:all: for pyarrow 26.0.1 and sentencepiece 0.2.3) checked on 2026-12-06, transformers 5.25.1 (raised from
+# 5.22.2 for CVE-2026-145808) with a dry run of both extras on 2026-12-27; they are NOT yet proven to work
 # together: the combined install and the bitsandbytes 4-bit check are still to run (tools/toolchain_check.py).
 # No lock file exists yet; none is claimed. torch must be the CUDA wheel: pip install torch==2.14.1
 # --index-url https://download.pytorch.org/whl/cu126 (2.14.1+cu126 is listed on that index; the default PyPI wheel on
 # Windows is CPU-only).
-quant = ["gguf==0.19.0", "huggingface_hub==2.4.0", "transformers==5.22.2", "pyarrow==26.0.1", "sentencepiece==0.2.3"]
+quant = ["gguf==0.19.0", "huggingface_hub==2.4.0", "transformers==5.25.1", "pyarrow==26.0.1", "sentencepiece==0.2.3"]
 train = [
   "torch==2.14.1",
-  "transformers==5.22.2",
+  "transformers==5.25.1",
   "accelerate==1.15.0",
   "peft==0.22.0",
   "bitsandbytes==0.50.2",
