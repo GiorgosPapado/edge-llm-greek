@@ -1,6 +1,6 @@
 # Android personal test build: how it is composed and what is still fake
 
-Not a release. Nothing here has run on a phone yet. Licences of every model and library are UNVERIFIED
+Not a release. Phone runs so far: `results/phone/README.md`. Licences of every model and library are UNVERIFIED
 (`data/registry/licences.yaml`, rows `qwen3-gguf-repacks-test-build`, `pinenacl`, `flutter-onnxruntime`, ...).
 
 ## Composition (`app/lib/app/real_composition.dart`, used by `main.dart` on Android only)
@@ -81,8 +81,8 @@ release key also needs one uninstall.
 ## Smoke test (P6)
 Goal: "install -> download -> checksum -> offline answer to 10 fixed questions in airplane mode". Typing Greek over adb is
 unreliable, so the 10 questions live in the app (`app/assets/smoke_questions.json`, invented text; the gold passage ids are
-passages of the invented corpus `data/eval/synthetic_retrieval/passages.jsonl`). Nothing has run on a phone yet: this
-section describes the procedure, not a result.
+passages of the invented corpus `data/eval/synthetic_retrieval/passages.jsonl`). This section describes the
+procedure; results are in `results/phone/README.md`.
 
 Question set: 4 Greek answerable, 1 informal Greek (no accents) not-found, 1 Greeklish answerable, 1 English answerable,
 2 off-topic not-found (Greek, English), 1 near-domain not-found (walnut trees, not in the corpus). All 10 are FRESH: none is
