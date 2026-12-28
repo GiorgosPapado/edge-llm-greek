@@ -5,6 +5,7 @@
 - **Result:** Unanswerable questions let through fell from 67% to 27%; Greeklish search rose from 1% to 96%.
 - **Not included:** Real user questions, long phone runs.
 - **Finished:** 26 December 2026
+- **Data availability:** The model files for this project are archived on external storage and not included in this repository.
 
 How far can a Greek question-answering assistant go when it runs entirely offline on a phone? This repository measures
 it: a small language model plus document search, tested on a laptop or desktop first and then in an Android app.
